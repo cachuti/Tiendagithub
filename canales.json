@@ -1,19 +1,10 @@
 [
   {
-    "id": "ch_1796227580149",
-    "name": "DISCOVERY",
-    "category": "Prueba",
-    "type": "mpd",
-    "url": "https://ciades.providers.com.ar/WORLD/index.mpd?token=QHfzTFcrehLQkKTWPxDLexp7WWXSIWsck_A2P_nriT4&dvr_window_length=30",
-    "key": "866cfe94fb4b4603a31c627876c883a8:6ff5da10562857d5dd89983568542687",
-    "logo": ""
-  },
-  {
-    "id": "ch_1796227677738",
-    "name": "Disney",
+    "id": "ch_1796227995839",
+    "name": "Las estrellas",
     "category": "Prueba",
     "type": "m3u",
-    "url": "https://cdn-zapster-ros.trapemn.tv:1936/CD-LATAM/DisneyChannelHD.stream/playlist.m3u8",
+    "url": "https://joy.nx-pc.edge-apps.net/hls/7o81a-4egdo-2noga-l5o6k.m3u8",
     "key": "",
     "logo": ""
   }
