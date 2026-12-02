@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T15:43:28.480Z",
+  "updatedAt": "2026-12-02T15:44:13.863Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -2886,6 +2886,19 @@
       ],
       "mediaUrl": "media/prod_1796226206179_IMG-20261201-WA0088.jpg",
       "description": "Consultar"
+    },
+    "prod_1796226251579": {
+      "code": "323",
+      "name": "Aros",
+      "price": 850,
+      "category": "Bijouterie",
+      "subcategory": "Aros",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796226251580_IMG-20261201-WA0085.jpg"
+      ],
+      "mediaUrl": "media/prod_1796226251580_IMG-20261201-WA0085.jpg",
+      "description": "Consultar "
     }
   },
   "categories": {
