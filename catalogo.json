@@ -1,0 +1,2846 @@
+{
+  "products": {
+    "prod_1795135097264": {
+      "category": "Juguetería",
+      "code": "101",
+      "description": "Cartas de juego UNO,dos,flip\nConsultar ",
+      "mediaList": [
+        "media/prod_1.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_2.jpg",
+      "name": "Cartas UNO",
+      "price": 1300,
+      "subcategory": "Cartas"
+    },
+    "prod_1795135390553": {
+      "category": "Juguetería",
+      "code": "102",
+      "description": "Masitas x 24 unidades \nColores surtidos ",
+      "mediaList": [
+        "media/prod_3.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_4.jpg",
+      "name": "Masitas",
+      "price": 3600,
+      "subcategory": "Novedades"
+    },
+    "prod_1795135475042": {
+      "category": "Juguetería",
+      "code": "103",
+      "description": "Lazer 3 en 1",
+      "mediaList": [
+        "media/prod_5.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_6.jpg",
+      "name": "Lazer 3 en 1",
+      "price": 1000,
+      "subcategory": "Novedades"
+    },
+    "prod_1795135578320": {
+      "category": "Juguetería",
+      "code": "104",
+      "description": "Ofertas\nLibro tapa dura con sticker \nRompecabezas \n4 marcadores doble punta ",
+      "mediaList": [
+        "media/prod_7.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_8.jpg",
+      "name": "Combos infantiles ",
+      "price": 2000,
+      "subcategory": "Ofertas"
+    },
+    "prod_1795135683747": {
+      "category": "Juguetería",
+      "code": "105",
+      "description": "Yeso con figuritas + 3 marcadores doble punta",
+      "mediaList": [
+        "media/prod_9.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_10.jpg",
+      "name": "Súper combo",
+      "price": 1200,
+      "subcategory": "Ofertas"
+    },
+    "prod_1795135735468": {
+      "category": "Juguetería",
+      "code": "106",
+      "description": "Crispy pelotas",
+      "mediaList": [
+        "media/prod_11.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_12.jpg",
+      "name": "Crispy",
+      "price": 2500,
+      "subcategory": "Novedades"
+    },
+    "prod_1795135822929": {
+      "category": "Juguetería",
+      "code": "107",
+      "description": "Cerebrito",
+      "mediaList": [
+        "media/prod_13.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_14.jpg",
+      "name": "Cerebrito",
+      "price": 1200,
+      "subcategory": "Novedades"
+    },
+    "prod_1795135896375": {
+      "category": "Juguetería",
+      "code": "108",
+      "description": "Huevo",
+      "mediaList": [
+        "media/prod_15.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_16.jpg",
+      "name": "Huevo",
+      "price": 1000,
+      "subcategory": "Novedades"
+    },
+    "prod_1795135948757": {
+      "category": "Juguetería",
+      "code": "109",
+      "description": "Ratitas",
+      "mediaList": [
+        "media/prod_17.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_18.jpg",
+      "name": "Ratitas ",
+      "price": 1000,
+      "subcategory": "Novedades"
+    },
+    "prod_1795136020850": {
+      "category": "Juguetería",
+      "code": "110",
+      "description": "Squishy dumpling",
+      "mediaList": [
+        "media/prod_19.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_20.jpg",
+      "name": "Squishy",
+      "price": 3500,
+      "subcategory": "Novedades"
+    },
+    "prod_1795136064901": {
+      "category": "Juguetería",
+      "code": "111",
+      "description": "Mantequilla",
+      "mediaList": [
+        "media/prod_21.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_22.jpg",
+      "name": "Squishy",
+      "price": 1,
+      "subcategory": "Novedades"
+    },
+    "prod_1795136140838": {
+      "category": "Juguetería",
+      "code": "112",
+      "description": "Crispy cajita",
+      "mediaList": [
+        "media/prod_23.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_24.jpg",
+      "name": "Crispy",
+      "price": 2500,
+      "subcategory": "Novedades"
+    },
+    "prod_1795136179690": {
+      "category": "Juguetería",
+      "code": "113",
+      "description": "Queso squishy",
+      "mediaList": [
+        "media/prod_25.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_26.jpg",
+      "name": "Squishy",
+      "price": 3000,
+      "subcategory": "Novedades"
+    },
+    "prod_1795136254994": {
+      "category": "Bijouterie",
+      "code": "114",
+      "description": "Aros / piercing \nAcero quirúrgico ",
+      "mediaList": [
+        "media/prod_27.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_28.jpg",
+      "name": "Aros",
+      "price": 1700,
+      "subcategory": "Aros"
+    },
+    "prod_1795136314398": {
+      "category": "Bijouterie",
+      "code": "115",
+      "description": "Aros/piercing \nAcero quirúrgico ",
+      "mediaList": [
+        "media/prod_29.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_30.jpg",
+      "name": "Aros",
+      "price": 1700,
+      "subcategory": "Aros"
+    },
+    "prod_1795136372382": {
+      "category": "Bijouterie",
+      "code": "116",
+      "description": "Piercing de nariz rectos x 40 unidades \nPiedra chica",
+      "mediaList": [
+        "media/prod_31.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_32.jpg",
+      "name": "Piercing ",
+      "price": 2750,
+      "subcategory": "Piercing"
+    },
+    "prod_1795136637400": {
+      "category": "Bijouterie",
+      "code": "117",
+      "description": "Ombligo colgante cereza\nPrecio unitario",
+      "mediaList": [
+        "media/prod_33.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_34.jpg",
+      "name": "Piercing ",
+      "price": 1350,
+      "subcategory": "Piercing"
+    },
+    "prod_1795136679756": {
+      "category": "Bijouterie",
+      "code": "118",
+      "description": "Nariz (rulos/espiral)x 40 unidades \nBlanco piedra chica",
+      "mediaList": [
+        "media/prod_35.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_36.jpg",
+      "name": "Piercing ",
+      "price": 3900,
+      "subcategory": "Piercing"
+    },
+    "prod_1795136727586": {
+      "category": "Bijouterie",
+      "code": "119",
+      "description": "Nariz(rulos/espiral)x 40 unidades \nColor piedra chica",
+      "mediaList": [
+        "media/prod_37.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_38.jpg",
+      "name": "Piercing ",
+      "price": 3900,
+      "subcategory": "Piercing"
+    },
+    "prod_1795136767119": {
+      "category": "Bijouterie",
+      "code": "120",
+      "description": "Argollas(nariz) x 40 unidades \nPlateadas sin piedra",
+      "mediaList": [
+        "media/prod_39.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_40.jpg",
+      "name": "Piercing ",
+      "price": 2400,
+      "subcategory": "Piercing"
+    },
+    "prod_1795136793625": {
+      "category": "Bijouterie",
+      "code": "121",
+      "description": "Bulls x 12 unidades blister\nPlateados",
+      "mediaList": [
+        "media/prod_41.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_42.jpg",
+      "name": "Piercing ",
+      "price": 2400,
+      "subcategory": "Piercing"
+    },
+    "prod_1795136823084": {
+      "category": "Bijouterie",
+      "code": "122",
+      "description": "Bulls blister x 12 unidades \nTodo negro",
+      "mediaList": [
+        "media/prod_43.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_44.jpg",
+      "name": "Piercing ",
+      "price": 2800,
+      "subcategory": "Piercing"
+    },
+    "prod_1795136902005": {
+      "category": "Bijouterie",
+      "code": "123",
+      "description": "Bulls blister x 12 unidades \nPlateados con pelotitas negras",
+      "mediaList": [
+        "media/prod_45.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_46.jpg",
+      "name": "Piercing ",
+      "price": 2400,
+      "subcategory": "Piercing"
+    },
+    "prod_1795137032823": {
+      "category": "Bijouterie",
+      "code": "124",
+      "description": "Bulls blister x 12 unidades \nPlateados ",
+      "mediaList": [
+        "media/prod_47.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_48.jpg",
+      "name": "Piercing ",
+      "price": 2400,
+      "subcategory": "Piercing"
+    },
+    "prod_1795137320864": {
+      "category": "Bijouterie",
+      "code": "125",
+      "description": "Mentón blister x 12 unidades \nTodo negro",
+      "mediaList": [
+        "media/prod_49.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_50.jpg",
+      "name": "Piercing ",
+      "price": 2400,
+      "subcategory": "Piercing"
+    },
+    "prod_1795137415118": {
+      "category": "Bijouterie",
+      "code": "126",
+      "description": "Bulls blister x 12 unidades \nPlateados pelotitas blancas ",
+      "mediaList": [
+        "media/prod_51.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_52.jpg",
+      "name": "Piercing ",
+      "price": 2400,
+      "subcategory": "Piercing"
+    },
+    "prod_1795137445434": {
+      "category": "Bijouterie",
+      "code": "127",
+      "description": "Menton blister x 12 unidades \nPlateados piedras de color en la punta",
+      "mediaList": [
+        "media/prod_53.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_54.jpg",
+      "name": "Piercing ",
+      "price": 3500,
+      "subcategory": "Piercing"
+    },
+    "prod_1795137474345": {
+      "category": "Bijouterie",
+      "code": "128",
+      "description": "Ombligo blister x 12 \nDoble stras ",
+      "mediaList": [
+        "media/prod_55.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_56.jpg",
+      "name": "Piercing ",
+      "price": 5500,
+      "subcategory": "Piercing"
+    },
+    "prod_1795137574008": {
+      "category": "Bijouterie",
+      "code": "129",
+      "description": "Ceja blister x 12 unidades \nPlateados pelotitas negeas",
+      "mediaList": [
+        "media/prod_57.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_58.jpg",
+      "name": "Piercing ",
+      "price": 2400,
+      "subcategory": "Piercing"
+    },
+    "prod_1795137658918": {
+      "category": "Bijouterie",
+      "code": "130",
+      "description": "Ceja blister x 12 unidades \nPlateados ",
+      "mediaList": [
+        "media/prod_59.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_60.jpg",
+      "name": "Piercing ",
+      "price": 2400,
+      "subcategory": "Piercing"
+    },
+    "prod_1795137799388": {
+      "category": "Bijouterie",
+      "code": "131",
+      "description": "Gomillas para trenzas \nBlister colores surtidos,transparentes y negros(pedir color )",
+      "mediaList": [
+        "media/prod_61.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_62.jpg",
+      "name": "Gomillas",
+      "price": 1900,
+      "subcategory": "Coleros y trabas"
+    },
+    "prod_1795137836226": {
+      "category": "Bijouterie",
+      "code": "132",
+      "description": "Perlas engarzadas blister x 12 pares \nConsultar tamaños disponibles ",
+      "mediaList": [
+        "media/prod_63.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_64.jpg",
+      "name": "Aros",
+      "price": 4800,
+      "subcategory": "Aros"
+    },
+    "prod_1795137893094": {
+      "category": "Bijouterie",
+      "code": "133",
+      "description": "Aros cruz colgante (color)\nPrecio por pares ",
+      "mediaList": [
+        "media/prod_65.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_66.jpg",
+      "name": "Aros",
+      "price": 1200,
+      "subcategory": "Aros"
+    },
+    "prod_1795137976292": {
+      "category": "Bijouterie",
+      "code": "134",
+      "description": "Bolas de fuego blister x 12 pares \nBlanco o color(especificar)",
+      "mediaList": [
+        "media/prod_67.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_68.jpg",
+      "name": "Aros ",
+      "price": 7000,
+      "subcategory": "Aros"
+    },
+    "prod_1795138599550": {
+      "category": "Bijouterie",
+      "code": "135",
+      "description": "Perlas x 36 pares\nBlancos o colores\nEspecificar tamaño (surtidos y medianos)",
+      "mediaList": [
+        "media/prod_69.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_70.jpg",
+      "name": "Aros",
+      "price": 4800,
+      "subcategory": "Aros"
+    },
+    "prod_1795138639001": {
+      "category": "Bijouterie",
+      "code": "136",
+      "description": "Stras x 36 pares \nBlancos o colores\nTamaño:surtidos,mismo tamaño\nEspecificar ",
+      "mediaList": [
+        "media/prod_71.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_72.jpg",
+      "name": "Aros",
+      "price": 6200,
+      "subcategory": "Aros"
+    },
+    "prod_1795140151873": {
+      "category": "Bijouterie",
+      "code": "137",
+      "description": "Pulseras para grabar doradas\nFinas ",
+      "mediaList": [
+        "media/prod_73.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_74.jpg",
+      "name": "Pulseras ",
+      "price": 2500,
+      "subcategory": "Pulseras"
+    },
+    "prod_1795140366518": {
+      "category": "Bijouterie",
+      "code": "138",
+      "description": "Para grabar plateadas \nTamaño:finas",
+      "mediaList": [
+        "media/prod_75.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_76.jpg",
+      "name": "Pulseras ",
+      "price": 1200,
+      "subcategory": "Pulseras"
+    },
+    "prod_1795140416673": {
+      "category": "Bijouterie",
+      "code": "139",
+      "description": "Aros colgantes blister x 12 pares \nFlor colgante y stras \nPrecio x par\nColores surtidos(especificar)",
+      "mediaList": [
+        "media/prod_77.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_78.jpg",
+      "name": "Aros ",
+      "price": 900,
+      "subcategory": "Aros"
+    },
+    "prod_1795140937117": {
+      "category": "Bijouterie",
+      "code": "140",
+      "description": "Cadenas por paquetes plateadas x 45 CM\nPrecio unitario ",
+      "mediaList": [
+        "media/prod_79.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_80.jpg",
+      "name": "Cadenas ",
+      "price": 500,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795140972760": {
+      "category": "Bijouterie",
+      "code": "141",
+      "description": "Cadenas espejitos (paquetes)\nPrecio unitario \nColor (plateado)",
+      "mediaList": [
+        "media/prod_81.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_82.jpg",
+      "name": "Cadenas ",
+      "price": 700,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795141159285": {
+      "category": "Bijouterie",
+      "code": "142",
+      "description": "Cadenas plateadas (paquete)\n50 cm precio unitario ",
+      "mediaList": [
+        "media/prod_83.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_84.jpg",
+      "name": "Cadenas ",
+      "price": 600,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795142016048": {
+      "category": "Bijouterie",
+      "code": "143",
+      "description": "Cadenas por paquete plateadas\nReforzadas \nPrecio unitario \n45 cm",
+      "mediaList": [
+        "media/prod_85.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_86.jpg",
+      "name": "Cadenas ",
+      "price": 750,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795142164325": {
+      "category": "Bijouterie",
+      "code": "144",
+      "description": "Cadenas por paquetes doradas\n45 cm\nPrecio unitario ",
+      "mediaList": [
+        "media/prod_87.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_88.jpg",
+      "name": "Cadenas ",
+      "price": 1300,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795142454824": {
+      "category": "Bijouterie",
+      "code": "145",
+      "description": "Pulseras doradas,Dijes flores colores\nEspecificar o consultar colores",
+      "mediaList": [
+        "media/prod_89.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_90.jpg",
+      "name": "Pulseras ",
+      "price": 4500,
+      "subcategory": "Pulseras"
+    },
+    "prod_1795142499750": {
+      "category": "Bijouterie",
+      "code": "146",
+      "description": "Pulseras plateadas(Dijes flor)\nColores surtidos,consultar colores",
+      "mediaList": [
+        "media/prod_91.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_92.jpg",
+      "name": "Pulseras ",
+      "price": 4500,
+      "subcategory": "Pulseras"
+    },
+    "prod_1795142528938": {
+      "category": "Bijouterie",
+      "code": "147",
+      "description": "Pulseras dijes corazón\nColores surtidos (consultar)",
+      "mediaList": [
+        "media/prod_93.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_94.jpg",
+      "name": "Pulseras ",
+      "price": 2800,
+      "subcategory": "Pulseras"
+    },
+    "prod_1795142554100": {
+      "category": "Bijouterie",
+      "code": "148",
+      "description": "Pulseras dobles (dijes ojos)\nPlateadas ",
+      "mediaList": [
+        "media/prod_95.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_96.jpg",
+      "name": "Pulseras ",
+      "price": 3100,
+      "subcategory": "Pulseras"
+    },
+    "prod_1795142606112": {
+      "category": "Bijouterie",
+      "code": "149",
+      "description": "Pulseras acero stras sin fin\nColores varios(consultar)",
+      "mediaList": [
+        "media/prod_97.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_98.jpg",
+      "name": "Pulseras ",
+      "price": 2800,
+      "subcategory": "Pulseras"
+    },
+    "prod_1795142645160": {
+      "category": "Bijouterie",
+      "code": "150",
+      "description": "Pulseras plateadas dije (margaritas)\nDijes colores surtidos",
+      "mediaList": [
+        "media/prod_99.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_100.jpg",
+      "name": "Pulseras ",
+      "price": 3200,
+      "subcategory": "Pulseras"
+    },
+    "prod_1795142682466": {
+      "category": "Bijouterie",
+      "code": "151",
+      "description": "Pulseras dobles doradas\nDijes corazón y pelotitas\nTodo dorados",
+      "mediaList": [
+        "media/prod_101.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_102.jpg",
+      "name": "Pulseras ",
+      "price": 4800,
+      "subcategory": "Pulseras"
+    },
+    "prod_1795142783452": {
+      "category": "Bijouterie",
+      "code": "152",
+      "description": "Pulsera sin dije doradas\nArgollas y rectangulos\n",
+      "mediaList": [
+        "media/prod_103.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_104.jpg",
+      "name": "Pulseras ",
+      "price": 4500,
+      "subcategory": "Pulseras"
+    },
+    "prod_1795142817584": {
+      "category": "Bijouterie",
+      "code": "153",
+      "description": "Pulseras ojitos dorados\nColores varios(consultar)",
+      "mediaList": [
+        "media/prod_105.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_106.jpg",
+      "name": "Pulseras ",
+      "price": 4000,
+      "subcategory": "Pulseras"
+    },
+    "prod_1795142888781": {
+      "category": "Bijouterie",
+      "code": "154",
+      "description": "",
+      "mediaList": [
+        "media/prod_107.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_108.jpg",
+      "name": "Aros ",
+      "price": 1,
+      "subcategory": "Aros"
+    },
+    "prod_1795142951946": {
+      "category": "Bijouterie",
+      "code": "155",
+      "description": "Cuf modelos varios (consultar)",
+      "mediaList": [
+        "media/prod_109.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_110.jpg",
+      "name": "Aros ",
+      "price": 750,
+      "subcategory": "Aros"
+    },
+    "prod_1795142979695": {
+      "category": "Bijouterie",
+      "code": "156",
+      "description": "Cuf modelos varios (consultar)",
+      "mediaList": [
+        "media/prod_111.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_112.jpg",
+      "name": "Aros ",
+      "price": 750,
+      "subcategory": "Aros"
+    },
+    "prod_1795143048445": {
+      "category": "Bijouterie",
+      "code": "157",
+      "description": "Pestañas colores surtidos \nCaja rosa,línea económica \nPrecio unitario (consultar colores)",
+      "mediaList": [
+        "media/prod_113.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_114.jpg",
+      "name": "Pestañas postizas ",
+      "price": 600,
+      "subcategory": "Accesorios"
+    },
+    "prod_1795143097469": {
+      "category": "Bijouterie",
+      "code": "158",
+      "description": "Pestañas negras\nPaquete dorado\nPrecio unitario ",
+      "mediaList": [
+        "media/prod_115.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_116.jpg",
+      "name": "Pestañas postizas ",
+      "price": 1500,
+      "subcategory": "Accesorios"
+    },
+    "prod_1795143139166": {
+      "category": "Bijouterie",
+      "code": "159",
+      "description": "Pestañas postizas negras\nCajitas negras \nPrecio unitario ",
+      "mediaList": [
+        "media/prod_117.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_118.jpg",
+      "name": "Pestañas postizas ",
+      "price": 1500,
+      "subcategory": "Accesorios"
+    },
+    "prod_1795145026239": {
+      "category": "Bijouterie",
+      "code": "160",
+      "description": "Apliques adhesivos para el párpado\n",
+      "mediaList": [
+        "media/prod_119.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_120.jpg",
+      "name": "Apliques ",
+      "price": 850,
+      "subcategory": "Accesorios"
+    },
+    "prod_1795145052831": {
+      "category": "Bijouterie",
+      "code": "161",
+      "description": "Apliques adhesivos artísticos para el rostro",
+      "mediaList": [
+        "media/prod_121.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_122.jpg",
+      "name": "Apliques ",
+      "price": 900,
+      "subcategory": "Accesorios"
+    },
+    "prod_1795145096836": {
+      "category": "Bijouterie",
+      "code": "162",
+      "description": "Pestañas largas colores brillosos\nColores surtidos (consultar)\nPaquete acrílico transparente ",
+      "mediaList": [
+        "media/prod_123.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_124.jpg",
+      "name": "Pestañas postizas ",
+      "price": 800,
+      "subcategory": "Accesorios"
+    },
+    "prod_1795145128797": {
+      "category": "Bijouterie",
+      "code": "163",
+      "description": "Choker bola de fuego\nPaquete x 12 unidades ",
+      "mediaList": [
+        "media/prod_125.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_126.jpg",
+      "name": "Choker",
+      "price": 9600,
+      "subcategory": "Accesorios"
+    },
+    "prod_1795145165731": {
+      "category": "Bijouterie",
+      "code": "164",
+      "description": "Choker cereza\nPaquete x 12 unidades ",
+      "mediaList": [
+        "media/prod_127.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_128.jpg",
+      "name": "Choker ",
+      "price": 9600,
+      "subcategory": "Accesorios"
+    },
+    "prod_1795145201454": {
+      "category": "Bijouterie",
+      "code": "165",
+      "description": "Choker mariposa\nPaquete x 12 unidades ",
+      "mediaList": [
+        "media/prod_129.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_130.jpg",
+      "name": "Choker ",
+      "price": 9600,
+      "subcategory": "Accesorios"
+    },
+    "prod_1795145236048": {
+      "category": "Bijouterie",
+      "code": "166",
+      "description": "Tik tak colores surtidos \nX 12 unidades",
+      "mediaList": [
+        "media/prod_131.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_132.jpg",
+      "name": "Trabas ",
+      "price": 1100,
+      "subcategory": "Coleros y trabas"
+    },
+    "prod_1795145276293": {
+      "category": "Bijouterie",
+      "code": "167",
+      "description": "Trabas mariposa acrílicas ",
+      "mediaList": [
+        "media/prod_133.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_134.jpg",
+      "name": "Trabas ",
+      "price": 2200,
+      "subcategory": "Coleros y trabas"
+    },
+    "prod_1795145314502": {
+      "category": "Bijouterie",
+      "code": "168",
+      "description": "Anillos stras dorados\n(Mirta)\nModelos varios ,diseños varios(consultar)",
+      "mediaList": [
+        "media/prod_135.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_136.jpg",
+      "name": "Anillos ",
+      "price": 1700,
+      "subcategory": "Anillos"
+    },
+    "prod_1795145369964": {
+      "category": "Bijouterie",
+      "code": "169",
+      "description": "Anillos dorados stras\nModelos varios y medidas (consultar)\nMirta",
+      "mediaList": [
+        "media/prod_137.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_138.jpg",
+      "name": "Anillos ",
+      "price": 1700,
+      "subcategory": "Anillos"
+    },
+    "prod_1795145396842": {
+      "category": "Bijouterie",
+      "code": "170",
+      "description": "Anillos dorados stras \nModelos varios,medidas varios(consultar)\nMirta",
+      "mediaList": [
+        "media/prod_139.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_140.jpg",
+      "name": "Anillos ",
+      "price": 1700,
+      "subcategory": "Anillos"
+    },
+    "prod_1795145426253": {
+      "category": "Bijouterie",
+      "code": "171",
+      "description": "Anillos dorados stras \nModelos y medidas varios\nConsultar, Mirta \nPrecio unitario ",
+      "mediaList": [
+        "media/prod_141.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_142.jpg",
+      "name": "Anillos",
+      "price": 1700,
+      "subcategory": "Anillos"
+    },
+    "prod_1795145458893": {
+      "category": "Bijouterie",
+      "code": "172",
+      "description": "Anillos dorados stras \nModelos varios, diseños varios \nConsultar,precio unitario ",
+      "mediaList": [
+        "media/prod_143.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_144.jpg",
+      "name": "Anillos",
+      "price": 1700,
+      "subcategory": "Anillos"
+    },
+    "prod_1795145548467": {
+      "category": "Bijouterie",
+      "code": "173",
+      "description": "Anillos dorados stras \nModelos varios, medidas varios \nConsultar, precio unitario ",
+      "mediaList": [
+        "media/prod_145.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_146.jpg",
+      "name": "Anillos",
+      "price": 1700,
+      "subcategory": "Anillos"
+    },
+    "prod_1795145588725": {
+      "category": "Bijouterie",
+      "code": "174",
+      "description": "Anillos dorados stras \nModelos varios, diseños varios \nConsultar,precio unitario ",
+      "mediaList": [
+        "media/prod_147.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_148.jpg",
+      "name": "Anillos ",
+      "price": 1700,
+      "subcategory": "Anillos"
+    },
+    "prod_1795145626837": {
+      "category": "Bijouterie",
+      "code": "175",
+      "description": "Anillos dorados stras \nModelos varios, diseños varios \nConsultar,precio unitario \nMirta",
+      "mediaList": [
+        "media/prod_149.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_150.jpg",
+      "name": "Anillos ",
+      "price": 1700,
+      "subcategory": "Anillos"
+    },
+    "prod_1795145661738": {
+      "category": "Bijouterie",
+      "code": "176",
+      "description": "Anillos dorados stras \nMedidas varios, diseños varios \nConsultar,precio unitario \nMirta",
+      "mediaList": [
+        "media/prod_151.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_152.jpg",
+      "name": "Anillos",
+      "price": 1700,
+      "subcategory": "Anillos"
+    },
+    "prod_1795145695849": {
+      "category": "Bijouterie",
+      "code": "177",
+      "description": "Anillos dorados stras \nModelos varios, medidas varios \nConsultar ,precio unitario \nMirta",
+      "mediaList": [
+        "media/prod_153.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_154.jpg",
+      "name": "Anillos ",
+      "price": 1700,
+      "subcategory": "Anillos"
+    },
+    "prod_1795145754235": {
+      "category": "Bijouterie",
+      "code": "178",
+      "description": "Anillos dorados stras \nMedidas varios, diseños varios \nConsultar,precio unitario \nMirta",
+      "mediaList": [
+        "media/prod_155.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_156.jpg",
+      "name": "Anillos",
+      "price": 1700,
+      "subcategory": "Anillos"
+    },
+    "prod_1795145883163": {
+      "category": "Bijouterie",
+      "code": "179",
+      "description": "Aros para fiestas colgantes con stras\nCartón azul",
+      "mediaList": [
+        "media/prod_157.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_158.jpg",
+      "name": "Aros",
+      "price": 3500,
+      "subcategory": "Aros"
+    },
+    "prod_1795145910025": {
+      "category": "Bijouterie",
+      "code": "180",
+      "description": "Aros colgantes para fiestas con stras\nCartón azul",
+      "mediaList": [
+        "media/prod_159.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_160.jpg",
+      "name": "Aros ",
+      "price": 3500,
+      "subcategory": "Aros"
+    },
+    "prod_1795145945521": {
+      "category": "Bijouterie",
+      "code": "181",
+      "description": "Aros colgantes para fiestas con stras \nCartón azul",
+      "mediaList": [
+        "media/prod_161.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_162.jpg",
+      "name": "Aros ",
+      "price": 3500,
+      "subcategory": "Aros"
+    },
+    "prod_1795145975287": {
+      "category": "Bijouterie",
+      "code": "182",
+      "description": "Aros colgantes para fiestas con stras \nCartón azul ",
+      "mediaList": [
+        "media/prod_163.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_164.jpg",
+      "name": "Aros ",
+      "price": 3500,
+      "subcategory": "Aros"
+    },
+    "prod_1795146018210": {
+      "category": "Bijouterie",
+      "code": "183",
+      "description": "Aros colgantes para fiestas con stras \nCartón azul ",
+      "mediaList": [
+        "media/prod_165.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_166.jpg",
+      "name": "Aros ",
+      "price": 3500,
+      "subcategory": "Aros"
+    },
+    "prod_1795146045410": {
+      "category": "Bijouterie",
+      "code": "184",
+      "description": "Aros colgantes para fiestas con stras \nCartón azul ",
+      "mediaList": [
+        "media/prod_167.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_168.jpg",
+      "name": "Aros ",
+      "price": 3500,
+      "subcategory": "Aros"
+    },
+    "prod_1795146076830": {
+      "category": "Bijouterie",
+      "code": "185",
+      "description": "Aros colgantes para fiestas con stras \nCartón azul ",
+      "mediaList": [
+        "media/prod_169.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_170.jpg",
+      "name": "Aros ",
+      "price": 3500,
+      "subcategory": "Aros"
+    },
+    "prod_1795146110770": {
+      "category": "Bijouterie",
+      "code": "186",
+      "description": "Aros para fiestas con stras \nCartón azul",
+      "mediaList": [
+        "media/prod_171.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_172.jpg",
+      "name": "Aros ",
+      "price": 3500,
+      "subcategory": "Aros"
+    },
+    "prod_1795146143378": {
+      "category": "Bijouterie",
+      "code": "187",
+      "description": "Aros colgantes con stras modelos surtidos plateados ",
+      "mediaList": [
+        "media/prod_173.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_174.jpg",
+      "name": "Aros ",
+      "price": 3000,
+      "subcategory": "Aros"
+    },
+    "prod_1795146192211": {
+      "category": "Bijouterie",
+      "code": "188",
+      "description": "Aros colgantes modelos varios con stras\nPlateados ",
+      "mediaList": [
+        "media/prod_175.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_176.jpg",
+      "name": "Aros ",
+      "price": 3000,
+      "subcategory": "Aros"
+    },
+    "prod_1795146343431": {
+      "category": "Bijouterie",
+      "code": "189",
+      "description": "Aros margaritas colgantes ",
+      "mediaList": [
+        "media/prod_177.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_178.jpg",
+      "name": "Aros ",
+      "price": 1200,
+      "subcategory": "Aros"
+    },
+    "prod_1795146378911": {
+      "category": "Bijouterie",
+      "code": "190",
+      "description": "Precio de par,aros plateados con stras ",
+      "mediaList": [
+        "media/prod_179.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_180.jpg",
+      "name": "Aros ",
+      "price": 2500,
+      "subcategory": "Aros"
+    },
+    "prod_1795146432520": {
+      "category": "Bijouterie",
+      "code": "191",
+      "description": "Aros corazón engarzados colgantes,colores varios (consultar)",
+      "mediaList": [
+        "media/prod_181.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_182.jpg",
+      "name": "Aros ",
+      "price": 3500,
+      "subcategory": "Aros"
+    },
+    "prod_1795146518110": {
+      "category": "Bijouterie",
+      "code": "192",
+      "description": "Aros ojitos colgantes,diseños varios\n(Consultar)",
+      "mediaList": [
+        "media/prod_183.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_184.jpg",
+      "name": "Aros ",
+      "price": 2200,
+      "subcategory": "Aros"
+    },
+    "prod_1795146573718": {
+      "category": "Bijouterie",
+      "code": "193",
+      "description": "Cadenas en acero blanco\nPrecio por unidad",
+      "mediaList": [
+        "media/prod_185.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_186.jpg",
+      "name": "Cadenas ",
+      "price": 1100,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795146627682": {
+      "category": "Bijouterie",
+      "code": "194",
+      "description": "Trabas metal modelos varios \n(Consultar)",
+      "mediaList": [
+        "media/prod_187.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_188.jpg",
+      "name": "Trabas ",
+      "price": 2400,
+      "subcategory": "Coleros y trabas"
+    },
+    "prod_1795146656544": {
+      "category": "Bijouterie",
+      "code": "195",
+      "description": "Trabas metal dorados ,modelos varios)\nConsultar",
+      "mediaList": [
+        "media/prod_189.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_190.jpg",
+      "name": "Trabas ",
+      "price": 2400,
+      "subcategory": "Coleros y trabas"
+    },
+    "prod_1795146731445": {
+      "category": "Marroquinería",
+      "code": "196",
+      "description": "Monederos con aplique muñequita",
+      "mediaList": [
+        "media/prod_191.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_192.jpg",
+      "name": "Monederos ",
+      "price": 1200,
+      "subcategory": "Monederos"
+    },
+    "prod_1795146777822": {
+      "category": "Marroquinería",
+      "code": "197",
+      "description": "Monederos ,diseños varios \nConsultar ",
+      "mediaList": [
+        "media/prod_193.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_194.jpg",
+      "name": "Monederos ",
+      "price": 2000,
+      "subcategory": "Monederos"
+    },
+    "prod_1795147515399": {
+      "category": "Marroquinería",
+      "code": "198",
+      "description": "Monederos diseños varios\nConsultar ",
+      "mediaList": [
+        "media/prod_195.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_196.jpg",
+      "name": "Monederos ",
+      "price": 2000,
+      "subcategory": "Monederos"
+    },
+    "prod_1795147660055": {
+      "category": "Bijouterie",
+      "code": "199",
+      "description": "Cadena 1 metro plateada",
+      "mediaList": [
+        "media/prod_197.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_198.jpg",
+      "name": "Cadenas ",
+      "price": 2200,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795147728918": {
+      "category": "Bijouterie",
+      "code": "200",
+      "description": "Cadenas chatas 50 cm plateadas ",
+      "mediaList": [
+        "media/prod_199.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_200.jpg",
+      "name": "Cadenas ",
+      "price": 1300,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795220433614": {
+      "category": "Bijouterie",
+      "code": "201",
+      "description": "Cadena espejito plateadas 45 cm",
+      "mediaList": [
+        "media/prod_201.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_202.jpg",
+      "name": "Cadenas ",
+      "price": 800,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795220478075": {
+      "category": "Bijouterie",
+      "code": "202",
+      "description": "Cadena plateada 70 cm",
+      "mediaList": [
+        "media/prod_203.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_204.jpg",
+      "name": "Cadenas",
+      "price": 1500,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795220713027": {
+      "category": "Bijouterie",
+      "code": "203",
+      "description": "Cadena plateada 60 cm",
+      "mediaList": [
+        "media/prod_205.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_206.jpg",
+      "name": "Cadenas ",
+      "price": 1500,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795220746394": {
+      "category": "Bijouterie",
+      "code": "204",
+      "description": "Cadena plateada 55 cm",
+      "mediaList": [
+        "media/prod_207.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_208.jpg",
+      "name": "Cadenas ",
+      "price": 1200,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795220791883": {
+      "category": "Bijouterie",
+      "code": "205",
+      "description": "Cadena plateada 55 cm",
+      "mediaList": [
+        "media/prod_209.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_210.jpg",
+      "name": "Cadenas ",
+      "price": 1200,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795220828945": {
+      "category": "Bijouterie",
+      "code": "206",
+      "description": "Cadena plateadas con pelotitas 50 cm",
+      "mediaList": [
+        "media/prod_211.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_212.jpg",
+      "name": "Cadenas ",
+      "price": 1000,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795220911029": {
+      "category": "Bijouterie",
+      "code": "207",
+      "description": "Cadena colita de rata con pelotitas plateadas ",
+      "mediaList": [
+        "media/prod_213.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_214.jpg",
+      "name": "Cadenas ",
+      "price": 1500,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795220966618": {
+      "category": "Bijouterie",
+      "code": "208",
+      "description": "Cadena plateadas colitas de rata con pelotitas chicas ",
+      "mediaList": [
+        "media/prod_215.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_216.jpg",
+      "name": "Cadenas ",
+      "price": 1300,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795221006345": {
+      "category": "Bijouterie",
+      "code": "209",
+      "description": "Cadena dorada 50 cm",
+      "mediaList": [
+        "media/prod_217.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_218.jpg",
+      "name": "Cadenas ",
+      "price": 2600,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795221069227": {
+      "category": "Bijouterie",
+      "code": "210",
+      "description": "Cadena dorada 55 cm",
+      "mediaList": [
+        "media/prod_219.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_220.jpg",
+      "name": "Cadenas ",
+      "price": 2400,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795221140576": {
+      "category": "Bijouterie",
+      "code": "211",
+      "description": "Cadena dorada 55 cm",
+      "mediaList": [
+        "media/prod_221.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_222.jpg",
+      "name": "Cadenas ",
+      "price": 2800,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795221181140": {
+      "category": "Bijouterie",
+      "code": "212",
+      "description": "Cadena dorada 50 cm",
+      "mediaList": [
+        "media/prod_223.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_224.jpg",
+      "name": "Cadenas ",
+      "price": 2200,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795221232472": {
+      "category": "Bijouterie",
+      "code": "213",
+      "description": "Cadena dorada acero 55 cm ",
+      "mediaList": [
+        "media/prod_225.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_226.jpg",
+      "name": "Cadenas ",
+      "price": 2300,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795221312904": {
+      "category": "Bijouterie",
+      "code": "214",
+      "description": "Cadena dorada 45 cm ",
+      "mediaList": [
+        "media/prod_227.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_228.jpg",
+      "name": "Cademas",
+      "price": 2200,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795221359868": {
+      "category": "Bijouterie",
+      "code": "215",
+      "description": "Cadena dorada acero 45 cm ",
+      "mediaList": [
+        "media/prod_229.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_230.jpg",
+      "name": "Cadenas ",
+      "price": 2900,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795221390717": {
+      "category": "Bijouterie",
+      "code": "216",
+      "description": "Cadena dorada acero 45 cm ",
+      "mediaList": [
+        "media/prod_231.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_232.jpg",
+      "name": "Cadenas ",
+      "price": 1600,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795221426328": {
+      "category": "Bijouterie",
+      "code": "217",
+      "description": "Cadena de acero dorada 45 cm",
+      "mediaList": [
+        "media/prod_233.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_234.jpg",
+      "name": "Cadenas ",
+      "price": 2400,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795221458903": {
+      "category": "Bijouterie",
+      "code": "218",
+      "description": "Cadena de acero dorada 45 cm",
+      "mediaList": [
+        "media/prod_235.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_236.jpg",
+      "name": "Cadenas ",
+      "price": 2000,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795221549020": {
+      "category": "Bijouterie",
+      "code": "219",
+      "description": "Cadena dorada acero 55 cm ",
+      "mediaList": [
+        "media/prod_237.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_238.jpg",
+      "name": "Cadenas ",
+      "price": 2700,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795221596533": {
+      "category": "Bijouterie",
+      "code": "220",
+      "description": "Cadena de acero 55 cm ",
+      "mediaList": [
+        "media/prod_239.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_240.jpg",
+      "name": "Cadenas ",
+      "price": 2400,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795221658535": {
+      "category": "Bijouterie",
+      "code": "221",
+      "description": "Cadena de acero dorada 48 cm",
+      "mediaList": [
+        "media/prod_241.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_242.jpg",
+      "name": "Cadenas ",
+      "price": 2600,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795221703471": {
+      "category": "Bijouterie",
+      "code": "222",
+      "description": "Cadena de acero dorada 55 cm",
+      "mediaList": [
+        "media/prod_243.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_244.jpg",
+      "name": "Cadenas ",
+      "price": 2400,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795221740314": {
+      "category": "Bijouterie",
+      "code": "223",
+      "description": "Cadena dorada acero 60 cm ",
+      "mediaList": [
+        "media/prod_245.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_246.jpg",
+      "name": "Cadenas ",
+      "price": 4000,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795221794756": {
+      "category": "Bijouterie",
+      "code": "224",
+      "description": "Cadena de acero dorada 50 cm ",
+      "mediaList": [
+        "media/prod_247.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_248.jpg",
+      "name": "Cadenas ",
+      "price": 2600,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795221852439": {
+      "category": "Bijouterie",
+      "code": "225",
+      "description": "Cadena de acero dorada 45 cm ",
+      "mediaList": [
+        "media/prod_249.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_250.jpg",
+      "name": "Cadenas ",
+      "price": 2200,
+      "subcategory": "Cadenas"
+    },
+    "prod_1795222004478": {
+      "category": "Bijouterie",
+      "code": "226",
+      "description": "Dijes de acero inoxidable (modelos varios)\nConsultar ",
+      "mediaList": [
+        "media/prod_251.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_252.jpg",
+      "name": "Dijes ",
+      "price": 600,
+      "subcategory": "Dijes"
+    },
+    "prod_1795222077655": {
+      "category": "Bijouterie",
+      "code": "227",
+      "description": "Dije cruz acero quirúrgico ",
+      "mediaList": [
+        "media/prod_253.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_254.jpg",
+      "name": "Dijes ",
+      "price": 850,
+      "subcategory": "Dijes"
+    },
+    "prod_1795222134633": {
+      "category": "Bijouterie",
+      "code": "228",
+      "description": "Dije de acero inoxidable familia",
+      "mediaList": [
+        "media/prod_255.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_256.jpg",
+      "name": "Dijes ",
+      "price": 1200,
+      "subcategory": "Dijes"
+    },
+    "prod_1795222178396": {
+      "category": "Bijouterie",
+      "code": "229",
+      "description": "Dije de acero inoxidable familia",
+      "mediaList": [
+        "media/prod_257.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_258.jpg",
+      "name": "Dijes ",
+      "price": 1200,
+      "subcategory": "Dijes"
+    },
+    "prod_1795222255443": {
+      "category": "Bijouterie",
+      "code": "230",
+      "description": "Conjuntos de acero (modelos varios)\nConsultar",
+      "mediaList": [
+        "media/prod_259.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_260.jpg",
+      "name": "Conjuntos ",
+      "price": 1600,
+      "subcategory": "Conjuntos"
+    },
+    "prod_1795222341321": {
+      "category": "Bijouterie",
+      "code": "231",
+      "description": "Conjuntos acero (modelos varios)\nConsultar",
+      "mediaList": [
+        "media/prod_261.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_262.jpg",
+      "name": "Conjuntos",
+      "price": 1600,
+      "subcategory": "Conjuntos"
+    },
+    "prod_1795222453370": {
+      "category": "Bijouterie",
+      "code": "232",
+      "description": "Conjuntos de acero dorados (modelos varios)\nConsultar ",
+      "mediaList": [
+        "media/prod_263.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_264.jpg",
+      "name": "Conjuntos ",
+      "price": 1900,
+      "subcategory": "Conjuntos"
+    },
+    "prod_1795222560696": {
+      "category": "Bijouterie",
+      "code": "233",
+      "description": "Pulsera hilo rojo,dije ojitos\nPrecio unitario ",
+      "mediaList": [
+        "media/prod_265.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_266.jpg",
+      "name": "Pulseras ",
+      "price": 950,
+      "subcategory": "Pulseras"
+    },
+    "prod_1795222773677": {
+      "category": "Bijouterie",
+      "code": "234",
+      "description": "Pulsera de acero(modelos varios)\nConsultar ",
+      "mediaList": [
+        "media/prod_267.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_268.jpg",
+      "name": "Pulseras ",
+      "price": 1500,
+      "subcategory": "Pulseras"
+    },
+    "prod_1795222812065": {
+      "category": "Bijouterie",
+      "code": "235",
+      "description": "",
+      "mediaList": [
+        "media/prod_269.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_270.jpg",
+      "name": "Pulseras ",
+      "price": 1,
+      "subcategory": "Pulseras"
+    },
+    "prod_1795222883913": {
+      "category": "Bijouterie",
+      "code": "236",
+      "description": "Trabas metal modelos varios \nConsultar",
+      "mediaList": [
+        "media/prod_271.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_272.jpg",
+      "name": "Trabas ",
+      "price": 2800,
+      "subcategory": "Coleros y trabas"
+    },
+    "prod_1795222927841": {
+      "category": "Bijouterie",
+      "code": "237",
+      "description": "Trabas metal modelos varios \nConsultar ",
+      "mediaList": [
+        "media/prod_273.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_274.jpg",
+      "name": "Trabas ",
+      "price": 2800,
+      "subcategory": "Coleros y trabas"
+    },
+    "prod_1795222973004": {
+      "category": "Bijouterie",
+      "code": "238",
+      "description": "Trabas metal modelos varios \nConsultar ",
+      "mediaList": [
+        "media/prod_275.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_276.jpg",
+      "name": "Trabas ",
+      "price": 2800,
+      "subcategory": "Coleros y trabas"
+    },
+    "prod_1795223017395": {
+      "category": "Bijouterie",
+      "code": "239",
+      "description": "Aros de acero inoxidable (modelos varios)\nConsultar",
+      "mediaList": [
+        "media/prod_277.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_278.jpg",
+      "name": "Aros ",
+      "price": 1600,
+      "subcategory": "Aros"
+    },
+    "prod_1795223070247": {
+      "category": "Bijouterie",
+      "code": "240",
+      "description": "Aros de acero inoxidable (modelos varios)\nConsultar",
+      "mediaList": [
+        "media/prod_279.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_280.jpg",
+      "name": "Aros ",
+      "price": 1600,
+      "subcategory": "Aros"
+    },
+    "prod_1795223103500": {
+      "category": "Bijouterie",
+      "code": "241",
+      "description": "Aros de acero inoxidable (modelos varios)\nConsultar",
+      "mediaList": [
+        "media/prod_281.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_282.jpg",
+      "name": "Aros ",
+      "price": 1600,
+      "subcategory": "Aros"
+    },
+    "prod_1795223156317": {
+      "category": "Bijouterie",
+      "code": "242",
+      "description": "Aros de acero inoxidable (modelos varios)\nConsultar",
+      "mediaList": [
+        "media/prod_283.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_284.jpg",
+      "name": "Aros ",
+      "price": 1600,
+      "subcategory": "Aros"
+    },
+    "prod_1795223228539": {
+      "category": "Bijouterie",
+      "code": "243",
+      "description": "Aros de acero inoxidable (modelos varios)\nConsultar",
+      "mediaList": [
+        "media/prod_285.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_286.jpg",
+      "name": "Aros ",
+      "price": 1600,
+      "subcategory": "Aros"
+    },
+    "prod_1795223280327": {
+      "category": "Bijouterie",
+      "code": "244",
+      "description": "Aros de acero inoxidable dorados (modelos varios)\nConsultar",
+      "mediaList": [
+        "media/prod_287.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_288.jpg",
+      "name": "Aros ",
+      "price": 1800,
+      "subcategory": "Aros"
+    },
+    "prod_1795223333612": {
+      "category": "Bijouterie",
+      "code": "245",
+      "description": "Aros de acero inoxidable dorados (modelos varios)\nConsultar",
+      "mediaList": [
+        "media/prod_289.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_290.jpg",
+      "name": "Aros ",
+      "price": 1800,
+      "subcategory": "Aros"
+    },
+    "prod_1795223377581": {
+      "category": "Bijouterie",
+      "code": "246",
+      "description": "Aros de acero inoxidable dorados (modelos varios)\nConsultar",
+      "mediaList": [
+        "media/prod_291.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_292.jpg",
+      "name": "Aros ",
+      "price": 1800,
+      "subcategory": "Aros"
+    },
+    "prod_1795223416629": {
+      "category": "Bijouterie",
+      "code": "247",
+      "description": "Aros de acero inoxidable dorados (modelos varios)\nConsultar",
+      "mediaList": [
+        "media/prod_293.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_294.jpg",
+      "name": "Aros ",
+      "price": 1800,
+      "subcategory": "Aros"
+    },
+    "prod_1795223519491": {
+      "category": "Bijouterie",
+      "code": "248",
+      "description": "Aros de acero inoxidable dorados (modelos varios)\nConsultar",
+      "mediaList": [
+        "media/prod_295.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_296.jpg",
+      "name": "Aros ",
+      "price": 1800,
+      "subcategory": "Aros"
+    },
+    "prod_1795223569950": {
+      "category": "Bijouterie",
+      "code": "249",
+      "description": "Aros de acero inoxidable dorados (modelos varios)\nConsultar",
+      "mediaList": [
+        "media/prod_297.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_298.jpg",
+      "name": "Aros ",
+      "price": 1800,
+      "subcategory": "Aros"
+    },
+    "prod_1795223611940": {
+      "category": "Bijouterie",
+      "code": "250",
+      "description": "Dije de acero macizo ",
+      "mediaList": [
+        "media/prod_299.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_300.jpg",
+      "name": "Dijes ",
+      "price": 1000,
+      "subcategory": "Dijes"
+    },
+    "prod_1795223660267": {
+      "category": "Bijouterie",
+      "code": "251",
+      "description": "Dijes (modelos varios)\nConsultar",
+      "mediaList": [
+        "media/prod_301.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_302.jpg",
+      "name": "Dijes ",
+      "price": 800,
+      "subcategory": "Dijes"
+    },
+    "prod_1795223693538": {
+      "category": "Bijouterie",
+      "code": "252",
+      "description": "Dijes (modelos varios)\nConsultar",
+      "mediaList": [
+        "media/prod_303.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_304.jpg",
+      "name": "Dijes ",
+      "price": 800,
+      "subcategory": "Dijes"
+    },
+    "prod_1795223726757": {
+      "category": "Bijouterie",
+      "code": "253",
+      "description": "Dijes (modelos varios)\nConsultar",
+      "mediaList": [
+        "media/prod_305.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_306.jpg",
+      "name": "Dijes ",
+      "price": 800,
+      "subcategory": "Dijes"
+    },
+    "prod_1795223764708": {
+      "category": "Bijouterie",
+      "code": "254",
+      "description": "Dijes (modelos varios)\nConsultar",
+      "mediaList": [
+        "media/prod_307.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_308.jpg",
+      "name": "Dijes ",
+      "price": 800,
+      "subcategory": "Dijes"
+    },
+    "prod_1795223811092": {
+      "category": "Bijouterie",
+      "code": "255",
+      "description": "Pulseras plateadas acero quirúrgico modelos varios consultar ",
+      "mediaList": [
+        "media/prod_309.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_310.jpg",
+      "name": "Pulseras ",
+      "price": 1400,
+      "subcategory": "Pulseras"
+    },
+    "prod_1795223863809": {
+      "category": "Bijouterie",
+      "code": "256",
+      "description": "Trabas metal modelos varios \nConsultar ",
+      "mediaList": [
+        "media/prod_311.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_312.jpg",
+      "name": "Trabas ",
+      "price": 2400,
+      "subcategory": "Coleros y trabas"
+    },
+    "prod_1795223982070": {
+      "category": "Bijouterie",
+      "code": "257",
+      "description": "Trabas metal modelos varios \nConsultar ",
+      "mediaList": [
+        "media/prod_313.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_314.jpg",
+      "name": "Trabas ",
+      "price": 2400,
+      "subcategory": "Coleros y trabas"
+    },
+    "prod_1795224018111": {
+      "category": "Bijouterie",
+      "code": "258",
+      "description": "Trabas metal modelos varios \nConsultar ",
+      "mediaList": [
+        "media/prod_315.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_316.jpg",
+      "name": "Trabas ",
+      "price": 2800,
+      "subcategory": "Coleros y trabas"
+    },
+    "prod_1795224053091": {
+      "category": "Bijouterie",
+      "code": "259",
+      "description": "Trabas metal modelos varios \nConsultar ",
+      "mediaList": [
+        "media/prod_317.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_318.jpg",
+      "name": "Trabas ",
+      "price": 2800,
+      "subcategory": "Coleros y trabas"
+    },
+    "prod_1795224110641": {
+      "category": "Bijouterie",
+      "code": "260",
+      "description": "Trabas metal modelos varios \nConsultar ",
+      "mediaList": [
+        "media/prod_319.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_320.jpg",
+      "name": "Trabas ",
+      "price": 2800,
+      "subcategory": "Coleros y trabas"
+    },
+    "prod_1795224162009": {
+      "category": "Bijouterie",
+      "code": "261",
+      "description": "Tobilleras modelos varios \nConsultar ",
+      "mediaList": [
+        "media/prod_321.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_322.jpg",
+      "name": "Tobilleras ",
+      "price": 1600,
+      "subcategory": "Tobilleras"
+    },
+    "prod_1795224281219": {
+      "category": "Bijouterie",
+      "code": "262",
+      "description": "Arqueadores ",
+      "mediaList": [
+        "media/prod_323.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_324.jpg",
+      "name": "Arqueadores",
+      "price": 1000,
+      "subcategory": "Accesorios"
+    },
+    "prod_1795224329240": {
+      "category": "Bijouterie",
+      "code": "263",
+      "description": "Tiara",
+      "mediaList": [
+        "media/prod_325.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_326.jpg",
+      "name": "Tiara ",
+      "price": 1500,
+      "subcategory": "Accesorios"
+    },
+    "prod_1795224376182": {
+      "category": "Marroquinería",
+      "code": "264",
+      "description": "Monederos diseños varios \nConsultar ",
+      "mediaList": [
+        "media/prod_327.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_328.jpg",
+      "name": "Monederos ",
+      "price": 1500,
+      "subcategory": "Monederos"
+    },
+    "prod_1795224461704": {
+      "category": "Marroquinería",
+      "code": "265",
+      "description": "Colores varios ",
+      "mediaList": [
+        "media/prod_329.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_330.jpg",
+      "name": "Monederos ",
+      "price": 1200,
+      "subcategory": "Monederos"
+    },
+    "prod_1795224499332": {
+      "category": "Bijouterie",
+      "code": "266",
+      "description": "Aros colgantes dije mariposas\nPrecio unitario \nColores varios ",
+      "mediaList": [
+        "media/prod_331.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_332.jpg",
+      "name": "Aros ",
+      "price": 2400,
+      "subcategory": "Aros"
+    },
+    "prod_1795224574962": {
+      "category": "Bijouterie",
+      "code": "267",
+      "description": "Aros acero modelos varios \nConsultar ",
+      "mediaList": [
+        "media/prod_333.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_334.jpg",
+      "name": "Aros ",
+      "price": 1500,
+      "subcategory": "Aros"
+    },
+    "prod_1795224775363": {
+      "category": "Bijouterie",
+      "code": "268",
+      "description": "Aros acero mariposa\nColores varios \nConsultar \nPrecio unitario ",
+      "mediaList": [
+        "media/prod_335.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_336.jpg",
+      "name": "Aros ",
+      "price": 1200,
+      "subcategory": "Aros"
+    },
+    "prod_1795224843746": {
+      "category": "Bijouterie",
+      "code": "269",
+      "description": "Piercing acero dorado\nBlister surtido x 12",
+      "mediaList": [
+        "media/prod_337.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_338.jpg",
+      "name": "Piercing ",
+      "price": 4000,
+      "subcategory": "Piercing"
+    },
+    "prod_1795224950676": {
+      "category": "Bijouterie",
+      "code": "270",
+      "description": "",
+      "mediaList": [
+        "media/prod_339.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_340.jpg",
+      "name": "Piercing ",
+      "price": 1,
+      "subcategory": "Piercing"
+    },
+    "prod_1795225091624": {
+      "category": "Bijouterie",
+      "code": "271",
+      "description": "",
+      "mediaList": [
+        "media/prod_341.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_342.jpg",
+      "name": "Piercing ",
+      "price": 1,
+      "subcategory": "Piercing"
+    },
+    "prod_1795225159553": {
+      "category": "Bijouterie",
+      "code": "272",
+      "description": "",
+      "mediaList": [
+        "media/prod_343.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_344.jpg",
+      "name": "Aros ",
+      "price": 1,
+      "subcategory": "Aros"
+    },
+    "prod_1795225226838": {
+      "category": "Bijouterie",
+      "code": "273",
+      "description": "Aros acero dorados\nPrecio unitario ",
+      "mediaList": [
+        "media/prod_345.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_346.jpg",
+      "name": "Aros ",
+      "price": 2500,
+      "subcategory": "Aros"
+    },
+    "prod_1795225261330": {
+      "category": "Bijouterie",
+      "code": "274",
+      "description": "Aros de acero dorados \nCon perla",
+      "mediaList": [
+        "media/prod_347.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_348.jpg",
+      "name": "Aros ",
+      "price": 2500,
+      "subcategory": "Aros"
+    },
+    "prod_1795225296213": {
+      "category": "Bijouterie",
+      "code": "275",
+      "description": "Aros de acero dorado\nPrecio unitario (par)",
+      "mediaList": [
+        "media/prod_349.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_350.jpg",
+      "name": "Aros ",
+      "price": 2900,
+      "subcategory": "Aros"
+    },
+    "prod_1795225335536": {
+      "category": "Bijouterie",
+      "code": "276",
+      "description": "Aros de acero inoxidable \nPrecio unitario (par)",
+      "mediaList": [
+        "media/prod_351.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_352.jpg",
+      "name": "Aros ",
+      "price": 3000,
+      "subcategory": "Aros"
+    },
+    "prod_1795225371922": {
+      "category": "Bijouterie",
+      "code": "277",
+      "description": "Aros de acero inoxidable \nPrecio unitario (par)",
+      "mediaList": [
+        "media/prod_353.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_354.jpg",
+      "name": "Aros ",
+      "price": 3000,
+      "subcategory": "Aros"
+    },
+    "prod_1795225485896": {
+      "category": "Bijouterie",
+      "code": "278",
+      "description": "Aros de acero inoxidable \nPrecio unitario (par)",
+      "mediaList": [
+        "media/prod_355.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_356.jpg",
+      "name": "Aros ",
+      "price": 3000,
+      "subcategory": "Aros"
+    },
+    "prod_1795225523104": {
+      "category": "Bijouterie",
+      "code": "279",
+      "description": "Aros de acero inoxidable \nPrecio unitario (par)",
+      "mediaList": [
+        "media/prod_357.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_358.jpg",
+      "name": "Aros ",
+      "price": 3000,
+      "subcategory": ""
+    },
+    "prod_1795225573940": {
+      "category": "Bijouterie",
+      "code": "280",
+      "description": "Aros de acero inoxidable \nPrecio unitario (par)",
+      "mediaList": [
+        "media/prod_359.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_360.jpg",
+      "name": "Aros ",
+      "price": 2500,
+      "subcategory": "Aros"
+    },
+    "prod_1795225619506": {
+      "category": "Bijouterie",
+      "code": "281",
+      "description": "Aros de acero inoxidable \nPrecio unitario (par)",
+      "mediaList": [
+        "media/prod_361.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_362.jpg",
+      "name": "Aros ",
+      "price": 3000,
+      "subcategory": "Aros"
+    },
+    "prod_1795225669369": {
+      "category": "Bijouterie",
+      "code": "282",
+      "description": "Aros de acero inoxidable,dijes ojitos \nPrecio unitario (par)",
+      "mediaList": [
+        "media/prod_363.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_364.jpg",
+      "name": "Aros ",
+      "price": 2200,
+      "subcategory": "Aros"
+    },
+    "prod_1795225702866": {
+      "category": "Bijouterie",
+      "code": "283",
+      "description": "Aros de acero inoxidable \nPrecio unitario (par)",
+      "mediaList": [
+        "media/prod_365.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_366.jpg",
+      "name": "Aros ",
+      "price": 2900,
+      "subcategory": "Aros"
+    },
+    "prod_1795225739526": {
+      "category": "Bijouterie",
+      "code": "284",
+      "description": "Aros de acero \nPrecio unitario (par)",
+      "mediaList": [
+        "media/prod_367.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_368.jpg",
+      "name": "Aros ",
+      "price": 2500,
+      "subcategory": "Aros"
+    },
+    "prod_1795225782320": {
+      "category": "Bijouterie",
+      "code": "285",
+      "description": "Aros de acero inoxidable \nPrecio unitario (par)",
+      "mediaList": [
+        "media/prod_369.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_370.jpg",
+      "name": "Aros",
+      "price": 3000,
+      "subcategory": "Aros"
+    },
+    "prod_1795225819139": {
+      "category": "Bijouterie",
+      "code": "286",
+      "description": "Aros imán\nPrecio unitario (par)",
+      "mediaList": [
+        "media/prod_371.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_372.jpg",
+      "name": "Aros ",
+      "price": 300,
+      "subcategory": "Aros"
+    },
+    "prod_1796081790699": {
+      "category": "Juguetería",
+      "code": "287",
+      "description": "Consultar detalles",
+      "mediaList": [
+        "media/prod_373.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_374.jpg",
+      "name": "Muñeca",
+      "price": 3800,
+      "subcategory": "Ofertas"
+    },
+    "prod_1796081835568": {
+      "category": "Juguetería",
+      "code": "288",
+      "description": "Consultar detalles",
+      "mediaList": [
+        "media/prod_375.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_376.jpg",
+      "name": "Squishy",
+      "price": 2500,
+      "subcategory": "Ofertas"
+    },
+    "prod_1796081908453": {
+      "category": "Juguetería",
+      "code": "289",
+      "description": "Consultar detalled",
+      "mediaList": [
+        "media/prod_377.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_378.jpg",
+      "name": "Pistolita lanza hidrogel",
+      "price": 2500,
+      "subcategory": "Ofertas"
+    },
+    "prod_1796082017399": {
+      "category": "Juguetería",
+      "code": "290",
+      "description": "Consultar detalles",
+      "mediaList": [
+        "media/prod_379.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_380.jpg",
+      "name": "Sellitos",
+      "price": 4500,
+      "subcategory": "Ofertas"
+    },
+    "prod_1796082069633": {
+      "category": "Juguetería",
+      "code": "291",
+      "description": "Consultar detalles",
+      "mediaList": [
+        "media/prod_381.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_382.jpg",
+      "name": "Linterna en blister",
+      "price": 7000,
+      "subcategory": "Ofertas"
+    },
+    "prod_1796082158511": {
+      "category": "Juguetería",
+      "code": "292",
+      "description": "Cuaderno 48 hojas",
+      "mediaList": [
+        "media/prod_383.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_384.jpg",
+      "name": "Cuaderno 48 hojas",
+      "price": 850,
+      "subcategory": "Librería"
+    },
+    "prod_1796129248861": {
+      "category": "Bijouterie",
+      "code": "293",
+      "description": "Anillos de acero (formas)\nPlateados",
+      "mediaList": [
+        "media/prod_385.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_386.jpg",
+      "name": "Anillos de acero",
+      "price": 500,
+      "subcategory": "Anillos"
+    },
+    "prod_1796129332541": {
+      "category": "Bijouterie",
+      "code": "294",
+      "description": "Anillos de acero (formas)\nPlateados",
+      "mediaList": [
+        "media/prod_387.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_388.jpg",
+      "name": "Anillos de acero",
+      "price": 500,
+      "subcategory": "Anillos"
+    },
+    "prod_1796129367040": {
+      "category": "Bijouterie",
+      "code": "295",
+      "description": "Anillos de acero (formas)\nPlateados",
+      "mediaList": [
+        "media/prod_389.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_390.jpg",
+      "name": "Anillos de acero",
+      "price": 500,
+      "subcategory": "Anillos"
+    },
+    "prod_1796129403422": {
+      "category": "Bijouterie",
+      "code": "296",
+      "description": "Anillos de acero (formas)\nPlateados",
+      "mediaList": [
+        "media/prod_391.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_392.jpg",
+      "name": "Anillos de acero",
+      "price": 500,
+      "subcategory": "Anillos"
+    },
+    "prod_1796129453771": {
+      "category": "Bijouterie",
+      "code": "297",
+      "description": "Anillos de acero (formas)\nPlateados",
+      "mediaList": [
+        "media/prod_393.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_394.jpg",
+      "name": "Anillos de acero",
+      "price": 500,
+      "subcategory": "Anillos"
+    },
+    "prod_1796129499873": {
+      "category": "Bijouterie",
+      "code": "298",
+      "description": "Anillos de acero (formas)\nPlateados",
+      "mediaList": [
+        "media/prod_395.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_396.jpg",
+      "name": "Anillos de acero",
+      "price": 500,
+      "subcategory": "Anillos"
+    },
+    "prod_1796129533162": {
+      "category": "Bijouterie",
+      "code": "299",
+      "description": "Anillos de acero (formas)\nPlateados",
+      "mediaList": [
+        "media/prod_397.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_398.jpg",
+      "name": "Anillos de acero",
+      "price": 500,
+      "subcategory": "Anillos"
+    },
+    "prod_1796129989767": {
+      "category": "Bijouterie",
+      "code": "300",
+      "description": "Anillos de acero dorados (formas)",
+      "mediaList": [
+        "media/prod_399.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_400.jpg",
+      "name": "Anillos de acero dorados",
+      "price": 800,
+      "subcategory": "Anillos"
+    },
+    "prod_1796130020078": {
+      "category": "Bijouterie",
+      "code": "301",
+      "description": "Anillos de acero dorados (formas)",
+      "mediaList": [
+        "media/prod_401.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_402.jpg",
+      "name": "Anillos de acero dorados",
+      "price": 800,
+      "subcategory": "Anillos"
+    },
+    "prod_1796130044098": {
+      "category": "Bijouterie",
+      "code": "302",
+      "description": "Anillos de acero dorados (formas)",
+      "mediaList": [
+        "https://via.placeholder.com/300"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "https://via.placeholder.com/300",
+      "name": "Anillos de acero dorados",
+      "price": 800,
+      "subcategory": "Anillos"
+    },
+    "prod_1796130070847": {
+      "category": "Bijouterie",
+      "code": "303",
+      "description": "Anillos de acero dorados (formas)",
+      "mediaList": [
+        "media/prod_403.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_404.jpg",
+      "name": "Anillos de acero dorados",
+      "price": 800,
+      "subcategory": "Anillos"
+    },
+    "prod_1796130100887": {
+      "category": "Bijouterie",
+      "code": "304",
+      "description": "Anillos de acero dorados (formas)",
+      "mediaList": [
+        "media/prod_405.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_406.jpg",
+      "name": "Anillos de acero dorados",
+      "price": 800,
+      "subcategory": "Anillos"
+    },
+    "prod_1796130131186": {
+      "category": "Bijouterie",
+      "code": "305",
+      "description": "Anillos de acero dorados (formas)",
+      "mediaList": [
+        "media/prod_407.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_408.jpg",
+      "name": "Anillos de acero dorados",
+      "price": 800,
+      "subcategory": "Anillos"
+    },
+    "prod_1796130166764": {
+      "category": "Bijouterie",
+      "code": "306",
+      "description": "Anillos de acero dorados (formas)",
+      "mediaList": [
+        "media/prod_409.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_410.jpg",
+      "name": "Anillos de acero dorados",
+      "price": 800,
+      "subcategory": "Anillos"
+    },
+    "prod_1796130202424": {
+      "category": "Bijouterie",
+      "code": "307",
+      "description": "Anillos de acero dorados (formas)\nAlianzas ",
+      "mediaList": [
+        "media/prod_411.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_412.jpg",
+      "name": "Anillos de acero dorados",
+      "price": 800,
+      "subcategory": "Anillos"
+    },
+    "prod_1796130884927": {
+      "category": "Bijouterie",
+      "code": "308",
+      "description": "Piercing de lengua (dados, pastillas)",
+      "mediaList": [
+        "media/prod_413.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_414.jpg",
+      "name": "Piercing de lengua",
+      "price": 450,
+      "subcategory": "Piercing"
+    },
+    "prod_1796132224221": {
+      "category": "Bijouterie",
+      "code": "309",
+      "description": "Anillos de acero plateados con stras",
+      "mediaList": [
+        "media/prod_415.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_416.jpg",
+      "name": "Anillos de acero",
+      "price": 1700,
+      "subcategory": "Anillos"
+    },
+    "prod_1796132272192": {
+      "category": "Bijouterie",
+      "code": "310",
+      "description": "Anillos de acero plateados con stras",
+      "mediaList": [
+        "media/prod_417.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_418.jpg",
+      "name": "Anillos de acero",
+      "price": 1700,
+      "subcategory": "Anillos"
+    },
+    "prod_1796132333007": {
+      "category": "Bijouterie",
+      "code": "311",
+      "description": "Anillos de acero plateados con stras",
+      "mediaList": [
+        "media/prod_419.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_420.jpg",
+      "name": "Anillos de acero",
+      "price": 1700,
+      "subcategory": "Anillos"
+    },
+    "prod_1796132378496": {
+      "category": "Bijouterie",
+      "code": "312",
+      "description": "Anillos de acero plateados con stras",
+      "mediaList": [
+        "media/prod_421.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_422.jpg",
+      "name": "Anillos de acero",
+      "price": 1700,
+      "subcategory": "Anillos"
+    },
+    "prod_1796132422630": {
+      "category": "Bijouterie",
+      "code": "313",
+      "description": "Anillos de acero plateados con stras",
+      "mediaList": [
+        "media/prod_423.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_424.jpg",
+      "name": "Anillos de acero",
+      "price": 1700,
+      "subcategory": "Anillos"
+    },
+    "prod_1796132768822": {
+      "category": "Bijouterie",
+      "code": "314",
+      "description": "Anillos de calaveras(no acero)",
+      "mediaList": [
+        "media/prod_425.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_426.jpg",
+      "name": "Anillos",
+      "price": 1300,
+      "subcategory": "Anillos"
+    },
+    "prod_1796132826985": {
+      "category": "Bijouterie",
+      "code": "315",
+      "description": "Anillos de acero (giratorios padre nuestro)",
+      "mediaList": [
+        "media/prod_427.jpg"
+      ],
+      "mediaType": "image",
+      "mediaUrl": "media/prod_428.jpg",
+      "name": "Anillos de acero",
+      "price": 650,
+      "subcategory": "Anillos"
+    }
+  },
+  "categories": {
+    "Bijouterie": [
+      "Aros",
+      "Piercing",
+      "Coleros y trabas",
+      "Pulseras",
+      "Cadenas",
+      "Accesorios",
+      "Anillos",
+      "Dijes",
+      "Conjuntos",
+      "Tobilleras"
+    ],
+    "Juguetería": [
+      "Cartas",
+      "Novedades",
+      "Ofertas",
+      "Librería"
+    ],
+    "Marroquinería": [
+      "Monederos"
+    ]
+  },
+  "banner": [
+    {
+      "type": "image",
+      "url": "media/banner_429.jpg"
+    },
+    {
+      "type": "image",
+      "url": "media/banner_430.jpg"
+    }
+  ],
+  "settings": {
+    "storeName": "Mi Tienda Online",
+    "whatsapp": "3816260347"
+  },
+  "reviews": {
+    "-P6aFsxMNa5FZVjtPqER": {
+      "-P6aGMgsU7rDUr2ipGhj": {
+        "comment": "Precio",
+        "rating": 5,
+        "timestamp": 1794864674377,
+        "user": "Sergio"
+      }
+    }
+  }
+}
