@@ -1,4 +1,5 @@
 {
+  "updatedAt": "2026-12-02T14:20:55.327Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -2794,6 +2795,19 @@
       "name": "Anillos de acero",
       "price": 650,
       "subcategory": "Anillos"
+    },
+    "prod_1796221249744": {
+      "code": "316",
+      "name": "Aros",
+      "price": 1400,
+      "category": "Bijouterie",
+      "subcategory": "Aros",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796221252822_IMG-20261201-WA0093.jpg"
+      ],
+      "mediaUrl": "media/prod_1796221252822_IMG-20261201-WA0093.jpg",
+      "description": "Aros argollas "
     }
   },
   "categories": {
@@ -2828,19 +2842,5 @@
       "type": "image",
       "url": "media/banner_430.jpg"
     }
-  ],
-  "settings": {
-    "storeName": "Mi Tienda Online",
-    "whatsapp": "3816260347"
-  },
-  "reviews": {
-    "-P6aFsxMNa5FZVjtPqER": {
-      "-P6aGMgsU7rDUr2ipGhj": {
-        "comment": "Precio",
-        "rating": 5,
-        "timestamp": 1794864674377,
-        "user": "Sergio"
-      }
-    }
-  }
+  ]
 }
