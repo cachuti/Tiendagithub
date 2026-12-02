@@ -1,11 +1,11 @@
 {
-  "updatedAt": 1796228677578,
+  "updatedAt": 1796228705796,
   "channels": [
     {
       "id": "ch_1796228590105",
       "name": "Prueba",
       "category": "Prueba",
-      "type": "m3u8",
+      "type": "mpd",
       "url": "http://45.235.37.228/discoveryturbosd/index.m3u8",
       "key": "",
       "logo": ""
