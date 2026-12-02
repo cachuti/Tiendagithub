@@ -2809,45 +2809,7 @@
       "mediaUrl": "media/prod_1796221252822_IMG-20261201-WA0093.jpg",
       "description": "Aros argollas "
     },
-    "prod_1796221502133": {
-      "code": "317",
-      "name": "Aros",
-      "price": 2600,
-      "category": "Bijouterie",
-      "subcategory": "Aros",
-      "mediaType": "image",
-      "mediaList": [
-        "media/prod_1796221502135_IMG-20261201-WA0091.jpg"
-      ],
-      "mediaUrl": "media/prod_1796221502135_IMG-20261201-WA0091.jpg",
-      "description": "Consultar "
-    },
-    "prod_1796221503579": {
-      "code": "317",
-      "name": "Aros",
-      "price": 2600,
-      "category": "Bijouterie",
-      "subcategory": "Aros",
-      "mediaType": "image",
-      "mediaList": [
-        "media/prod_1796221503580_IMG-20261201-WA0091.jpg"
-      ],
-      "mediaUrl": "media/prod_1796221503580_IMG-20261201-WA0091.jpg",
-      "description": "Consultar "
-    },
-    "prod_1796221506032": {
-      "code": "318",
-      "name": "Aros",
-      "price": 2600,
-      "category": "Bijouterie",
-      "subcategory": "Aros",
-      "mediaType": "image",
-      "mediaList": [
-        "media/prod_1796221506034_IMG-20261201-WA0091.jpg"
-      ],
-      "mediaUrl": "media/prod_1796221506034_IMG-20261201-WA0091.jpg",
-      "description": "Consultar "
-    }
+    
   },
   "categories": {
     "Bijouterie": [
