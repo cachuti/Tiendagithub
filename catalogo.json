@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:18:33.243Z",
+  "updatedAt": "2026-12-03T02:19:36.087Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3419,6 +3419,19 @@
       ],
       "mediaUrl": "media/prod_1796264310420_IMG-20261202-WA0131.jpg",
       "description": "Camión volcador "
+    },
+    "prod_1796264373007": {
+      "code": "364",
+      "name": "Camioneta 4x4",
+      "price": 4300,
+      "category": "Juguetería",
+      "subcategory": "Ofertas",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796264373010_IMG-20261202-WA0121.jpg"
+      ],
+      "mediaUrl": "media/prod_1796264373010_IMG-20261202-WA0121.jpg",
+      "description": "Camioneta 4x4 "
     }
   },
   "categories": {
