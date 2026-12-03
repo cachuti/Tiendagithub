@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:11:47.355Z",
+  "updatedAt": "2026-12-03T02:12:18.784Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3302,6 +3302,19 @@
       ],
       "mediaUrl": "media/prod_1796263904057_IMG-20261202-WA0110.jpg",
       "description": "Muñeca"
+    },
+    "prod_1796263936321": {
+      "code": "355",
+      "name": "Auto",
+      "price": 2500,
+      "category": "Juguetería",
+      "subcategory": "Ofertas",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796263936321_IMG-20261202-WA0115.jpg"
+      ],
+      "mediaUrl": "media/prod_1796263936321_IMG-20261202-WA0115.jpg",
+      "description": "Volcador"
     }
   },
   "categories": {
