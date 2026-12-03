@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T01:45:13.644Z",
+  "updatedAt": "2026-12-03T01:45:50.441Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3016,6 +3016,19 @@
       ],
       "mediaUrl": "media/prod_1796262310727_IMG-20261201-WA0074.jpg",
       "description": "Consultar "
+    },
+    "prod_1796262347882": {
+      "code": "333",
+      "name": "Abridor",
+      "price": 1350,
+      "category": "Bijouterie",
+      "subcategory": "Aros",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796262347883_IMG-20261201-WA0073.jpg"
+      ],
+      "mediaUrl": "media/prod_1796262347883_IMG-20261201-WA0073.jpg",
+      "description": "Consultar"
     }
   },
   "categories": {
