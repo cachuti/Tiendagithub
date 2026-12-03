@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:09:24.768Z",
+  "updatedAt": "2026-12-03T02:11:47.355Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3289,6 +3289,19 @@
       ],
       "mediaUrl": "media/prod_1796263761795_IMG-20261202-WA0113.jpg",
       "description": "Pistola de agua"
+    },
+    "prod_1796263904055": {
+      "code": "354",
+      "name": "Muñeca",
+      "price": 3500,
+      "category": "Juguetería",
+      "subcategory": "Ofertas",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796263904057_IMG-20261202-WA0110.jpg"
+      ],
+      "mediaUrl": "media/prod_1796263904057_IMG-20261202-WA0110.jpg",
+      "description": "Muñeca"
     }
   },
   "categories": {
