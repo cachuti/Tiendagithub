@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796267661230,
+  "updatedAt": 1796267936451,
   "channels": [
     {
       "id": "ch_1796267564981",
@@ -18,6 +18,15 @@
       "url": "http://45.235.37.227/historyhd/index.m3u8",
       "key": "",
       "logo": "https://firegoapp.lat/logos/logos/history.webp"
+    },
+    {
+      "id": "ch_1796267936450",
+      "name": "Animal planeta",
+      "category": "Cultura",
+      "type": "auto",
+      "url": "http://45.235.37.227/animalplanethd/index.m3u8",
+      "key": "",
+      "logo": "https://firegoapp.lat/logos/logos/animalplanet.webp"
     }
   ]
 }
