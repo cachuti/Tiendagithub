@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:13:25.705Z",
+  "updatedAt": "2026-12-03T02:13:57.523Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3328,6 +3328,19 @@
       ],
       "mediaUrl": "media/prod_1796264003074_IMG-20261202-WA0130.jpg",
       "description": "Domino"
+    },
+    "prod_1796264034757": {
+      "code": "357",
+      "name": "Helicóptero",
+      "price": 1500,
+      "category": "Juguetería",
+      "subcategory": "Ofertas",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796264034758_IMG-20261202-WA0129.jpg"
+      ],
+      "mediaUrl": "media/prod_1796264034758_IMG-20261202-WA0129.jpg",
+      "description": "Con luz"
     }
   },
   "categories": {
