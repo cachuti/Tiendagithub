@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T01:59:44.158Z",
+  "updatedAt": "2026-12-03T02:04:03.835Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3224,6 +3224,19 @@
       ],
       "mediaUrl": "media/prod_1796263181624_IMG-20261201-WA0055.jpg",
       "description": "Consultar "
+    },
+    "prod_1796263440822": {
+      "code": "349",
+      "name": "Dispenser",
+      "price": 1600,
+      "category": "Juguetería",
+      "subcategory": "Ofertas",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796263440823_IMG-20261202-WA0124.jpg"
+      ],
+      "mediaUrl": "media/prod_1796263440823_IMG-20261202-WA0124.jpg",
+      "description": "Dispenser"
     }
   },
   "categories": {
