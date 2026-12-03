@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:17:01.352Z",
+  "updatedAt": "2026-12-03T02:17:49.798Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3393,6 +3393,19 @@
       ],
       "mediaUrl": "media/prod_1796264218381_IMG-20261202-WA0125.jpg",
       "description": "Ping ping"
+    },
+    "prod_1796264266595": {
+      "code": "362",
+      "name": "Guitarra con sonido",
+      "price": 2200,
+      "category": "Juguetería",
+      "subcategory": "Ofertas",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796264266596_IMG-20261202-WA0126.jpg"
+      ],
+      "mediaUrl": "media/prod_1796264266596_IMG-20261202-WA0126.jpg",
+      "description": "Guitarra con sonido "
     }
   },
   "categories": {
