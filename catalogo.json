@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:15:08.513Z",
+  "updatedAt": "2026-12-03T02:16:22.245Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3367,6 +3367,19 @@
       ],
       "mediaUrl": "media/prod_1796264105444_IMG-20261202-WA0123.jpg",
       "description": "Juego de mate"
+    },
+    "prod_1796264178909": {
+      "code": "360",
+      "name": "Paletas ping pong",
+      "price": 1500,
+      "category": "Juguetería",
+      "subcategory": "Ofertas",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796264178911_IMG-20261202-WA0125.jpg"
+      ],
+      "mediaUrl": "media/prod_1796264178911_IMG-20261202-WA0125.jpg",
+      "description": "Ping pong"
     }
   },
   "categories": {
