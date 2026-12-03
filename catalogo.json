@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:06:00.999Z",
+  "updatedAt": "2026-12-03T02:06:58.324Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3263,6 +3263,19 @@
       ],
       "mediaUrl": "media/prod_1796263557471_IMG-20261202-WA0118.jpg",
       "description": "Autos"
+    },
+    "prod_1796263615579": {
+      "code": "352",
+      "name": "Llaveros",
+      "price": 800,
+      "category": "Juguetería",
+      "subcategory": "Novedades",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796263615580_IMG-20261202-WA0114.jpg"
+      ],
+      "mediaUrl": "media/prod_1796263615580_IMG-20261202-WA0114.jpg",
+      "description": "Cambia cara"
     }
   },
   "categories": {
