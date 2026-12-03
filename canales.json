@@ -1,4 +1,14 @@
 {
-  "updatedAt": 1796267516572,
-  "channels": []
+  "updatedAt": 1796267564984,
+  "channels": [
+    {
+      "id": "ch_1796267564981",
+      "name": "Historia 2",
+      "category": "Cultura",
+      "type": "auto",
+      "url": "http://45.235.37.228/history2hd/index.m3u8",
+      "key": "",
+      "logo": "https://firegoapp.lat/logos/logos/history2.webp"
+    }
+  ]
 }
