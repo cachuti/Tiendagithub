@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T01:41:15.977Z",
+  "updatedAt": "2026-12-03T01:42:05.476Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -2964,6 +2964,19 @@
       ],
       "mediaUrl": "media/prod_1796262073630_IMG-20261201-WA0079.jpg",
       "description": "Consultar "
+    },
+    "prod_1796262122971": {
+      "code": "329",
+      "name": "Aros",
+      "price": 500,
+      "category": "Bijouterie",
+      "subcategory": "Aros",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796262122972_IMG-20261201-WA0078.jpg"
+      ],
+      "mediaUrl": "media/prod_1796262122972_IMG-20261201-WA0078.jpg",
+      "description": "Cuadrados "
     }
   },
   "categories": {
