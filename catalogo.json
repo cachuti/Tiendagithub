@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:04:03.835Z",
+  "updatedAt": "2026-12-03T02:04:50.325Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3237,6 +3237,19 @@
       ],
       "mediaUrl": "media/prod_1796263440823_IMG-20261202-WA0124.jpg",
       "description": "Dispenser"
+    },
+    "prod_1796263487537": {
+      "code": "350",
+      "name": "Cochecito",
+      "price": 6900,
+      "category": "Juguetería",
+      "subcategory": "Ofertas",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796263487538_IMG-20261202-WA0122.jpg"
+      ],
+      "mediaUrl": "media/prod_1796263487538_IMG-20261202-WA0122.jpg",
+      "description": "Cochecito"
     }
   },
   "categories": {
