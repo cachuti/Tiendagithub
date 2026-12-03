@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:12:18.784Z",
+  "updatedAt": "2026-12-03T02:13:25.705Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3315,6 +3315,19 @@
       ],
       "mediaUrl": "media/prod_1796263936321_IMG-20261202-WA0115.jpg",
       "description": "Volcador"
+    },
+    "prod_1796264003072": {
+      "code": "356",
+      "name": "Domino",
+      "price": 1000,
+      "category": "Juguetería",
+      "subcategory": "Ofertas",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796264003074_IMG-20261202-WA0130.jpg"
+      ],
+      "mediaUrl": "media/prod_1796264003074_IMG-20261202-WA0130.jpg",
+      "description": "Domino"
     }
   },
   "categories": {
