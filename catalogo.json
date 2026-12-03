@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:16:22.245Z",
+  "updatedAt": "2026-12-03T02:17:01.352Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3380,6 +3380,19 @@
       ],
       "mediaUrl": "media/prod_1796264178911_IMG-20261202-WA0125.jpg",
       "description": "Ping pong"
+    },
+    "prod_1796264218381": {
+      "code": "361",
+      "name": "Paletas ping pong",
+      "price": 1500,
+      "category": "Juguetería",
+      "subcategory": "Ofertas",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796264218381_IMG-20261202-WA0125.jpg"
+      ],
+      "mediaUrl": "media/prod_1796264218381_IMG-20261202-WA0125.jpg",
+      "description": "Ping ping"
     }
   },
   "categories": {
