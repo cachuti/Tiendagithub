@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:14:30.727Z",
+  "updatedAt": "2026-12-03T02:15:08.513Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3354,6 +3354,19 @@
       ],
       "mediaUrl": "media/prod_1796264068140_IMG-20261202-WA0128.jpg",
       "description": "Juego de mate "
+    },
+    "prod_1796264105444": {
+      "code": "359",
+      "name": "Juego de mate",
+      "price": 1700,
+      "category": "Juguetería",
+      "subcategory": "Ofertas",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796264105444_IMG-20261202-WA0123.jpg"
+      ],
+      "mediaUrl": "media/prod_1796264105444_IMG-20261202-WA0123.jpg",
+      "description": "Juego de mate"
     }
   },
   "categories": {
