@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:04:50.325Z",
+  "updatedAt": "2026-12-03T02:06:00.999Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3250,6 +3250,19 @@
       ],
       "mediaUrl": "media/prod_1796263487538_IMG-20261202-WA0122.jpg",
       "description": "Cochecito"
+    },
+    "prod_1796263557468": {
+      "code": "351",
+      "name": "Autos",
+      "price": 4200,
+      "category": "Juguetería",
+      "subcategory": "Ofertas",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796263557471_IMG-20261202-WA0118.jpg"
+      ],
+      "mediaUrl": "media/prod_1796263557471_IMG-20261202-WA0118.jpg",
+      "description": "Autos"
     }
   },
   "categories": {
