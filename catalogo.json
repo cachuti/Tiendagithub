@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:13:57.523Z",
+  "updatedAt": "2026-12-03T02:14:30.727Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3341,6 +3341,19 @@
       ],
       "mediaUrl": "media/prod_1796264034758_IMG-20261202-WA0129.jpg",
       "description": "Con luz"
+    },
+    "prod_1796264068139": {
+      "code": "358",
+      "name": "Juego de mate",
+      "price": 1400,
+      "category": "Juguetería",
+      "subcategory": "Ofertas",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796264068140_IMG-20261202-WA0128.jpg"
+      ],
+      "mediaUrl": "media/prod_1796264068140_IMG-20261202-WA0128.jpg",
+      "description": "Juego de mate "
     }
   },
   "categories": {
