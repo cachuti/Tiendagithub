@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T01:47:07.002Z",
+  "updatedAt": "2026-12-03T01:47:46.221Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3055,6 +3055,19 @@
       ],
       "mediaUrl": "media/prod_1796262424385_IMG-20261201-WA0071.jpg",
       "description": "Consultar"
+    },
+    "prod_1796262463400": {
+      "code": "336",
+      "name": "Abridor",
+      "price": 1500,
+      "category": "Bijouterie",
+      "subcategory": "Abridores",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796262463400_IMG-20261201-WA0070.jpg"
+      ],
+      "mediaUrl": "media/prod_1796262463400_IMG-20261201-WA0070.jpg",
+      "description": "Consultar "
     }
   },
   "categories": {
