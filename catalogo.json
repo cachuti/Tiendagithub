@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:19:36.087Z",
+  "updatedAt": "2026-12-04T22:57:12.332Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3432,6 +3432,19 @@
       ],
       "mediaUrl": "media/prod_1796264373010_IMG-20261202-WA0121.jpg",
       "description": "Camioneta 4x4 "
+    },
+    "prod_1796425028491": {
+      "code": "365",
+      "name": "Perforadores",
+      "price": 1200,
+      "category": "Bijouterie",
+      "subcategory": "Abridores",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796425028496_IMG_20261204_195551.jpg"
+      ],
+      "mediaUrl": "media/prod_1796425028496_IMG_20261204_195551.jpg",
+      "description": "Incluye aro de acero"
     }
   },
   "categories": {
