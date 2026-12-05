@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:57:12.332Z",
+  "updatedAt": "2026-12-05T12:16:39.634Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3445,6 +3445,19 @@
       ],
       "mediaUrl": "media/prod_1796425028496_IMG_20261204_195551.jpg",
       "description": "Incluye aro de acero"
+    },
+    "prod_1796472995483": {
+      "code": "366",
+      "name": "Anillos",
+      "price": 750,
+      "category": "Bijouterie",
+      "subcategory": "Anillos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796472995489_IMG_20261205_091523.jpg"
+      ],
+      "mediaUrl": "media/prod_1796472995489_IMG_20261205_091523.jpg",
+      "description": "Acero "
     }
   },
   "categories": {
