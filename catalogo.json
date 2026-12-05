@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T16:35:41.723Z",
+  "updatedAt": "2026-12-05T16:36:12.946Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3756,6 +3756,19 @@
         "media/prod_1796488539633_IMG-20261205-WA0014.jpg"
       ],
       "mediaUrl": "media/prod_1796488539633_IMG-20261205-WA0014.jpg",
+      "description": "Tachas "
+    },
+    "prod_1796488571045": {
+      "code": "390",
+      "name": "Pulseras",
+      "price": 2500,
+      "category": "Bijouterie",
+      "subcategory": "Nuevos ingresos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796488571046_IMG-20261205-WA0012.jpg"
+      ],
+      "mediaUrl": "media/prod_1796488571046_IMG-20261205-WA0012.jpg",
       "description": "Tachas "
     }
   },
