@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:29:08.010Z",
+  "updatedAt": "2026-12-05T12:29:36.956Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3510,6 +3510,19 @@
       ],
       "mediaUrl": "media/prod_1796473744099_IMG_20261205_092754.jpg",
       "description": "Para compartir "
+    },
+    "prod_1796473773844": {
+      "code": "371",
+      "name": "Dijes",
+      "price": 700,
+      "category": "Bijouterie",
+      "subcategory": "Dijes",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796473773846_IMG_20261205_092714.jpg"
+      ],
+      "mediaUrl": "media/prod_1796473773846_IMG_20261205_092714.jpg",
+      "description": "Acero"
     }
   },
   "categories": {
