@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796268473715,
+  "updatedAt": 1796429533390,
   "channels": [
     {
       "id": "ch_1796267564981",
@@ -45,6 +45,15 @@
       "url": "https://joy.nx-pc.edge-apps.net/hls/gl2pf-fm42m-ik7ec-acg1b.m3u8",
       "key": "",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684344172/ytykblekpiypt6ispkcf.png"
+    },
+    {
+      "id": "ch_1796429533388",
+      "name": "Spawn",
+      "category": "Prueba",
+      "type": "auto",
+      "url": "https://edge1-frankfurt-sprintcdn.owphbf24.com/hls2/02/05466/cig0z85uu5fy_h/seg-3-v1-a1.ts?t=mu3xfrvZj6dm2Kn2J64pEc4XbPHNgZHzr6q5QcuDUy4&s=1796429433&e=10800&f=27333894&srv=1060&asn=&sp=4000&p=0",
+      "key": "",
+      "logo": ""
     }
   ]
 }
