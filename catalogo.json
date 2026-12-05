@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:17:14.253Z",
+  "updatedAt": "2026-12-05T12:17:41.929Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3471,6 +3471,19 @@
       ],
       "mediaUrl": "media/prod_1796473029947_IMG_20261205_091515.jpg",
       "description": "Acero,padre nuestro "
+    },
+    "prod_1796473057970": {
+      "code": "368",
+      "name": "Anillos",
+      "price": 750,
+      "category": "Bijouterie",
+      "subcategory": "Anillos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796473057972_IMG_20261205_091504.jpg"
+      ],
+      "mediaUrl": "media/prod_1796473057972_IMG_20261205_091504.jpg",
+      "description": "Acero"
     }
   },
   "categories": {
