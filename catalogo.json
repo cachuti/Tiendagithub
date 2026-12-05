@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T16:34:01.477Z",
+  "updatedAt": "2026-12-05T16:34:38.506Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3718,6 +3718,19 @@
       ],
       "mediaUrl": "media/prod_1796488438959_IMG-20261205-WA0018.jpg",
       "description": "Acero ,precio de par"
+    },
+    "prod_1796488476064": {
+      "code": "387",
+      "name": "Aros",
+      "price": 2200,
+      "category": "Bijouterie",
+      "subcategory": "Nuevos ingresos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796488476067_IMG-20261205-WA0017.jpg"
+      ],
+      "mediaUrl": "media/prod_1796488476067_IMG-20261205-WA0017.jpg",
+      "description": "Acero,precio par "
     }
   },
   "categories": {
