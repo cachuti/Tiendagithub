@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T16:34:38.506Z",
+  "updatedAt": "2026-12-05T16:35:11.505Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3731,6 +3731,19 @@
       ],
       "mediaUrl": "media/prod_1796488476067_IMG-20261205-WA0017.jpg",
       "description": "Acero,precio par "
+    },
+    "prod_1796488509334": {
+      "code": "388",
+      "name": "Pulsera",
+      "price": 1200,
+      "category": "Bijouterie",
+      "subcategory": "Nuevos ingresos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796488509335_IMG-20261205-WA0011.jpg"
+      ],
+      "mediaUrl": "media/prod_1796488509335_IMG-20261205-WA0011.jpg",
+      "description": "Tachas"
     }
   },
   "categories": {
