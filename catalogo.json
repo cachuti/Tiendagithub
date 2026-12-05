@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:17:41.929Z",
+  "updatedAt": "2026-12-05T12:18:10.741Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3483,6 +3483,19 @@
         "media/prod_1796473057972_IMG_20261205_091504.jpg"
       ],
       "mediaUrl": "media/prod_1796473057972_IMG_20261205_091504.jpg",
+      "description": "Acero"
+    },
+    "prod_1796473087395": {
+      "code": "369",
+      "name": "Anillos",
+      "price": 750,
+      "category": "Bijouterie",
+      "subcategory": "Anillos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796473087396_IMG_20261205_091457.jpg"
+      ],
+      "mediaUrl": "media/prod_1796473087396_IMG_20261205_091457.jpg",
       "description": "Acero"
     }
   },
