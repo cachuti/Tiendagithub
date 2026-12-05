@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:30:08.184Z",
+  "updatedAt": "2026-12-05T12:30:36.553Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3536,6 +3536,19 @@
       ],
       "mediaUrl": "media/prod_1796473804914_IMG_20261205_092632.jpg",
       "description": "River"
+    },
+    "prod_1796473832549": {
+      "code": "373",
+      "name": "Dijes",
+      "price": 800,
+      "category": "Bijouterie",
+      "subcategory": "Dijes",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796473832550_IMG_20261205_092627.jpg"
+      ],
+      "mediaUrl": "media/prod_1796473832550_IMG_20261205_092627.jpg",
+      "description": "Boca"
     }
   },
   "categories": {
