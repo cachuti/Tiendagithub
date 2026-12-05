@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T23:30:11.281Z",
+  "updatedAt": "2026-12-05T23:30:13.699Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3798,10 +3798,6 @@
     ]
   },
   "banner": [
-    {
-      "type": "image",
-      "url": "media/banner_430.jpg"
-    },
     {
       "type": "image",
       "url": "media/banner_1796513386570_VID-20261205-WA0129.mp4"
