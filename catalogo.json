@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:29:36.956Z",
+  "updatedAt": "2026-12-05T12:30:08.184Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3523,6 +3523,19 @@
       ],
       "mediaUrl": "media/prod_1796473773846_IMG_20261205_092714.jpg",
       "description": "Acero"
+    },
+    "prod_1796473804913": {
+      "code": "372",
+      "name": "Dijes",
+      "price": 1400,
+      "category": "Bijouterie",
+      "subcategory": "Dijes",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796473804914_IMG_20261205_092632.jpg"
+      ],
+      "mediaUrl": "media/prod_1796473804914_IMG_20261205_092632.jpg",
+      "description": "River"
     }
   },
   "categories": {
