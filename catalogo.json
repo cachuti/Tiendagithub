@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:32:36.459Z",
+  "updatedAt": "2026-12-05T12:33:55.558Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3588,6 +3588,19 @@
       ],
       "mediaUrl": "media/prod_1796473952827_IMG_20261205_092538.jpg",
       "description": "Árbol de la vida"
+    },
+    "prod_1796474031309": {
+      "code": "377",
+      "name": "Dijes",
+      "price": 1400,
+      "category": "Bijouterie",
+      "subcategory": "Dijes",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796474031310_IMG_20261205_092502.jpg"
+      ],
+      "mediaUrl": "media/prod_1796474031310_IMG_20261205_092502.jpg",
+      "description": "Hijos"
     }
   },
   "categories": {
