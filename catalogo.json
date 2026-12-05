@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T16:30:18.134Z",
+  "updatedAt": "2026-12-05T16:30:40.356Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3627,6 +3627,19 @@
       ],
       "mediaUrl": "media/prod_1796474120966_IMG_20261205_092400.jpg",
       "description": "Acero dorado"
+    },
+    "prod_1796488237917": {
+      "code": "380",
+      "name": "Aros",
+      "price": 2200,
+      "category": "Bijouterie",
+      "subcategory": "Nuevos ingresos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796488237923_IMG-20261205-WA0009.jpg"
+      ],
+      "mediaUrl": "media/prod_1796488237923_IMG-20261205-WA0009.jpg",
+      "description": "Acero"
     }
   },
   "categories": {
