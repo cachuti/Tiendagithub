@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796429533390,
+  "updatedAt": 1796525424125,
   "channels": [
     {
       "id": "ch_1796267564981",
@@ -48,10 +48,10 @@
     },
     {
       "id": "ch_1796429533388",
-      "name": "Spawn",
+      "name": "Espn",
       "category": "Prueba",
       "type": "auto",
-      "url": "https://edge1-frankfurt-sprintcdn.owphbf24.com/hls2/02/05466/cig0z85uu5fy_h/seg-3-v1-a1.ts?t=mu3xfrvZj6dm2Kn2J64pEc4XbPHNgZHzr6q5QcuDUy4&s=1796429433&e=10800&f=27333894&srv=1060&asn=&sp=4000&p=0",
+      "url": "http://152.231.29.139:8000/play/a0g3/index.m3u8",
       "key": "",
       "logo": ""
     }
