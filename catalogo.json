@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:50:16.582Z",
+  "updatedAt": "2026-12-07T15:50:28.762Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3797,5 +3797,10 @@
       "Monederos"
     ]
   },
-  "banner": []
+  "banner": [
+    {
+      "type": "image",
+      "url": "media/banner_1796658626163_IMG-20261207-WA0160.jpg"
+    }
+  ]
 }
