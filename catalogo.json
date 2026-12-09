@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T14:06:51.182Z",
+  "updatedAt": "2026-12-09T14:07:34.619Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -4615,6 +4615,19 @@
       ],
       "mediaUrl": "media/prod_1796825208634_IMG-20261209-WA0064.jpg",
       "description": "Modelos varios "
+    },
+    "prod_1796825251427": {
+      "code": "456",
+      "name": "Dijes",
+      "price": 1100,
+      "category": "Bijouterie",
+      "subcategory": "Nuevos ingresos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796825251428_IMG-20261209-WA0063.jpg"
+      ],
+      "mediaUrl": "media/prod_1796825251428_IMG-20261209-WA0063.jpg",
+      "description": "Consultar "
     }
   },
   "categories": {
