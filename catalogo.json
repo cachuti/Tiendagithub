@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:39:34.435Z",
+  "updatedAt": "2026-12-09T13:40:13.350Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -4276,6 +4276,19 @@
         "media/prod_1796823571521_IMG-20261207-WA0132.jpg"
       ],
       "mediaUrl": "media/prod_1796823571521_IMG-20261207-WA0132.jpg",
+      "description": "Blister por 12 pares "
+    },
+    "prod_1796823610378": {
+      "code": "430",
+      "name": "Aros",
+      "price": 7600,
+      "category": "Bijouterie",
+      "subcategory": "Nuevos ingresos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796823610382_IMG-20261207-WA0134.jpg"
+      ],
+      "mediaUrl": "media/prod_1796823610382_IMG-20261207-WA0134.jpg",
       "description": "Blister por 12 pares "
     }
   },
