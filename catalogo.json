@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:59:09.700Z",
+  "updatedAt": "2026-12-09T13:00:12.670Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -3835,6 +3835,19 @@
       ],
       "mediaUrl": "media/prod_1796821146832_IMG-20261209-WA0047.jpg",
       "description": "Aros stras por par "
+    },
+    "prod_1796821208627": {
+      "code": "396",
+      "name": "Aros",
+      "price": 3500,
+      "category": "Bijouterie",
+      "subcategory": "Nuevos ingresos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796821208629_IMG-20261209-WA0046.jpg"
+      ],
+      "mediaUrl": "media/prod_1796821208629_IMG-20261209-WA0046.jpg",
+      "description": "Aros por par "
     }
   },
   "categories": {
