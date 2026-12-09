@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:22:02.277Z",
+  "updatedAt": "2026-12-09T13:22:44.461Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -4030,6 +4030,19 @@
       ],
       "mediaUrl": "media/prod_1796822519542_IMG-20261209-WA0032.jpg",
       "description": "Traba por unidad "
+    },
+    "prod_1796822561559": {
+      "code": "411",
+      "name": "Trabas",
+      "price": 2200,
+      "category": "Bijouterie",
+      "subcategory": "Nuevos ingresos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796822561560_IMG-20261209-WA0026.jpg"
+      ],
+      "mediaUrl": "media/prod_1796822561560_IMG-20261209-WA0026.jpg",
+      "description": "Cada una"
     }
   },
   "categories": {
