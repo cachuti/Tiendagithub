@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T14:08:37.288Z",
+  "updatedAt": "2026-12-09T14:09:37.093Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -4653,6 +4653,19 @@
         "media/prod_1796825314448_IMG-20261209-WA0061.jpg"
       ],
       "mediaUrl": "media/prod_1796825314448_IMG-20261209-WA0061.jpg",
+      "description": "Consultar "
+    },
+    "prod_1796825373708": {
+      "code": "459",
+      "name": "Muñecos dragón ball",
+      "price": 5500,
+      "category": "Juguetería",
+      "subcategory": "Ofertas",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796825373711_IMG-20261209-WA0057.jpg"
+      ],
+      "mediaUrl": "media/prod_1796825373711_IMG-20261209-WA0057.jpg",
       "description": "Consultar "
     }
   },
