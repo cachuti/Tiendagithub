@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:40:56.661Z",
+  "updatedAt": "2026-12-09T13:41:43.253Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -4302,6 +4302,19 @@
         "media/prod_1796823653412_IMG-20261207-WA0135.jpg"
       ],
       "mediaUrl": "media/prod_1796823653412_IMG-20261207-WA0135.jpg",
+      "description": "Aros por par "
+    },
+    "prod_1796823700241": {
+      "code": "432",
+      "name": "Aros",
+      "price": 1600,
+      "category": "Bijouterie",
+      "subcategory": "Nuevos ingresos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796823700242_IMG-20261207-WA0138.jpg"
+      ],
+      "mediaUrl": "media/prod_1796823700242_IMG-20261207-WA0138.jpg",
       "description": "Aros por par "
     }
   },
