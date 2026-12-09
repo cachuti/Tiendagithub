@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:28:24.535Z",
+  "updatedAt": "2026-12-09T13:29:57.926Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -4160,6 +4160,19 @@
       ],
       "mediaUrl": "media/prod_1796822902114_IMG-20261207-WA0151.jpg",
       "description": "Dorados con stras "
+    },
+    "prod_1796822995031": {
+      "code": "421",
+      "name": "Dijes",
+      "price": 4000,
+      "category": "Bijouterie",
+      "subcategory": "Nuevos ingresos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796822995035_IMG-20261207-WA0143.jpg"
+      ],
+      "mediaUrl": "media/prod_1796822995035_IMG-20261207-WA0143.jpg",
+      "description": "Dorados "
     }
   },
   "categories": {
