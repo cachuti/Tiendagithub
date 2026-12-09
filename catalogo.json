@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:58:03.328Z",
+  "updatedAt": "2026-12-09T13:58:40.296Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -4497,6 +4497,19 @@
         "media/prod_1796824680314_IMG-20261207-WA0104.jpg"
       ],
       "mediaUrl": "media/prod_1796824680314_IMG-20261207-WA0104.jpg",
+      "description": "Modelos varios, precio unitario "
+    },
+    "prod_1796824717494": {
+      "code": "447",
+      "name": "Anillos",
+      "price": 2000,
+      "category": "Bijouterie",
+      "subcategory": "Nuevos ingresos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796824717495_IMG-20261207-WA0107.jpg"
+      ],
+      "mediaUrl": "media/prod_1796824717495_IMG-20261207-WA0107.jpg",
       "description": "Modelos varios, precio unitario "
     }
   },
