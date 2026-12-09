@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:25:04.856Z",
+  "updatedAt": "2026-12-09T13:25:37.313Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -4095,6 +4095,19 @@
       ],
       "mediaUrl": "media/prod_1796822701835_IMG-20261207-WA0156.jpg",
       "description": "Dorados y plateados "
+    },
+    "prod_1796822734539": {
+      "code": "416",
+      "name": "Dijes",
+      "price": 1400,
+      "category": "Bijouterie",
+      "subcategory": "Nuevos ingresos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796822734539_IMG-20261207-WA0155.jpg"
+      ],
+      "mediaUrl": "media/prod_1796822734539_IMG-20261207-WA0155.jpg",
+      "description": "Dorados "
     }
   },
   "categories": {
