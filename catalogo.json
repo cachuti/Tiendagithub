@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:21:24.407Z",
+  "updatedAt": "2026-12-09T13:22:02.277Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -4017,6 +4017,19 @@
       ],
       "mediaUrl": "media/prod_1796822481605_IMG-20261209-WA0034.jpg",
       "description": "Aros por par "
+    },
+    "prod_1796822519539": {
+      "code": "410",
+      "name": "Trabas",
+      "price": 1700,
+      "category": "Bijouterie",
+      "subcategory": "Nuevos ingresos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796822519542_IMG-20261209-WA0032.jpg"
+      ],
+      "mediaUrl": "media/prod_1796822519542_IMG-20261209-WA0032.jpg",
+      "description": "Traba por unidad "
     }
   },
   "categories": {
