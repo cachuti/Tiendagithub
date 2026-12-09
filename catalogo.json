@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:31:03.642Z",
+  "updatedAt": "2026-12-09T13:31:42.065Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -4198,6 +4198,19 @@
         "media/prod_1796823061133_IMG-20261207-WA0147.jpg"
       ],
       "mediaUrl": "media/prod_1796823061133_IMG-20261207-WA0147.jpg",
+      "description": "Dorados "
+    },
+    "prod_1796823099375": {
+      "code": "424",
+      "name": "Dijes",
+      "price": 4000,
+      "category": "Bijouterie",
+      "subcategory": "Nuevos ingresos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796823099376_IMG-20261207-WA0146.jpg"
+      ],
+      "mediaUrl": "media/prod_1796823099376_IMG-20261207-WA0146.jpg",
       "description": "Dorados "
     }
   },
