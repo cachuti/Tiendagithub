@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:44:29.659Z",
+  "updatedAt": "2026-12-09T13:45:21.265Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -4368,6 +4368,19 @@
       ],
       "mediaUrl": "media/prod_1796823866910_IMG-20261207-WA0117.jpg",
       "description": "Aros por par "
+    },
+    "prod_1796823918485": {
+      "code": "437",
+      "name": "Aros",
+      "price": 8000,
+      "category": "Bijouterie",
+      "subcategory": "Nuevos ingresos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796823918485_IMG-20261207-WA0119.jpg"
+      ],
+      "mediaUrl": "media/prod_1796823918485_IMG-20261207-WA0119.jpg",
+      "description": "Aros dorados blister x 12 pares "
     }
   },
   "categories": {
