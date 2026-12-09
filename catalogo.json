@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:46:08.067Z",
+  "updatedAt": "2026-12-09T13:46:49.135Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -4394,6 +4394,19 @@
       ],
       "mediaUrl": "media/prod_1796823965207_IMG-20261207-WA0118.jpg",
       "description": "Aros por par "
+    },
+    "prod_1796824005960": {
+      "code": "439",
+      "name": "Anillos",
+      "price": 1500,
+      "category": "Bijouterie",
+      "subcategory": "Nuevos ingresos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796824005961_IMG-20261207-WA0102.jpg"
+      ],
+      "mediaUrl": "media/prod_1796824005961_IMG-20261207-WA0102.jpg",
+      "description": "Anillos precio por unidad "
     }
   },
   "categories": {
