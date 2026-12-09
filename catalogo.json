@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:31:42.065Z",
+  "updatedAt": "2026-12-09T13:36:53.669Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -4212,6 +4212,19 @@
       ],
       "mediaUrl": "media/prod_1796823099376_IMG-20261207-WA0146.jpg",
       "description": "Dorados "
+    },
+    "prod_1796823410712": {
+      "code": "425",
+      "name": "Aros",
+      "price": 7500,
+      "category": "Bijouterie",
+      "subcategory": "Nuevos ingresos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796823410718_IMG-20261207-WA0140.jpg"
+      ],
+      "mediaUrl": "media/prod_1796823410718_IMG-20261207-WA0140.jpg",
+      "description": "Blister por 12 pares "
     }
   },
   "categories": {
