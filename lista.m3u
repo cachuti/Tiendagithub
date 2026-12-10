@@ -1,8 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="" tvg-name="Historia 2" tvg-logo="https://firegoapp.lat/logos/logos/history2.webp" group-title="Cultura",Historia 2
-http://45.235.37.228/history2hd/index.m3u8
-
 #EXTINF:-1 tvg-id="" tvg-name="Historia" tvg-logo="https://firegoapp.lat/logos/logos/history.webp" group-title="Cultura",Historia
 http://45.235.37.227/historyhd/index.m3u8
 
