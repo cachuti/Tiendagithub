@@ -208,7 +208,7 @@ https://joy.nx
 http://181.209.38.115:8000/play/a00p/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="América" tvg-logo="https://firegoapp.lat/logos/logos/america.webp" group-title="📺 ARGENTINA",América
-http://181.209.38.115:8000/play/a03w/index.m3u8
+http://181.115.239.66:8000/play/a00i/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="TV Pública" tvg-logo="https://firegoapp.lat/logos/logos/canal7ar.webp" group-title="📺 ARGENTINA",TV Pública
 http://181.209.38.115:8000/play/a00q/index.m3u8
