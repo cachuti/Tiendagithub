@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796937763094,
+  "updatedAt": 1796938044916,
   "wallpaper": "https://img.magnific.com/vector-gratis/mapa-trabajo-fondo-lineas-tecnologia-red_1017-31180.jpg?semt=ais_hybrid&w=740&q=80",
   "channels": [
     {
@@ -1361,16 +1361,6 @@
       "category": "Prueba",
       "type": "m3u8",
       "url": "https://edge-mix01-bua.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTEwNDI3Iiwic2lwIjoiMTkwLjIyOS4xNjQuMTA3IiwicGF0aCI6Ii9saXZlL2M2ZWRzL1RlbGVmZUhEL1NBX0xJVkVfaGxzX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjQxN2Y0MTRiN2Q2YWNmODYiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMTczIiwic291cmNlcyI6Wzc1LDg1LDE0NCwyMTAsODYsODhdfQ==.BL3pg2-CBddhbHisBxJbJlfIW1TkldX77dkZisupyEEmwGrGmD6wNFE3FJT-W3AhbIr_RcvnIrQW090oPbOtcg==/live/c6eds/TelefeHD/SA_Live_dash_enc/TelefeHD-avc1_2499968=6-scale=30000-p=376290018787933-init.mp4",
-      "key": "",
-      "logo": ""
-    },
-    {
-      "id": "ch_1796937763091",
-      "tvgId": "",
-      "name": "Prueba",
-      "category": "Prueba",
-      "type": "m3u8",
-      "url": "https://cdn.cvattv.com.ar/live/c6eds/TelefeHD/SA_LIVE_hls_enc/master.m3u8",
       "key": "",
       "logo": ""
     }
