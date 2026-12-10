@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796873153941,
+  "updatedAt": 1796873225709,
   "wallpaper": "https://img.magnific.com/vector-gratis/mapa-trabajo-fondo-lineas-tecnologia-red_1017-31180.jpg?semt=ais_hybrid&w=740&q=80",
   "channels": [
     {
@@ -28,12 +28,11 @@
       "id": "ch_1796863352831_cytkw",
       "tvgId": "",
       "name": "A24",
-      "category": "🎬 PELÍCULAS & SERIES",
-      "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684344457/fcjc3stfsqmhfiwhg3gl.png",
+      "category": "📺 ARGENTINA",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/eh9gc-bail8-o30pk-k1hih.m3u8",
       "key": "",
-      "kodiProps": []
+      "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684344457/fcjc3stfsqmhfiwhg3gl.png"
     },
     {
       "id": "ch_1796863352831_ps8ty",
