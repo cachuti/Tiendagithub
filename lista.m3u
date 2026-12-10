@@ -1,8 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="" tvg-name="Animal planeta" tvg-logo="https://firegoapp.lat/logos/logos/animalplanet.webp" group-title="Cultura",Animal planeta
-http://45.235.37.227/animalplanethd/index.m3u8
-
 #EXTINF:-1 tvg-id="" tvg-name="Hbo" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344148/ydjbqizsk5ivxmecww98.png" group-title="Pack cine",Hbo
 https://joy.nx-pc.edge-apps.net/hls/89ak-8f1hh-275b9-3ejih.m3u8
 
