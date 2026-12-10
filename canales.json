@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796875566852,
+  "updatedAt": 1796876179690,
   "wallpaper": "https://img.magnific.com/vector-gratis/mapa-trabajo-fondo-lineas-tecnologia-red_1017-31180.jpg?semt=ais_hybrid&w=740&q=80",
   "channels": [
     {
@@ -993,7 +993,7 @@
       "name": "DSPORTS",
       "category": "⚽ DEPORTES",
       "type": "m3u8",
-      "url": "http://186.33.57.100:8000/play/a2o3",
+      "url": "http://190.117.20.37:8000/play/a0hx/index.m3u8",
       "key": "",
       "logo": "https://firegoapp.lat/logos/logos/dsports.webp"
     },
