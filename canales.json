@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796944302081,
+  "updatedAt": 1796944327745,
   "wallpaper": "https://img.magnific.com/vector-gratis/mapa-trabajo-fondo-lineas-tecnologia-red_1017-31180.jpg?semt=ais_hybrid&w=740&q=80",
   "channels": [
     {
@@ -680,6 +680,506 @@
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1720111155/uja0cmn8jgkhlnaj0ylf.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/i37hj-60mnd-n2kjo-2bljm.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327744_pylj0",
+      "tvgId": "",
+      "name": "Telefe",
+      "category": "📺 ARGENTINA",
+      "logo": "https://firegoapp.lat/logos/logos/telefe.webp",
+      "type": "m3u8",
+      "url": "http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/telefe_480.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327744_b2z18",
+      "tvgId": "",
+      "name": "América",
+      "category": "📺 ARGENTINA",
+      "logo": "https://firegoapp.lat/logos/logos/america.webp",
+      "type": "m3u8",
+      "url": "http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/americatv_720.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327744_g9hf4",
+      "tvgId": "",
+      "name": "TV Pública",
+      "category": "📺 ARGENTINA",
+      "logo": "https://firegoapp.lat/logos/logos/canal7ar.webp",
+      "type": "m3u8",
+      "url": "http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/tvpublica_720.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327744_ssutt",
+      "tvgId": "",
+      "name": "Canal 9",
+      "category": "📺 ARGENTINA",
+      "logo": "https://firegoapp.lat/logos/logos/elnueve.webp",
+      "type": "m3u8",
+      "url": "http://181.209.38.115:8000/play/a00m/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327744_wm8uv",
+      "tvgId": "",
+      "name": "El Trece",
+      "category": "📺 ARGENTINA",
+      "logo": "https://firegoapp.lat/logos/logos/eltrece.webp",
+      "type": "m3u8",
+      "url": "http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/eltrece_576.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327744_y3yzc",
+      "tvgId": "",
+      "name": "TN",
+      "category": "📰 NOTICIAS",
+      "logo": "https://firegoapp.lat/logos/logos/tn.webp",
+      "type": "m3u8",
+      "url": "http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/tn_720.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327744_r83xg",
+      "tvgId": "",
+      "name": "C5N",
+      "category": "📰 NOTICIAS",
+      "logo": "https://firegoapp.lat/logos/logos/c5n.webp",
+      "type": "m3u8",
+      "url": "http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/c5n_720.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327744_fdbkx",
+      "tvgId": "",
+      "name": "Crónica",
+      "category": "📰 NOTICIAS",
+      "logo": "https://firegoapp.lat/logos/logos/cronica.webp",
+      "type": "m3u8",
+      "url": "http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/CronicaTv_720.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327744_pkmo6",
+      "tvgId": "",
+      "name": "La Nación",
+      "category": "📰 NOTICIAS",
+      "logo": "https://firegoapp.lat/logos/logos/lanacion.webp",
+      "type": "m3u8",
+      "url": "http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/lntv_720.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327744_x493q",
+      "tvgId": "",
+      "name": "Encuentro",
+      "category": "📺 ARGENTINA",
+      "logo": "",
+      "type": "m3u8",
+      "url": "http://181.209.38.115:8000/play/a051/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327744_m2gby",
+      "tvgId": "",
+      "name": "Argentinísima",
+      "category": "📺 ARGENTINA",
+      "logo": "https://firegoapp.lat/logos/logos/argentinisima.webp",
+      "type": "m3u8",
+      "url": "http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/argentinisima_720.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327744_soq0a",
+      "tvgId": "",
+      "name": "Ciudad Magazine",
+      "category": "📺 ARGENTINA",
+      "logo": "https://firegoapp.lat/logos/logos/ciudadmaganize.webp",
+      "type": "m3u8",
+      "url": "http://181.209.38.115:8000/play/a00y/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327744_bg0h2",
+      "tvgId": "",
+      "name": "Canal Luz",
+      "category": "📺 ARGENTINA",
+      "logo": "",
+      "type": "m3u8",
+      "url": "http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/canalluz_720.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327744_xsyud",
+      "tvgId": "",
+      "name": "Fox Sports",
+      "category": "⚽ DEPORTES",
+      "logo": "https://firegoapp.lat/logos/logos/foxsports.webp",
+      "type": "m3u8",
+      "url": "http://181.209.38.115:8000/play/a00g/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327744_rrvdx",
+      "tvgId": "",
+      "name": "Fox Sports 2",
+      "category": "⚽ DEPORTES",
+      "logo": "https://firegoapp.lat/logos/logos/foxsports2.webp",
+      "type": "m3u8",
+      "url": "http://181.209.38.115:8000/play/a00h/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327744_ai0sz",
+      "tvgId": "",
+      "name": "Fox Sports 3",
+      "category": "⚽ DEPORTES",
+      "logo": "https://firegoapp.lat/logos/logos/foxsports3.webp",
+      "type": "m3u8",
+      "url": "http://181.209.38.115:8000/play/a00i/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327744_jgpji",
+      "tvgId": "",
+      "name": "TNT Sports",
+      "category": "⚽ DEPORTES",
+      "logo": "https://firegoapp.lat/logos/logos/tntsportspremium.webp",
+      "type": "m3u8",
+      "url": "https://anden26.ddns.net/live/stream.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327744_ddn6x",
+      "tvgId": "",
+      "name": "ESPN",
+      "category": "⚽ DEPORTES",
+      "logo": "https://firegoapp.lat/logos/logos/espn.webp",
+      "type": "m3u8",
+      "url": "http://181.209.38.115:8000/play/a00b/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_1v5o0",
+      "tvgId": "",
+      "name": "ESPN 2",
+      "category": "⚽ DEPORTES",
+      "logo": "https://firegoapp.lat/logos/logos/espn2.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.226/espn2hd/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_4rkm8",
+      "tvgId": "",
+      "name": "ESPN 3",
+      "category": "⚽ DEPORTES",
+      "logo": "https://firegoapp.lat/logos/logos/espn3.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.226/espn3hd/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_hsyeh",
+      "tvgId": "",
+      "name": "ESPN 6",
+      "category": "⚽ DEPORTES",
+      "logo": "https://firegoapp.lat/logos/logos/espn4.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.227/foxsports3hd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_4yeb3",
+      "tvgId": "",
+      "name": "ESPN Premium",
+      "category": "⚽ DEPORTES",
+      "logo": "https://firegoapp.lat/logos/logos/espnpremium.webp",
+      "type": "m3u8",
+      "url": "http://181.209.38.115:8000/play/a00f/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_ge5h1",
+      "tvgId": "",
+      "name": "DSPORTS",
+      "category": "⚽ DEPORTES",
+      "logo": "https://firegoapp.lat/logos/logos/dsports.webp",
+      "type": "m3u8",
+      "url": "https://cdn-zapster-ros.trapemn.tv:1936/Zapster-hls/dsports1/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_o4ndy",
+      "tvgId": "",
+      "name": "DSPORTS 2",
+      "category": "⚽ DEPORTES",
+      "logo": "https://firegoapp.lat/logos/logos/dsports2.webp",
+      "type": "m3u8",
+      "url": "https://cdn-zapster-ros.trapemn.tv:1936/zapster/dsports2/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_6ofcr",
+      "tvgId": "",
+      "name": "Studio Universal",
+      "category": "🎬 PELÍCULAS & SERIES",
+      "logo": "https://firegoapp.lat/logos/logos/studiouniversal.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.227/studiouniversalhd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_elly8",
+      "tvgId": "",
+      "name": "Warner",
+      "category": "🎬 PELÍCULAS & SERIES",
+      "logo": "https://firegoapp.lat/logos/logos/warnertv.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/warnerhd/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_uft7h",
+      "tvgId": "",
+      "name": "TNT",
+      "category": "🎬 PELÍCULAS & SERIES",
+      "logo": "https://firegoapp.lat/logos/logos/tnt.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/tnthd/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_td549",
+      "tvgId": "",
+      "name": "Space",
+      "category": "🎬 PELÍCULAS & SERIES",
+      "logo": "https://firegoapp.lat/logos/logos/space.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/spacehd/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_l1y1q",
+      "tvgId": "",
+      "name": "Cinecanal",
+      "category": "🎬 PELÍCULAS & SERIES",
+      "logo": "https://firegoapp.lat/logos/logos/cinecanal.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/cinecanalhd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_tuyh5",
+      "tvgId": "",
+      "name": "TNT Series",
+      "category": "🎬 PELÍCULAS & SERIES",
+      "logo": "https://firegoapp.lat/logos/logos/tntseries.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/tntserieshd/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_agebn",
+      "tvgId": "",
+      "name": "TNT Novelas",
+      "category": "🎬 PELÍCULAS & SERIES",
+      "logo": "https://firegoapp.lat/logos/logos/tntnovelas.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.227:80/tbs/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_q3457",
+      "tvgId": "",
+      "name": "Universal Channel",
+      "category": "🎬 PELÍCULAS & SERIES",
+      "logo": "https://firegoapp.lat/logos/logos/universaltv.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/universalhd/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_jks58",
+      "tvgId": "",
+      "name": "DreamWorks",
+      "category": "🧸 INFANTIL",
+      "logo": "https://firegoapp.lat/logos/logos/dreamworks.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.227/dreamworks/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_4wkvx",
+      "tvgId": "",
+      "name": "Telemundo",
+      "category": "🎬 PELÍCULAS & SERIES",
+      "logo": "https://firegoapp.lat/logos/logos/telemundo.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/telemundosd/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_oqloj",
+      "tvgId": "",
+      "name": "Cartoon Network",
+      "category": "🧸 INFANTIL",
+      "logo": "https://firegoapp.lat/logos/logos/cartoonnetwork.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.226/cartoonnetworkhd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_o3tcr",
+      "tvgId": "",
+      "name": "Nick Jr.",
+      "category": "🧸 INFANTIL",
+      "logo": "https://firegoapp.lat/logos/logos/nickjr.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/nickjrsd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_obmj2",
+      "tvgId": "",
+      "name": "Nickelodeon",
+      "category": "🧸 INFANTIL",
+      "logo": "https://firegoapp.lat/logos/logos/nickelodeon.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.226/nickhd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_9ugh1",
+      "tvgId": "",
+      "name": "Cartoonito",
+      "category": "🧸 INFANTIL",
+      "logo": "https://firegoapp.lat/logos/logos/cartoonito.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.227:80/cartoonito/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_yo3y4",
+      "tvgId": "",
+      "name": "Disney Channel",
+      "category": "🧸 INFANTIL",
+      "logo": "https://firegoapp.lat/logos/logos/disneychannel.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.226/disneyhd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_6iif9",
+      "tvgId": "",
+      "name": "Disney Junior",
+      "category": "🧸 INFANTIL",
+      "logo": "https://firegoapp.lat/logos/logos/disneyjr.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/disneyjrsd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_3fdeb",
+      "tvgId": "",
+      "name": "National Geographic",
+      "category": "🌍 DOCUMENTALES",
+      "logo": "https://firegoapp.lat/logos/logos/natgeo.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/natgeohd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_a7tcl",
+      "tvgId": "",
+      "name": "ID",
+      "category": "🌍 DOCUMENTALES",
+      "logo": "https://firegoapp.lat/logos/logos/discoveryid.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.226/idhd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_3x3qd",
+      "tvgId": "",
+      "name": "H&H",
+      "category": "🌍 DOCUMENTALES",
+      "logo": "https://firegoapp.lat/logos/logos/discoveryh-amp-h.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.226/hhhd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_islbw",
+      "tvgId": "",
+      "name": "DISCOVERY",
+      "category": "🌍 DOCUMENTALES",
+      "logo": "https://firegoapp.lat/logos/logos/discovery.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.226/discoveryhd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_11qpx",
+      "tvgId": "",
+      "name": "THEATER",
+      "category": "🌍 DOCUMENTALES",
+      "logo": "https://firegoapp.lat/logos/logos/discoverytheater.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.227/discoverytheaterhd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_2ul3b",
+      "tvgId": "",
+      "name": "ANIMAL PLANET",
+      "category": "🌍 DOCUMENTALES",
+      "logo": "https://firegoapp.lat/logos/logos/animalplanet.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.227/animalplanethd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_tt4h4",
+      "tvgId": "",
+      "name": "HISTORY",
+      "category": "🌍 DOCUMENTALES",
+      "logo": "https://firegoapp.lat/logos/logos/history.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.227/historyhd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_zbyhs",
+      "tvgId": "",
+      "name": "HISTORY 2",
+      "category": "🌍 DOCUMENTALES",
+      "logo": "https://firegoapp.lat/logos/logos/history2.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/history2hd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_lkz7o",
+      "tvgId": "",
+      "name": "TLC",
+      "category": "🌍 DOCUMENTALES",
+      "logo": "",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/tlcsd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1796944327745_o8pi3",
+      "tvgId": "",
+      "name": "TURBO",
+      "category": "🌍 DOCUMENTALES",
+      "logo": "https://firegoapp.lat/logos/logos/discoveryturbo.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/discoveryturbosd/index.m3u8",
       "key": ""
     }
   ]
