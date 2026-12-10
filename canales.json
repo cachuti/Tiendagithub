@@ -1,1354 +1,686 @@
 {
-  "updatedAt": 1796940466541,
+  "updatedAt": 1796944302081,
   "wallpaper": "https://img.magnific.com/vector-gratis/mapa-trabajo-fondo-lineas-tecnologia-red_1017-31180.jpg?semt=ais_hybrid&w=740&q=80",
   "channels": [
     {
-      "id": "ch_1796863352831_d76ef",
+      "id": "ch_1796944298615_toxk7",
       "tvgId": "",
       "name": "VEO SANTA FE",
       "category": "📺 ARGENTINA",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345346/amrez8xvti7qszmwoorl.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/96blm-4g2p9-jim16-3b26n.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_1fej7",
+      "id": "ch_1796944298616_cd7xu",
       "tvgId": "",
       "name": "TN",
       "category": "📰 NOTICIAS",
+      "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345069/wy5gze1xto6u7pzndpo4.png",
       "type": "m3u8",
-      "url": "https://cdn-zapster-ros.trapemn.tv:1936/zapster/tn-new.stream/playlist.m3u8",
-      "key": "",
-      "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345069/wy5gze1xto6u7pzndpo4.png"
+      "url": "https://joy.nx-pc.edge-apps.net/hls/719b8-4446k-bgh4e-5pp8f.m3u8",
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_cytkw",
+      "id": "ch_1796944298616_lio4d",
       "tvgId": "",
       "name": "A24",
-      "category": "📺 ARGENTINA",
+      "category": "🎬 PELÍCULAS & SERIES",
+      "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684344457/fcjc3stfsqmhfiwhg3gl.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/eh9gc-bail8-o30pk-k1hih.m3u8",
-      "key": "",
-      "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684344457/fcjc3stfsqmhfiwhg3gl.png"
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_ps8ty",
+      "id": "ch_1796944298616_kbsc2",
       "tvgId": "",
       "name": "C5N",
       "category": "📰 NOTICIAS",
+      "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684343205/svtomvm729gbibz9ofsq.png",
       "type": "m3u8",
-      "url": "https://cdn-zapster-ros.trapemn.tv:1936/zapster/c5n-new.stream/playlist.m3u8",
-      "key": "",
-      "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684343205/svtomvm729gbibz9ofsq.png"
+      "url": "https://joy.nx-pc.edge-apps.net/hls/84aje-kf2n1-d1fjp-jd44i.m3u8",
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_a9kjl",
+      "id": "ch_1796944298616_2givw",
       "tvgId": "",
       "name": "LN+",
       "category": "📰 NOTICIAS",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684344457/fcjc3stfsqmhfiwhg3gl.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/aembp-3e3j8-epcp7-9n39b.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_3pwaw",
+      "id": "ch_1796944298616_lasho",
       "tvgId": "",
       "name": "VEO SANTO TOME",
       "category": "📺 ARGENTINA",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345274/vvx5uc4yrteyyaa2w7mb.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/dnob-bh2e8-ie61h-da129.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_yz8n7",
+      "id": "ch_1796944298616_26fnw",
       "tvgId": "",
       "name": "CANAL 9 LITORAL",
       "category": "📺 ARGENTINA",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684343169/jhcykgqwd6muxddjsi6b.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/c1l19-dm128-aophc-jlo6n.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_7tzvr",
+      "id": "ch_1796944298616_r76jj",
       "tvgId": "",
       "name": "CRONICA TV",
       "category": "📰 NOTICIAS",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684343495/lfiirtos0kntrahjmmro.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/50l1p-9en4e-g05p7-n6588.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_x3npn",
+      "id": "ch_1796944298616_y1b7h",
       "tvgId": "",
       "name": "CANAL 26",
       "category": "📺 ARGENTINA",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684343427/vhidvtxodaxhsijzvbok.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/l4bk3-m0kk9-e914k-dm053.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_n3mon",
+      "id": "ch_1796944298616_a44fs",
       "tvgId": "",
       "name": "RTS",
       "category": "📺 ARGENTINA",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1714690363/e6qrjkrewqzvavedhic1.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/8hdof-e4mmh-nbj00-biga5.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_u4v16",
+      "id": "ch_1796944298616_p8i35",
       "tvgId": "",
       "name": "IP Noticias",
       "category": "📰 NOTICIAS",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1714690363/e6qrjkrewqzvavedhic1.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/hlo1k-hpi35-b12io-9ik48.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_dm04j",
+      "id": "ch_1796944298616_768f8",
       "tvgId": "",
       "name": "TELEFE SANTA FE",
       "category": "📺 ARGENTINA",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345039/k7wex8tz5j0sazltjb1n.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/367dd-bmd9o-85ha8-f468n.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_jkbhk",
+      "id": "ch_1796944298616_6vh5s",
       "tvgId": "",
       "name": "EL TRECE SATELITAL",
       "category": "📺 ARGENTINA",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345193/qp8dffd1cyk93u2guoqx.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/e5df7-k5p3m-2m2nf-jnd7m.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_5g9at",
+      "id": "ch_1796944298616_r7fid",
       "tvgId": "",
       "name": "AMERICA TV INTERIOR",
       "category": "📺 ARGENTINA",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684343193/yfswhrfentg6ldidmvkd.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/6d4cm-ihgob-f3k27-31j97.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_c9snl",
+      "id": "ch_1796944298616_s5z7a",
       "tvgId": "",
       "name": "EL NUEVE INTERIOR",
       "category": "📺 ARGENTINA",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684343409/r6vbn4n6dfsem4thbh7g.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/nlpbp-d0k2m-gn1k-35cj1.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_y1n3o",
+      "id": "ch_1796944298616_ku4r5",
       "tvgId": "",
       "name": "TV PUBLICA",
       "category": "📺 ARGENTINA",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684343316/lbquokaz3dmb2gtsynxh.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/m4lf3-ad2jd-672pb-a46k9.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_qq5dr",
+      "id": "ch_1796944298616_zguqg",
       "tvgId": "",
       "name": "NET TV",
       "category": "📺 ARGENTINA",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345761/lrd1rhajbdywgjzhslkb.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/lb0ol-ailc9-5k80-j4fj6.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_9dwh8",
+      "id": "ch_1796944298616_ys6dt",
       "tvgId": "",
       "name": "URBANA PLAY",
       "category": "📺 ARGENTINA",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1744903581/xawt97jb550pdq5sxu0y.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/3dn0g-j9clp-hngk7-ki23g.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_6puz4",
+      "id": "ch_1796944298616_pvp04",
       "tvgId": "",
       "name": "CIUDAD MAGAZINE",
       "category": "📺 ARGENTINA",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684344483/ze80dpksdnhmtrrir0jy.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/6i9pl-i9pbb-nlbod-db19m.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_f276o",
+      "id": "ch_1796944298616_uky0t",
       "tvgId": "",
       "name": "TYC SPORTS",
       "category": "⚽ DEPORTES",
+      "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345246/bkxx3r33ra53vmbwc1qp.png",
       "type": "m3u8",
-      "url": "http://181.209.38.115:8000/play/a00k/index.m3u8",
-      "key": "",
-      "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345246/bkxx3r33ra53vmbwc1qp.png"
+      "url": "https://live-04-11-tyc-app-web.vodgc.net/tyc24/index_tyc24_480.m3u8",
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_8sic0",
+      "id": "ch_1796944298616_tsukr",
       "tvgId": "",
       "name": "FOX SPORTS",
       "category": "⚽ DEPORTES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684344065/kq9nkzim7pr4yk6cgjja.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/e6m9n-cgl9e-o10kk-2o1bd.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_n5c0w",
+      "id": "ch_1796944298616_4ee3y",
       "tvgId": "",
       "name": "FOX SPORTS 2",
       "category": "⚽ DEPORTES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684344086/ga6vdlikxfa3c8puixeq.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/km6lk-2io4c-7f9jm-peep.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_na17h",
+      "id": "ch_1796944298616_16voo",
       "tvgId": "",
       "name": "FOX SPORTS 3",
       "category": "⚽ DEPORTES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684344107/fdnnmnk6gnmfoggvvh8t.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/nhpm-b5ank-dc0f8-23dl8.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_bh5gw",
+      "id": "ch_1796944298616_rhgko",
       "tvgId": "",
       "name": "ESPN",
       "category": "⚽ DEPORTES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684343656/cxuieragbu4epuhxo7in.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/k6e4b-2jhe5-76pae-1fham.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_6v54c",
+      "id": "ch_1796944298616_q9mwj",
       "tvgId": "",
       "name": "ESPN 2",
       "category": "⚽ DEPORTES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684343621/dvoznks55wyxhidxt5tz.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/io3a7-ob45b-2dnm5-ac8ak.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352831_smuac",
+      "id": "ch_1796944298616_pbk9d",
       "tvgId": "",
       "name": "ESPN 3",
       "category": "⚽ DEPORTES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684343670/ypj5fzsecjbhs6itvldj.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/io0j9-gb1bf-d0738-kkn17.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_50gvj",
+      "id": "ch_1796944298616_589o2",
       "tvgId": "",
       "name": "ESPN 4",
       "category": "⚽ DEPORTES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1708005521/wazxwdf0tycbg0qc6jwt.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/ohcfd-666pp-pkifp-28l43.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_xhfk3",
+      "id": "ch_1796944298616_1f34r",
       "tvgId": "",
       "name": "GOLF CHANNEL",
       "category": "⚽ DEPORTES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345398/pjculxryvg0brhyewhoq.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/3ng17-nl903-o8epk-9kaij.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_v1zsp",
+      "id": "ch_1796944298616_gw508",
       "tvgId": "",
       "name": "CLARO SPORTS",
       "category": "⚽ DEPORTES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684346171/casvrwvzsaou1lrvdvyd.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/km95e-pj51p-m2ci4-5nj03.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_bn84y",
+      "id": "ch_1796944298616_0uc8v",
       "tvgId": "",
       "name": "DEPORTV",
       "category": "⚽ DEPORTES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1749237097/ktodxvqmqpbo1lhl452v.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/e1okh-afcc2-ejm6-h8gdj.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_zhfr3",
+      "id": "ch_1796944298616_0rtzw",
       "tvgId": "",
       "name": "CABLEVIDEO EVENTOS",
       "category": "⚽ DEPORTES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1747771091/p66yptgchm9w1mp2vlgd.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/m8hok-nellb-e6mo6-n858e.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_v02pe",
+      "id": "ch_1796944298616_dp6vz",
       "tvgId": "",
       "name": "TNT SPORTS PREMIUM",
       "category": "⚽ DEPORTES",
       "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFGKqUAU9_m8xAypVgs44ZuoQCaMoaXAMvLHC0YRY_bD6LLYCTFXLw18eYTN1zV2TkR1P3E4mIPlyYus7nOEkk0ws29Gc2uyQj-X_0-qvWsxa5NAGE7lnCsJMThrgOoBdE930AxpzpXQyHfkr2M3oBvFUvKXvTt-Yo-5uBmbHUTzwKntbgwJhcTrF0nEs/s200/472970723_600071056130905_7686830705336578560_n.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/hg35c-k15n6-nn351-lje0m.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_050jq",
+      "id": "ch_1796944298616_7ys04",
       "tvgId": "",
       "name": "ESPN PREMIUM",
       "category": "⚽ DEPORTES",
       "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifAvhv6KpqU-k2oz-q8WYx-4xxhQ-VFb-6v6uE5w9e9xGiLTVqfnvuj_VLFJfhnQU3G6oZrGNupI5rv9WRM-_GSsZpi9zdqIpT2ZHMx0BOP7lev64k0FSzLWOGV1mHY1VmsOXENBihGDWlbO6Jy52LfGALpDEDiLU0NhPZziVvowWf0RvIX0xluoF_M-k/s200/789-removebg-preview.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/56cl9-6dffj-hb9op-hik52.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_4fp14",
+      "id": "ch_1796944298616_9geih",
       "tvgId": "",
       "name": "DISNEY CHANNEL",
       "category": "🧸 INFANTIL",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684343539/hbtoaryt4rspl7nuvo5f.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/g0hl8-7cc8c-58lnc-8d80n.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_w404b",
+      "id": "ch_1796944298616_utwtt",
       "tvgId": "",
       "name": "DISNEY JR.",
       "category": "🧸 INFANTIL",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684343555/qquu2rgawhx5vewx5k5s.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/5kd3c-o845m-1fce7-n8520.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_gtmsl",
+      "id": "ch_1796944298616_4h7ga",
       "tvgId": "",
       "name": "CARTOON NETWORK",
       "category": "🧸 INFANTIL",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684343459/qeyq8c2njqjrpfvzwhmz.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/f33ci-2pl6j-7pki5-goboo.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_rgvxx",
+      "id": "ch_1796944298616_6oj1u",
       "tvgId": "",
       "name": "TOONCAST",
       "category": "🧸 INFANTIL",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345162/dr9opo1wgzz6rjqestvs.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/9649e-56dn4-4b1g5-dilf.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_3gzut",
+      "id": "ch_1796944298616_aa9sc",
       "tvgId": "",
       "name": "ZOO MOO",
       "category": "🧸 INFANTIL",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345870/wz2y1iajjlrvbuajnsw9.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/gpn0p-h6fp8-7689p-kkcc6.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_3kitx",
+      "id": "ch_1796944298616_xg6p8",
       "tvgId": "",
       "name": "PAKA PAKA",
       "category": "🧸 INFANTIL",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684344683/o5wmeruzw6cwdozlkb64.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/fmk71-o60f6-lb4p-jbad9.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_jwl1p",
+      "id": "ch_1796944298616_46pt8",
       "tvgId": "",
       "name": "BABY TV",
       "category": "🧸 INFANTIL",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684343332/k6apxdxseirljmuvoctg.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/6onej-bja31-d1m6a-99and.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_c8muq",
+      "id": "ch_1796944298616_prhox",
       "tvgId": "",
       "name": "CANAL INFANTIL",
       "category": "🧸 INFANTIL",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684348314/yvbj7oz3ujktnle6so2a.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/d45pa-2lfp1-e8p5j-3k22i.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_vfwc0",
+      "id": "ch_1796944298616_2ux9t",
       "tvgId": "",
       "name": "PLIM PLIM TV",
       "category": "🧸 INFANTIL",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1750353500/e02amybvvycqtiovtkxy.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/mb6hp-85n73-pedjc-o07ef.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_ledqb",
+      "id": "ch_1796944298616_bgt76",
       "tvgId": "",
       "name": "FX",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1738861342/mxqccbweqij3th5jni3m.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/fag8a-om4eh-afl1m-78310.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_6npx3",
+      "id": "ch_1796944298616_3nw1c",
       "tvgId": "",
       "name": "CINEMAX",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684344640/awvuauzeynupv9g4w55w.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/al2ac-boi6d-kl95l-3n20j.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_zermg",
+      "id": "ch_1796944298617_p7l5d",
       "tvgId": "",
       "name": "MULTIPREMIER",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684346044/hzxoskqpdbco2grcfs1k.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/k9bpa-nd884-2a06l-640e1.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_dll09",
+      "id": "ch_1796944298617_ci7uu",
       "tvgId": "",
       "name": "CINECANAL",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684346192/wlqczqrkvqmrr4khdekf.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/6bhnd-ee8d5-hegm2-b6l5e.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_ph6w4",
+      "id": "ch_1796944298617_8mees",
       "tvgId": "",
       "name": "TNT",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345114/pe7pbo0c5bycumcxxcdf.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/3cfmo-i74jf-j0b2a-bm53n.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_qp23h",
+      "id": "ch_1796944298617_6wpg6",
       "tvgId": "",
       "name": "EUROPA EUROPA",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1738069963/jyv6t42pjooaxfefm25e.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/caon2-ko5ei-l3gpc-e772c.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_acxl2",
+      "id": "ch_1796944298617_rfbv8",
       "tvgId": "",
       "name": "FILM & ARTS",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684346138/os0793nnsdcby18gttcg.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/9nf94-h29hf-eme9n-iga8e.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_mkcvv",
+      "id": "ch_1796944298617_2aw8m",
       "tvgId": "",
       "name": "GOLDEN",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345548/waykhtjrltosfh3wiqkl.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/3ndhm-1aci9-g528l-oblaf.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_2ty70",
+      "id": "ch_1796944298617_8ujuv",
       "tvgId": "",
       "name": "AMC",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684344432/rpwhd2jsw6f45i468bew.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/bi2ih-e4ike-kb3hi-4fhf5.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_n02ko",
+      "id": "ch_1796944298617_yk9nh",
       "tvgId": "",
       "name": "STAR CHANNEL",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684343928/ta0eesxgcjxhxhikcxyo.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/4o7n1-6ig88-demj0-46pkf.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_klitc",
+      "id": "ch_1796944298617_yru0x",
       "tvgId": "",
       "name": "WARNER CHANNEL",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345322/xagr6s4ajzppkxqk9gna.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/f068d-i2ab-je8pf-3k75a.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_kcnuc",
+      "id": "ch_1796944298617_jdl2h",
       "tvgId": "",
       "name": "TNT SERIES",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345574/crvpq9vwaupct2wumr9l.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/o7hff-5j8a5-kfh7n-focci.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_xm361",
+      "id": "ch_1796944298617_2t5em",
       "tvgId": "",
       "name": "TNT NOVELAS",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1689266233/wyegs5ojarqf4qonqjp0.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/dk7p1-42odm-8n3cb-cnc2l.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_f6ed8",
+      "id": "ch_1796944298617_lf5ea",
       "tvgId": "",
       "name": "TNT NOVELAS",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1689266233/wyegs5ojarqf4qonqjp0.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/3g734-9lf8i-cda6m-pm6a2.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_3iv0l",
+      "id": "ch_1796944298617_cz48o",
       "tvgId": "",
       "name": "SPACE",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684344768/jr9kvm8tcjv7aiqblavz.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/5l99a-88i70-g4mhk-k4ob4.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_fbjzg",
+      "id": "ch_1796944298617_4rol8",
       "tvgId": "",
       "name": "VOLVER",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345294/e2f2jre2m3ydeaevxczs.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/9c3on-i089p-mnmkk-jpi5f.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_e5yxl",
+      "id": "ch_1796944298617_5tmip",
       "tvgId": "",
       "name": "CINE.AR",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345516/udplad6zrky9yvhyhat5.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/m6l52-i7flc-5bii9-70gkm.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_uw5sk",
+      "id": "ch_1796944298617_hw031",
       "tvgId": "",
       "name": "TCM",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345600/btr9auc3hlqghyu7e7z0.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/61h62-gfdg8-5eb9c-c3og.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_pwety",
+      "id": "ch_1796944298617_v3kf4",
       "tvgId": "",
       "name": "STAR TVE",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684346330/dugkog0m3cpan5ct2w2k.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/k4jn-k8e9h-i267a-acckf.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_chivg",
+      "id": "ch_1796944298617_rj6vr",
       "tvgId": "",
       "name": "A3SERIES",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1682169146/ztlcxgcuqiquwpljsfut.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/e2f1o-66f4a-9m7dn-aphj2.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_iysok",
+      "id": "ch_1796944298617_9wkem",
       "tvgId": "",
       "name": "A3CINE",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1682169336/gwe0estuudnrotgm0a1t.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/kpnai-5f8d4-1pmch-5h5oe.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_crenq",
+      "id": "ch_1796944298617_f14gs",
       "tvgId": "",
       "name": "LAS ESTRELLAS",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684343712/x8gr1lfymel9mphjsilz.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/7o81a-4egdo-2noga-l5o6k.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_byu4x",
+      "id": "ch_1796944298617_bca5c",
       "tvgId": "",
       "name": "RCN NOVELAS",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684348415/qg7endigoqpzeq4mgbvu.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/d89mh-phk3-5cmmm-343i3.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_miad6",
+      "id": "ch_1796944298617_y4thv",
       "tvgId": "",
       "name": "PASIONES",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684346766/k7fwhb1tfjjmzjwj0ydu.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/52eb-m1lik-hb373-d4bn1.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_7kg0s",
+      "id": "ch_1796944298617_w05jw",
       "tvgId": "",
       "name": "NOVELISIMA",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1750785888/tbxfsnmbgjbsielt5job.png",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/jlg10-a783n-d578n-mo8ch.m3u8",
-      "key": "",
-      "kodiProps": []
+      "key": ""
     },
     {
-      "id": "ch_1796863352832_cd1h7",
+      "id": "ch_1796944298617_hxqts",
       "tvgId": "",
       "name": "KANAL D DRAMA",
       "category": "🎬 PELÍCULAS & SERIES",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1720111155/uja0cmn8jgkhlnaj0ylf.png",
       "type": "m3u8",
-      "url": "https://joy.nx",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485438_y12w7",
-      "tvgId": "",
-      "name": "Telefe",
-      "category": "📺 ARGENTINA",
-      "type": "m3u8",
-      "url": "http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/telefe_480.m3u8",
-      "key": "",
-      "logo": "https://firegoapp.lat/logos/logos/telefe.webp"
-    },
-    {
-      "id": "ch_1796863485438_1u612",
-      "tvgId": "",
-      "name": "América",
-      "category": "📺 ARGENTINA",
-      "type": "m3u8",
-      "url": "http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/americatv_720.m3u8",
-      "key": "",
-      "logo": "https://firegoapp.lat/logos/logos/america.webp"
-    },
-    {
-      "id": "ch_1796863485438_wvncz",
-      "tvgId": "",
-      "name": "TV Pública",
-      "category": "📺 ARGENTINA",
-      "logo": "https://firegoapp.lat/logos/logos/canal7ar.webp",
-      "type": "m3u8",
-      "url": "http://181.209.38.115:8000/play/a00q/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485438_4hpqk",
-      "tvgId": "",
-      "name": "Canal 9",
-      "category": "📺 ARGENTINA",
-      "logo": "https://firegoapp.lat/logos/logos/elnueve.webp",
-      "type": "m3u8",
-      "url": "http://181.209.38.115:8000/play/a00m/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485438_egyey",
-      "tvgId": "",
-      "name": "El Trece",
-      "category": "📺 ARGENTINA",
-      "logo": "https://firegoapp.lat/logos/logos/eltrece.webp",
-      "type": "m3u8",
-      "url": "http://181.209.38.115:8000/play/a00n/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485438_5vqxl",
-      "tvgId": "",
-      "name": "TN",
-      "category": "📰 NOTICIAS",
-      "logo": "https://firegoapp.lat/logos/logos/tn.webp",
-      "type": "m3u8",
-      "url": "http://181.209.38.115:8000/play/a032/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485438_4knp6",
-      "tvgId": "",
-      "name": "C5N",
-      "category": "📰 NOTICIAS",
-      "logo": "https://firegoapp.lat/logos/logos/c5n.webp",
-      "type": "m3u8",
-      "url": "https://cdn-zapster-ros.trapemn.tv:1936/zapster/c5n-new.stream/playlist.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485438_bv9lz",
-      "tvgId": "",
-      "name": "Crónica",
-      "category": "📰 NOTICIAS",
-      "logo": "https://firegoapp.lat/logos/logos/cronica.webp",
-      "type": "m3u8",
-      "url": "http://181.209.38.115:8000/play/a005/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485438_j7kun",
-      "tvgId": "",
-      "name": "La Nación",
-      "category": "📰 NOTICIAS",
-      "logo": "https://firegoapp.lat/logos/logos/lanacion.webp",
-      "type": "m3u8",
-      "url": "http://181.209.38.115:8000/play/a005/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485438_ecdwo",
-      "tvgId": "",
-      "name": "Encuentro",
-      "category": "📺 ARGENTINA",
-      "logo": "",
-      "type": "m3u8",
-      "url": "http://181.209.38.115:8000/play/a051/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485438_xhr36",
-      "tvgId": "",
-      "name": "Argentinísima",
-      "category": "📺 ARGENTINA",
-      "logo": "https://firegoapp.lat/logos/logos/argentinisima.webp",
-      "type": "m3u8",
-      "url": "https://cdn-zapster-ros.trapemn.tv:1936/zapster-internet/argentinisima/playlist.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485438_3n35r",
-      "tvgId": "",
-      "name": "Ciudad Magazine",
-      "category": "📺 ARGENTINA",
-      "logo": "https://firegoapp.lat/logos/logos/ciudadmaganize.webp",
-      "type": "m3u8",
-      "url": "http://181.209.38.115:8000/play/a00y/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_of1p2",
-      "tvgId": "",
-      "name": "Canal Luz",
-      "category": "📺 ARGENTINA",
-      "logo": "",
-      "type": "m3u8",
-      "url": "https://cdn-zapster-ros.trapemn.tv:1936/CD-LATAM/canalluz.stream/playlist.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_c3m1p",
-      "tvgId": "",
-      "name": "Fox Sports",
-      "category": "⚽ DEPORTES",
-      "logo": "https://firegoapp.lat/logos/logos/foxsports.webp",
-      "type": "m3u8",
-      "url": "http://181.209.38.115:8000/play/a00g/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_9cprd",
-      "tvgId": "",
-      "name": "Fox Sports 2",
-      "category": "⚽ DEPORTES",
-      "logo": "https://firegoapp.lat/logos/logos/foxsports2.webp",
-      "type": "m3u8",
-      "url": "http://181.209.38.115:8000/play/a00h/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_kon3g",
-      "tvgId": "",
-      "name": "Fox Sports 3",
-      "category": "⚽ DEPORTES",
-      "logo": "https://firegoapp.lat/logos/logos/foxsports3.webp",
-      "type": "m3u8",
-      "url": "http://181.209.38.115:8000/play/a00i/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_5gy56",
-      "tvgId": "",
-      "name": "TNT Sports",
-      "category": "⚽ DEPORTES",
-      "type": "m3u8",
-      "url": "https://anden26.ddns.net/live/stream.m3u8",
-      "key": "",
-      "logo": "https://firegoapp.lat/logos/logos/tntsportspremium.webp"
-    },
-    {
-      "id": "ch_1796863485439_m4cpe",
-      "tvgId": "",
-      "name": "ESPN",
-      "category": "⚽ DEPORTES",
-      "type": "m3u8",
-      "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-      "key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
-      "logo": "https://firegoapp.lat/logos/logos/espn.webp"
-    },
-    {
-      "id": "ch_1796863485439_sj4l1",
-      "tvgId": "",
-      "name": "ESPN 2",
-      "category": "⚽ DEPORTES",
-      "logo": "https://firegoapp.lat/logos/logos/espn2.webp",
-      "type": "m3u8",
-      "url": "http://45.235.37.226/espn2hd/playlist.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_vmlu5",
-      "tvgId": "",
-      "name": "ESPN 3",
-      "category": "⚽ DEPORTES",
-      "logo": "https://firegoapp.lat/logos/logos/espn3.webp",
-      "type": "m3u8",
-      "url": "http://45.235.37.226/espn3hd/playlist.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_zvh6m",
-      "tvgId": "",
-      "name": "ESPN 6",
-      "category": "⚽ DEPORTES",
-      "logo": "https://firegoapp.lat/logos/logos/espn4.webp",
-      "type": "m3u8",
-      "url": "http://45.235.37.227/foxsports3hd/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_0eij9",
-      "tvgId": "",
-      "name": "ESPN Premium",
-      "category": "⚽ DEPORTES",
-      "type": "m3u8",
-      "url": "http://181.209.38.115:8000/play/a00f/index.m3u8",
-      "key": "",
-      "logo": "https://firegoapp.lat/logos/logos/espnpremium.webp"
-    },
-    {
-      "id": "ch_1796863485439_r36th",
-      "tvgId": "",
-      "name": "DSPORTS",
-      "category": "⚽ DEPORTES",
-      "type": "m3u8",
-      "url": "http://190.117.20.37:8000/play/a0hx/index.m3u8",
-      "key": "",
-      "logo": "https://firegoapp.lat/logos/logos/dsports.webp"
-    },
-    {
-      "id": "ch_1796863485439_2chdp",
-      "tvgId": "",
-      "name": "DSPORTS 2",
-      "category": "⚽ DEPORTES",
-      "type": "m3u8",
-      "url": "http://201.240.104.137:8000/play/dtv2/index.m3u8",
-      "key": "",
-      "logo": "https://firegoapp.lat/logos/logos/dsports2.webp"
-    },
-    {
-      "id": "ch_1796863485439_casiq",
-      "tvgId": "",
-      "name": "Studio Universal",
-      "category": "🎬 PELÍCULAS & SERIES",
-      "logo": "https://firegoapp.lat/logos/logos/studiouniversal.webp",
-      "type": "m3u8",
-      "url": "http://45.235.37.227/studiouniversalhd/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_edscz",
-      "tvgId": "",
-      "name": "Warner",
-      "category": "🎬 PELÍCULAS & SERIES",
-      "logo": "https://firegoapp.lat/logos/logos/warnertv.webp",
-      "type": "m3u8",
-      "url": "http://45.235.37.228/warnerhd/playlist.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_jmmub",
-      "tvgId": "",
-      "name": "TNT",
-      "category": "🎬 PELÍCULAS & SERIES",
-      "logo": "https://firegoapp.lat/logos/logos/tnt.webp",
-      "type": "m3u8",
-      "url": "http://45.235.37.228/tnthd/playlist.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_o8s4q",
-      "tvgId": "",
-      "name": "Space",
-      "category": "🎬 PELÍCULAS & SERIES",
-      "logo": "https://firegoapp.lat/logos/logos/space.webp",
-      "type": "m3u8",
-      "url": "http://45.235.37.228/spacehd/playlist.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_563e1",
-      "tvgId": "",
-      "name": "Cinecanal",
-      "category": "🎬 PELÍCULAS & SERIES",
-      "logo": "https=",
-      "type": "m3u8",
-      "url": "http://45.235.37.228/cinecanalhd/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_e4kdk",
-      "tvgId": "",
-      "name": "TNT Series",
-      "category": "🎬 PELÍCULAS & SERIES",
-      "logo": "https://firegoapp.lat/logos/logos/tntseries.webp",
-      "type": "m3u8",
-      "url": "http://45.235.37.228/tntserieshd/playlist.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_vogzt",
-      "tvgId": "",
-      "name": "TNT Novelas",
-      "category": "🎬 PELÍCULAS & SERIES",
-      "logo": "https://firegoapp.lat/logos/logos/tntnovelas.webp",
-      "type": "m3u8",
-      "url": "http://45.235.37.227:80/tbs/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_eualk",
-      "tvgId": "",
-      "name": "Universal Channel",
-      "category": "🎬 PELÍCULAS & SERIES",
-      "logo": "https://firegoapp.lat/logos/logos/universaltv.webp",
-      "type": "m3u8",
-      "url": "http://45.235.37.228/universalhd/playlist.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_rlwkl",
-      "tvgId": "",
-      "name": "DreamWorks",
-      "category": "🧸 INFANTIL",
-      "logo": "https://firegoapp.lat/logos/logos/dreamworks.webp",
-      "type": "m3u8",
-      "url": "http://45.235.37.227/dreamworks/playlist.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_wr8hd",
-      "tvgId": "",
-      "name": "Telemundo",
-      "category": "🎬 PELÍCULAS & SERIES",
-      "logo": "https://firegoapp.lat/logos/logos/telemundo.webp",
-      "type": "m3u8",
-      "url": "http://45.235.37.228/telemundosd/playlist.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_bdm6m",
-      "tvgId": "",
-      "name": "Cartoon Network",
-      "category": "🧸 INFANTIL",
-      "logo": "https://firegoapp.lat/logos/logos/cartoonnetwork.webp",
-      "type": "m3u8",
-      "url": "http://45.235.37.226/cartoonnetworkhd/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_2b81r",
-      "tvgId": "",
-      "name": "Nick Jr.",
-      "category": "🧸 INFANTIL",
-      "logo": "https=",
-      "type": "m3u8",
-      "url": "http://45.235.37.228/nickjrsd/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_0elh5",
-      "tvgId": "",
-      "name": "Nickelodeon",
-      "category": "🧸 INFANTIL",
-      "logo": "https://firegoapp.lat/logos/logos/nickelodeon.webp",
-      "type": "m3u8",
-      "url": "http://45.235.37.226/nickhd/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_geum5",
-      "tvgId": "",
-      "name": "Cartoonito",
-      "category": "🧸 INFANTIL",
-      "logo": "https://firegoapp.lat/logos/logos/cartoonito.webp",
-      "type": "m3u8",
-      "url": "http://45.235.37.227:80/cartoonito/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_dng5v",
-      "tvgId": "",
-      "name": "Disney Channel",
-      "category": "🧸 INFANTIL",
-      "logo": "https://firegoapp.lat/logos/logos/disneychannel.webp",
-      "type": "m3u8",
-      "url": "http://45.235.37.226/disneyhd/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_8gctq",
-      "tvgId": "",
-      "name": "Disney Junior",
-      "category": "🧸 INFANTIL",
-      "logo": "https=",
-      "type": "m3u8",
-      "url": "http://45.235.37.228/disneyjrsd/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_ovdnu",
-      "tvgId": "",
-      "name": "National Geographic",
-      "category": "🌍 DOCUMENTALES",
-      "logo": "https://firegoapp.lat/logos/logos/natgeo.webp",
-      "type": "m3u8",
-      "url": "http://45.235.37.228/natgeohd/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_qg5r3",
-      "tvgId": "",
-      "name": "ID",
-      "category": "🌍 DOCUMENTALES",
-      "logo": "https://firegoapp.lat/logos/logos/discoveryid.webp",
-      "type": "m3u8",
-      "url": "http://45.235.37.226/idhd/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_wld4w",
-      "tvgId": "",
-      "name": "H&H",
-      "category": "🌍 DOCUMENTALES",
-      "logo": "https=",
-      "type": "m3u8",
-      "url": "http://45.235.37.226/hhhd/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_mdzas",
-      "tvgId": "",
-      "name": "DISCOVERY",
-      "category": "🌍 DOCUMENTALES",
-      "logo": "https://firegoapp.lat/logos/logos/discovery.webp",
-      "type": "m3u8",
-      "url": "http://45.235.37.226/discoveryhd/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_o0tzs",
-      "tvgId": "",
-      "name": "THEATER",
-      "category": "🌍 DOCUMENTALES",
-      "logo": "https=",
-      "type": "m3u8",
-      "url": "http://45.235.37.227/discoverytheaterhd/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_gh2zf",
-      "tvgId": "",
-      "name": "ANIMAL PLANET",
-      "category": "🌍 DOCUMENTALES",
-      "logo": "https://firegoapp.lat/logos/logos/animalplanet.webp",
-      "type": "m3u8",
-      "url": "http://45.235.37.227/animalplanethd/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_j0u7x",
-      "tvgId": "",
-      "name": "HISTORY",
-      "category": "🌍 DOCUMENTALES",
-      "logo": "https=",
-      "type": "m3u8",
-      "url": "http://45.235.37.227/historyhd/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_k0sf4",
-      "tvgId": "",
-      "name": "HISTORY 2",
-      "category": "🌍 DOCUMENTALES",
-      "logo": "https=",
-      "type": "m3u8",
-      "url": "http://45.235.37.228/history2hd/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_hobp4",
-      "tvgId": "",
-      "name": "TLC",
-      "category": "🌍 DOCUMENTALES",
-      "logo": "",
-      "type": "m3u8",
-      "url": "http://45.235.37.228/tlcsd/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_bpnlu",
-      "tvgId": "",
-      "name": "TURBO",
-      "category": "🌍 DOCUMENTALES",
-      "logo": "https=",
-      "type": "m3u8",
-      "url": "http://45.235.37.228/discoveryturbosd/index.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796863485439_rmbac",
-      "tvgId": "",
-      "name": "TELEFE OPC 2",
-      "category": "📺 ARGENTINA",
-      "logo": "https=",
-      "type": "m3u8",
-      "url": "https://teleapp-tv-705810336142.us-west2.run.app/api/proxy?url=http%3A%2F%2F45.134.141.161%3A2200%2FARG%2FTELEFE_HD%2Ftracks-v1a1%2Fmono.m3u8",
-      "key": "",
-      "kodiProps": []
-    },
-    {
-      "id": "ch_1796870246515",
-      "tvgId": "",
-      "name": "El ocho",
-      "category": "📺 ARGENTINA",
-      "type": "m3u8",
-      "url": "https://g2.mc-slo.transport.edge-access.net/a05/ngrp:elochotv-100168_all/elochotv-100168_480p.m3u8",
-      "key": "",
-      "logo": "https://firegoapp.lat/logos/logos/elocho.webp"
-    },
-    {
-      "id": "ch_1796872476108",
-      "tvgId": "",
-      "name": "Hbo family",
-      "category": "🎬 PELÍCULAS & SERIES",
-      "type": "m3u8",
-      "url": "http://181.115.239.66:8000/play/a04v/index.m3u8",
-      "key": "",
-      "logo": "https://firegoapp.lat/logos/logos/hbofamily.webp"
-    },
-    {
-      "id": "ch_1796872666021",
-      "tvgId": "",
-      "name": "Hbo",
-      "category": "🎬 PELÍCULAS & SERIES",
-      "type": "m3u8",
-      "url": "http://181.115.239.66:8000/play/a06i/index.m3u8",
-      "key": "",
-      "logo": "https://firegoapp.lat/logos/logos/hbo.webp"
-    },
-    {
-      "id": "ch_1796872762066",
-      "tvgId": "",
-      "name": "Hbo plus",
-      "category": "🎬 PELÍCULAS & SERIES",
-      "type": "m3u8",
-      "url": "http://181.115.239.66:8000/play/a075/index.m3u8",
-      "key": "",
-      "logo": "https://firegoapp.lat/logos/logos/hbo-1.webp"
-    },
-    {
-      "id": "ch_1796873128313",
-      "tvgId": "",
-      "name": "Hbo Xtreme",
-      "category": "🎬 PELÍCULAS & SERIES",
-      "type": "m3u8",
-      "url": "http://181.115.239.66:8000/play/a04z/index.m3u8",
-      "key": "",
-      "logo": "https://firegoapp.lat/logos/logos/hboxtreme.webp"
+      "url": "https://joy.nx-pc.edge-apps.net/hls/i37hj-60mnd-n2kjo-2bljm.m3u8",
+      "key": ""
     }
   ]
 }
