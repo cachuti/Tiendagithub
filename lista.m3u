@@ -205,7 +205,7 @@ https://joy.nx-pc.edge-apps.net/hls/jlg10-a783n-d578n-mo8ch.m3u8
 https://joy.nx
 
 #EXTINF:-1 tvg-id="" tvg-name="Telefe" tvg-logo="https://firegoapp.lat/logos/logos/telefe.webp" group-title="📺 ARGENTINA",Telefe
-http://181.209.38.115:8000/play/a00p/index.m3u8
+http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/telefe_480.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="América" tvg-logo="https://firegoapp.lat/logos/logos/america.webp" group-title="📺 ARGENTINA",América
 http://181.115.239.66:8000/play/a00i/index.m3u8
