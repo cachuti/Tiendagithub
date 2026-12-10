@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796938051120,
+  "updatedAt": 1796938157064,
   "wallpaper": "https://img.magnific.com/vector-gratis/mapa-trabajo-fondo-lineas-tecnologia-red_1017-31180.jpg?semt=ais_hybrid&w=740&q=80",
   "channels": [
     {
@@ -18,11 +18,10 @@
       "tvgId": "",
       "name": "TN",
       "category": "📰 NOTICIAS",
-      "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345069/wy5gze1xto6u7pzndpo4.png",
       "type": "m3u8",
-      "url": "https://joy.nx-pc.edge-apps.net/hls/719b8-4446k-bgh4e-5pp8f.m3u8",
+      "url": "https://cdn-zapster-ros.trapemn.tv:1936/zapster/tn-new.stream/playlist.m3u8",
       "key": "",
-      "kodiProps": []
+      "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345069/wy5gze1xto6u7pzndpo4.png"
     },
     {
       "id": "ch_1796863352831_cytkw",
