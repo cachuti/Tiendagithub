@@ -58,7 +58,7 @@ https://joy.nx-pc.edge-apps.net/hls/3dn0g-j9clp-hngk7-ki23g.m3u8
 https://joy.nx-pc.edge-apps.net/hls/6i9pl-i9pbb-nlbod-db19m.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="TYC SPORTS" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345246/bkxx3r33ra53vmbwc1qp.png" group-title="⚽ DEPORTES",TYC SPORTS
-https://live-04-11-tyc-app-web.vodgc.net/tyc24/index_tyc24_480.m3u8
+http://181.209.38.115:8000/play/a00k/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="FOX SPORTS" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344065/kq9nkzim7pr4yk6cgjja.png" group-title="⚽ DEPORTES",FOX SPORTS
 https://joy.nx-pc.edge-apps.net/hls/e6m9n-cgl9e-o10kk-2o1bd.m3u8
