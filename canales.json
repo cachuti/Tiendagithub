@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796875368331,
+  "updatedAt": 1796875517650,
   "wallpaper": "https://img.magnific.com/vector-gratis/mapa-trabajo-fondo-lineas-tecnologia-red_1017-31180.jpg?semt=ais_hybrid&w=740&q=80",
   "channels": [
     {
@@ -993,8 +993,8 @@
       "name": "DSPORTS",
       "category": "⚽ DEPORTES",
       "type": "m3u8",
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/x0srg3jjpz/out/v1/f779c49314394d61886d63f58d9d52e4/cenc.mpd",
-      "key": "0db71325e4256f5f16b348b3b1b7832a:c664b811a97edc555da47c1d22482542",
+      "url": "http://186.33.57.100:8000/play/a2o3",
+      "key": "",
       "logo": "https://firegoapp.lat/logos/logos/dsports.webp"
     },
     {
