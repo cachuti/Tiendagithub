@@ -368,3 +368,6 @@ http://181.115.239.66:8000/play/a06i/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Hbo plus" tvg-logo="https://firegoapp.lat/logos/logos/hbo-1.webp" group-title="🎬 PELÍCULAS & SERIES",Hbo plus
 http://181.115.239.66:8000/play/a075/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Hbo Xtreme" tvg-logo="http://181.115.239.66:8000/play/a04z/index.m3u8" group-title="🎬 PELÍCULAS & SERIES",Hbo Xtreme
+http://181.115.239.66:8000/play/a04z/index.m3u8
