@@ -208,7 +208,7 @@ https://joy.nx
 http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/telefe_480.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="América" tvg-logo="https://firegoapp.lat/logos/logos/america.webp" group-title="📺 ARGENTINA",América
-http://181.115.239.66:8000/play/a00i/index.m3u8
+http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/americatv_720.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="TV Pública" tvg-logo="https://firegoapp.lat/logos/logos/canal7ar.webp" group-title="📺 ARGENTINA",TV Pública
 http://181.209.38.115:8000/play/a00q/index.m3u8
