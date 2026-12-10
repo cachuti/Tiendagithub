@@ -278,7 +278,7 @@ http://181.209.38.115:8000/play/a00f/index.m3u8
 http://186.33.57.100:8000/play/a2o3
 
 #EXTINF:-1 tvg-id="" tvg-name="DSPORTS 2" tvg-logo="https://firegoapp.lat/logos/logos/dsports2.webp" group-title="⚽ DEPORTES",DSPORTS 2
-https://cdn-zapster-ros.trapemn.tv:1936/zapster/dsports2/playlist.m3u8
+http://201.240.104.137:8000/play/dtv2/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Studio Universal" tvg-logo="https://firegoapp.lat/logos/logos/studiouniversal.webp" group-title="🎬 PELÍCULAS & SERIES",Studio Universal
 http://45.235.37.227/studiouniversalhd/index.m3u8
