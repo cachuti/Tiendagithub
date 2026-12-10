@@ -1,15 +1,6 @@
 {
-  "updatedAt": 1796863459396,
+  "updatedAt": 1796863462932,
   "channels": [
-    {
-      "id": "ch_1796267936450",
-      "name": "Animal planeta",
-      "category": "Cultura",
-      "type": "auto",
-      "url": "http://45.235.37.227/animalplanethd/index.m3u8",
-      "key": "",
-      "logo": "https://firegoapp.lat/logos/logos/animalplanet.webp"
-    },
     {
       "id": "ch_1796268392472",
       "name": "Hbo",
