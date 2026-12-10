@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796872666024,
+  "updatedAt": 1796872762068,
   "wallpaper": "https://img.magnific.com/vector-gratis/mapa-trabajo-fondo-lineas-tecnologia-red_1017-31180.jpg?semt=ais_hybrid&w=740&q=80",
   "channels": [
     {
@@ -1337,6 +1337,16 @@
       "url": "http://181.115.239.66:8000/play/a06i/index.m3u8",
       "key": "",
       "logo": "https://firegoapp.lat/logos/logos/hbo.webp"
+    },
+    {
+      "id": "ch_1796872762066",
+      "tvgId": "",
+      "name": "Hbo plus",
+      "category": "🎬 PELÍCULAS & SERIES",
+      "type": "m3u8",
+      "url": "http://181.115.239.66:8000/play/a075/index.m3u8",
+      "key": "",
+      "logo": "https://firegoapp.lat/logos/logos/hbo-1.webp"
     }
   ]
 }
