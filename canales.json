@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796873225709,
+  "updatedAt": 1796875221199,
   "wallpaper": "https://img.magnific.com/vector-gratis/mapa-trabajo-fondo-lineas-tecnologia-red_1017-31180.jpg?semt=ais_hybrid&w=740&q=80",
   "channels": [
     {
@@ -939,11 +939,10 @@
       "tvgId": "",
       "name": "ESPN",
       "category": "⚽ DEPORTES",
-      "logo": "https://firegoapp.lat/logos/logos/espn.webp",
       "type": "m3u8",
-      "url": "http://45.235.37.228/espnhd/playlist.m3u8",
-      "key": "",
-      "kodiProps": []
+      "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+      "key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+      "logo": "https://firegoapp.lat/logos/logos/espn.webp"
     },
     {
       "id": "ch_1796863485439_sj4l1",
