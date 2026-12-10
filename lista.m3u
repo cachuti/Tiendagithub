@@ -10,7 +10,7 @@ https://cdn-zapster-ros.trapemn.tv:1936/zapster/tn-new.stream/playlist.m3u8
 https://joy.nx-pc.edge-apps.net/hls/eh9gc-bail8-o30pk-k1hih.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="C5N" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684343205/svtomvm729gbibz9ofsq.png" group-title="📰 NOTICIAS",C5N
-https://joy.nx-pc.edge-apps.net/hls/84aje-kf2n1-d1fjp-jd44i.m3u8
+https://cdn-zapster-ros.trapemn.tv:1936/zapster/c5n-new.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="LN+" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344457/fcjc3stfsqmhfiwhg3gl.png" group-title="📰 NOTICIAS",LN+
 https://joy.nx-pc.edge-apps.net/hls/aembp-3e3j8-epcp7-9n39b.m3u8
