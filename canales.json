@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796867010590,
+  "updatedAt": 1796869883179,
   "wallpaper": "https://img.magnific.com/vector-gratis/mapa-trabajo-fondo-lineas-tecnologia-red_1017-31180.jpg?semt=ais_hybrid&w=740&q=80",
   "channels": [
     {
@@ -216,11 +216,10 @@
       "tvgId": "",
       "name": "TYC SPORTS",
       "category": "⚽ DEPORTES",
-      "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345246/bkxx3r33ra53vmbwc1qp.png",
       "type": "m3u8",
-      "url": "https://live-04-11-tyc-app-web.vodgc.net/tyc24/index_tyc24_480.m3u8",
+      "url": "http://181.209.38.115:8000/play/a00k/index.m3u8",
       "key": "",
-      "kodiProps": []
+      "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345246/bkxx3r33ra53vmbwc1qp.png"
     },
     {
       "id": "ch_1796863352831_8sic0",
