@@ -356,3 +356,6 @@ http://45.235.37.228/discoveryturbosd/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="TELEFE OPC 2" tvg-logo="https://raw.githubusercontent.com/cachuti/Tiendagithub/main/https=" group-title="📺 ARGENTINA",TELEFE OPC 2
 https://teleapp-tv-705810336142.us-west2.run.app/api/proxy?url=http%3A%2F%2F45.134.141.161%3A2200%2FARG%2FTELEFE_HD%2Ftracks-v1a1%2Fmono.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="El ocho" tvg-logo="" group-title="📺 ARGENTINA",El ocho
+https://g2.mc-slo.transport.edge-access.net/a05/ngrp:elochotv-100168_all/elochotv-100168_480p.m3u8
