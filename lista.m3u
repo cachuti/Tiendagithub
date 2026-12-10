@@ -274,12 +274,8 @@ http://45.235.37.227/foxsports3hd/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN Premium" tvg-logo="https://firegoapp.lat/logos/logos/espnpremium.webp" group-title="⚽ DEPORTES",ESPN Premium
 http://181.209.38.115:8000/play/a00f/index.m3u8
 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0db71325e4256f5f16b348b3b1b7832a:c664b811a97edc555da47c1d22482542
 #EXTINF:-1 tvg-id="" tvg-name="DSPORTS" tvg-logo="https://firegoapp.lat/logos/logos/dsports.webp" group-title="⚽ DEPORTES",DSPORTS
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/x0srg3jjpz/out/v1/f779c49314394d61886d63f58d9d52e4/cenc.mpd
+http://186.33.57.100:8000/play/a2o3
 
 #EXTINF:-1 tvg-id="" tvg-name="DSPORTS 2" tvg-logo="https://firegoapp.lat/logos/logos/dsports2.webp" group-title="⚽ DEPORTES",DSPORTS 2
 https://cdn-zapster-ros.trapemn.tv:1936/zapster/dsports2/playlist.m3u8
