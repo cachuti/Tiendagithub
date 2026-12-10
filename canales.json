@@ -1,15 +1,6 @@
 {
-  "updatedAt": 1796863462932,
+  "updatedAt": 1796863467431,
   "channels": [
-    {
-      "id": "ch_1796268392472",
-      "name": "Hbo",
-      "category": "Pack cine",
-      "type": "auto",
-      "url": "https://joy.nx-pc.edge-apps.net/hls/89ak-8f1hh-275b9-3ejih.m3u8",
-      "key": "",
-      "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684344148/ydjbqizsk5ivxmecww98.png"
-    },
     {
       "id": "ch_1796268473715",
       "name": "Hbo 2 r",
