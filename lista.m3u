@@ -275,7 +275,7 @@ http://45.235.37.227/foxsports3hd/index.m3u8
 http://181.209.38.115:8000/play/a00f/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="DSPORTS" tvg-logo="https://firegoapp.lat/logos/logos/dsports.webp" group-title="⚽ DEPORTES",DSPORTS
-http://186.33.57.100:8000/play/a2o3
+http://190.117.20.37:8000/play/a0hx/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="DSPORTS 2" tvg-logo="https://firegoapp.lat/logos/logos/dsports2.webp" group-title="⚽ DEPORTES",DSPORTS 2
 http://201.240.104.137:8000/play/dtv2/index.m3u8
