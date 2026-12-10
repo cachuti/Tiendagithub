@@ -359,3 +359,6 @@ https://teleapp-tv-705810336142.us-west2.run.app/api/proxy?url=http%3A%2F%2F45.1
 
 #EXTINF:-1 tvg-id="" tvg-name="El ocho" tvg-logo="https://firegoapp.lat/logos/logos/elocho.webp" group-title="📺 ARGENTINA",El ocho
 https://g2.mc-slo.transport.edge-access.net/a05/ngrp:elochotv-100168_all/elochotv-100168_480p.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Hbo family" tvg-logo="" group-title="🎬 PELÍCULAS & SERIES",Hbo family
+http://181.115.239.66:8000/play/a04v/index.m3u8
