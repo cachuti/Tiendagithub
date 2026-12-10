@@ -203,3 +203,153 @@ https://joy.nx-pc.edge-apps.net/hls/jlg10-a783n-d578n-mo8ch.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="KANAL D DRAMA" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1720111155/uja0cmn8jgkhlnaj0ylf.png" group-title="🎬 PELÍCULAS & SERIES",KANAL D DRAMA
 https://joy.nx-pc.edge-apps.net/hls/i37hj-60mnd-n2kjo-2bljm.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Telefe" tvg-logo="https://firegoapp.lat/logos/logos/telefe.webp" group-title="📺 ARGENTINA",Telefe
+http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/telefe_480.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="América" tvg-logo="https://firegoapp.lat/logos/logos/america.webp" group-title="📺 ARGENTINA",América
+http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/americatv_720.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="TV Pública" tvg-logo="https://firegoapp.lat/logos/logos/canal7ar.webp" group-title="📺 ARGENTINA",TV Pública
+http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/tvpublica_720.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Canal 9" tvg-logo="https://firegoapp.lat/logos/logos/elnueve.webp" group-title="📺 ARGENTINA",Canal 9
+http://181.209.38.115:8000/play/a00m/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="El Trece" tvg-logo="https://firegoapp.lat/logos/logos/eltrece.webp" group-title="📺 ARGENTINA",El Trece
+http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/eltrece_576.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="TN" tvg-logo="https://firegoapp.lat/logos/logos/tn.webp" group-title="📰 NOTICIAS",TN
+http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/tn_720.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="C5N" tvg-logo="https://firegoapp.lat/logos/logos/c5n.webp" group-title="📰 NOTICIAS",C5N
+http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/c5n_720.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Crónica" tvg-logo="https://firegoapp.lat/logos/logos/cronica.webp" group-title="📰 NOTICIAS",Crónica
+http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/CronicaTv_720.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="La Nación" tvg-logo="https://firegoapp.lat/logos/logos/lanacion.webp" group-title="📰 NOTICIAS",La Nación
+http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/lntv_720.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Encuentro" tvg-logo="" group-title="📺 ARGENTINA",Encuentro
+http://181.209.38.115:8000/play/a051/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Argentinísima" tvg-logo="https://firegoapp.lat/logos/logos/argentinisima.webp" group-title="📺 ARGENTINA",Argentinísima
+http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/argentinisima_720.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Ciudad Magazine" tvg-logo="https://firegoapp.lat/logos/logos/ciudadmaganize.webp" group-title="📺 ARGENTINA",Ciudad Magazine
+http://181.209.38.115:8000/play/a00y/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Canal Luz" tvg-logo="" group-title="📺 ARGENTINA",Canal Luz
+http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/canalluz_720.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Fox Sports" tvg-logo="https://firegoapp.lat/logos/logos/foxsports.webp" group-title="⚽ DEPORTES",Fox Sports
+http://181.209.38.115:8000/play/a00g/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Fox Sports 2" tvg-logo="https://firegoapp.lat/logos/logos/foxsports2.webp" group-title="⚽ DEPORTES",Fox Sports 2
+http://181.209.38.115:8000/play/a00h/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Fox Sports 3" tvg-logo="https://firegoapp.lat/logos/logos/foxsports3.webp" group-title="⚽ DEPORTES",Fox Sports 3
+http://181.209.38.115:8000/play/a00i/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="TNT Sports" tvg-logo="https://firegoapp.lat/logos/logos/tntsportspremium.webp" group-title="⚽ DEPORTES",TNT Sports
+https://anden26.ddns.net/live/stream.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="ESPN" tvg-logo="https://firegoapp.lat/logos/logos/espn.webp" group-title="⚽ DEPORTES",ESPN
+http://181.209.38.115:8000/play/a00b/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 2" tvg-logo="https://firegoapp.lat/logos/logos/espn2.webp" group-title="⚽ DEPORTES",ESPN 2
+http://45.235.37.226/espn2hd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 3" tvg-logo="https://firegoapp.lat/logos/logos/espn3.webp" group-title="⚽ DEPORTES",ESPN 3
+http://45.235.37.226/espn3hd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 6" tvg-logo="https://firegoapp.lat/logos/logos/espn4.webp" group-title="⚽ DEPORTES",ESPN 6
+http://45.235.37.227/foxsports3hd/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="ESPN Premium" tvg-logo="https://firegoapp.lat/logos/logos/espnpremium.webp" group-title="⚽ DEPORTES",ESPN Premium
+http://181.209.38.115:8000/play/a00f/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="DSPORTS" tvg-logo="https://firegoapp.lat/logos/logos/dsports.webp" group-title="⚽ DEPORTES",DSPORTS
+https://cdn-zapster-ros.trapemn.tv:1936/Zapster-hls/dsports1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="DSPORTS 2" tvg-logo="https://firegoapp.lat/logos/logos/dsports2.webp" group-title="⚽ DEPORTES",DSPORTS 2
+https://cdn-zapster-ros.trapemn.tv:1936/zapster/dsports2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Studio Universal" tvg-logo="https://firegoapp.lat/logos/logos/studiouniversal.webp" group-title="🎬 PELÍCULAS & SERIES",Studio Universal
+http://45.235.37.227/studiouniversalhd/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Warner" tvg-logo="https://firegoapp.lat/logos/logos/warnertv.webp" group-title="🎬 PELÍCULAS & SERIES",Warner
+http://45.235.37.228/warnerhd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="TNT" tvg-logo="https://firegoapp.lat/logos/logos/tnt.webp" group-title="🎬 PELÍCULAS & SERIES",TNT
+http://45.235.37.228/tnthd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Space" tvg-logo="https://firegoapp.lat/logos/logos/space.webp" group-title="🎬 PELÍCULAS & SERIES",Space
+http://45.235.37.228/spacehd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Cinecanal" tvg-logo="https://firegoapp.lat/logos/logos/cinecanal.webp" group-title="🎬 PELÍCULAS & SERIES",Cinecanal
+http://45.235.37.228/cinecanalhd/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="TNT Series" tvg-logo="https://firegoapp.lat/logos/logos/tntseries.webp" group-title="🎬 PELÍCULAS & SERIES",TNT Series
+http://45.235.37.228/tntserieshd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="TNT Novelas" tvg-logo="https://firegoapp.lat/logos/logos/tntnovelas.webp" group-title="🎬 PELÍCULAS & SERIES",TNT Novelas
+http://45.235.37.227:80/tbs/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Universal Channel" tvg-logo="https://firegoapp.lat/logos/logos/universaltv.webp" group-title="🎬 PELÍCULAS & SERIES",Universal Channel
+http://45.235.37.228/universalhd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="DreamWorks" tvg-logo="https://firegoapp.lat/logos/logos/dreamworks.webp" group-title="🧸 INFANTIL",DreamWorks
+http://45.235.37.227/dreamworks/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Telemundo" tvg-logo="https://firegoapp.lat/logos/logos/telemundo.webp" group-title="🎬 PELÍCULAS & SERIES",Telemundo
+http://45.235.37.228/telemundosd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Cartoon Network" tvg-logo="https://firegoapp.lat/logos/logos/cartoonnetwork.webp" group-title="🧸 INFANTIL",Cartoon Network
+http://45.235.37.226/cartoonnetworkhd/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Nick Jr." tvg-logo="https://firegoapp.lat/logos/logos/nickjr.webp" group-title="🧸 INFANTIL",Nick Jr.
+http://45.235.37.228/nickjrsd/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Nickelodeon" tvg-logo="https://firegoapp.lat/logos/logos/nickelodeon.webp" group-title="🧸 INFANTIL",Nickelodeon
+http://45.235.37.226/nickhd/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Cartoonito" tvg-logo="https://firegoapp.lat/logos/logos/cartoonito.webp" group-title="🧸 INFANTIL",Cartoonito
+http://45.235.37.227:80/cartoonito/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Disney Channel" tvg-logo="https://firegoapp.lat/logos/logos/disneychannel.webp" group-title="🧸 INFANTIL",Disney Channel
+http://45.235.37.226/disneyhd/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Disney Junior" tvg-logo="https://firegoapp.lat/logos/logos/disneyjr.webp" group-title="🧸 INFANTIL",Disney Junior
+http://45.235.37.228/disneyjrsd/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="National Geographic" tvg-logo="https://firegoapp.lat/logos/logos/natgeo.webp" group-title="🌍 DOCUMENTALES",National Geographic
+http://45.235.37.228/natgeohd/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="ID" tvg-logo="https://firegoapp.lat/logos/logos/discoveryid.webp" group-title="🌍 DOCUMENTALES",ID
+http://45.235.37.226/idhd/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="H&H" tvg-logo="https://firegoapp.lat/logos/logos/discoveryh-amp-h.webp" group-title="🌍 DOCUMENTALES",H&H
+http://45.235.37.226/hhhd/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY" tvg-logo="https://firegoapp.lat/logos/logos/discovery.webp" group-title="🌍 DOCUMENTALES",DISCOVERY
+http://45.235.37.226/discoveryhd/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="THEATER" tvg-logo="https://firegoapp.lat/logos/logos/discoverytheater.webp" group-title="🌍 DOCUMENTALES",THEATER
+http://45.235.37.227/discoverytheaterhd/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="ANIMAL PLANET" tvg-logo="https://firegoapp.lat/logos/logos/animalplanet.webp" group-title="🌍 DOCUMENTALES",ANIMAL PLANET
+http://45.235.37.227/animalplanethd/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="HISTORY" tvg-logo="https://firegoapp.lat/logos/logos/history.webp" group-title="🌍 DOCUMENTALES",HISTORY
+http://45.235.37.227/historyhd/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="HISTORY 2" tvg-logo="https://firegoapp.lat/logos/logos/history2.webp" group-title="🌍 DOCUMENTALES",HISTORY 2
+http://45.235.37.228/history2hd/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="TLC" tvg-logo="" group-title="🌍 DOCUMENTALES",TLC
+http://45.235.37.228/tlcsd/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="TURBO" tvg-logo="https://firegoapp.lat/logos/logos/discoveryturbo.webp" group-title="🌍 DOCUMENTALES",TURBO
+http://45.235.37.228/discoveryturbosd/index.m3u8
