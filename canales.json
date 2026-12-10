@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796865590474,
+  "updatedAt": 1796865676845,
   "channels": [
     {
       "id": "ch_1796863352831_d76ef",
@@ -988,7 +988,7 @@
       "type": "m3u8",
       "url": "http://181.209.38.115:8000/play/a00f/index.m3u8",
       "key": "",
-      "logo": "https="
+      "logo": "https://firegoapp.lat/logos/logos/espnpremium.webp"
     },
     {
       "id": "ch_1796863485439_r36th",
