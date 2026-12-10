@@ -253,7 +253,7 @@ http://181.209.38.115:8000/play/a00h/index.m3u8
 http://181.209.38.115:8000/play/a00i/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="TNT Sports" tvg-logo="https://firegoapp.lat/logos/logos/tntsportspremium.webp" group-title="⚽ DEPORTES",TNT Sports
-http://45.235.37.228/tntsportshd/index.m3u8
+https://anden26.ddns.net/live/stream.m3u8
 
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
