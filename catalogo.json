@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T14:38:26.160Z",
+  "updatedAt": "2026-12-10T12:55:13.584Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -4706,6 +4706,19 @@
       ],
       "mediaUrl": "media/prod_1796827103056_IMG-20261209-WA0067.jpg",
       "description": "Dijes "
+    },
+    "prod_1796907310137": {
+      "code": "463",
+      "name": "Anillos",
+      "price": 1300,
+      "category": "Bijouterie",
+      "subcategory": "Nuevos ingresos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796907310144_Screenshot_2026-12-10-09-.jpg"
+      ],
+      "mediaUrl": "media/prod_1796907310144_Screenshot_2026-12-10-09-.jpg",
+      "description": "Diseños varios consultar "
     }
   },
   "categories": {
