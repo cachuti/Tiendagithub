@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T13:30:30.708Z",
+  "updatedAt": "2026-12-10T13:37:00.545Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -4732,6 +4732,19 @@
       ],
       "mediaUrl": "media/prod_1796909425645_IMG-20261210-WA0047.jpg",
       "description": "Precio por pares "
+    },
+    "prod_1796909817221": {
+      "code": "465",
+      "name": "Aros",
+      "price": 2500,
+      "category": "Bijouterie",
+      "subcategory": "Nuevos ingresos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796909817229_IMG-20261210-WA0052.jpg"
+      ],
+      "mediaUrl": "media/prod_1796909817229_IMG-20261210-WA0052.jpg",
+      "description": "Dorados precio de par "
     }
   },
   "categories": {
