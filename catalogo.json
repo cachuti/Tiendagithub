@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T13:39:36.494Z",
+  "updatedAt": "2026-12-10T13:51:09.132Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -4797,6 +4797,19 @@
       ],
       "mediaUrl": "media/prod_1796909973587_IMG-20261210-WA0049.jpg",
       "description": "Precio por pares "
+    },
+    "prod_1796910665738": {
+      "code": "470",
+      "name": "Pulseras",
+      "price": 4800,
+      "category": "Bijouterie",
+      "subcategory": "Nuevos ingresos",
+      "mediaType": "image",
+      "mediaList": [
+        "media/prod_1796910665740_IMG-20261210-WA0054.jpg"
+      ],
+      "mediaUrl": "media/prod_1796910665740_IMG-20261210-WA0054.jpg",
+      "description": "Pulseras modelos varios "
     }
   },
   "categories": {
