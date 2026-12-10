@@ -1,15 +1,6 @@
 {
-  "updatedAt": 1796863472761,
+  "updatedAt": 1796863474973,
   "channels": [
-    {
-      "id": "ch_1796429533388",
-      "name": "Espn",
-      "category": "Prueba",
-      "type": "auto",
-      "url": "http://152.231.29.139:8000/play/a0g3/index.m3u8",
-      "key": "",
-      "logo": ""
-    },
     {
       "id": "ch_1796863352831_d76ef",
       "tvgId": "",
