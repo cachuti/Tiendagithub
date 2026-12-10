@@ -375,3 +375,6 @@ http://181.115.239.66:8000/play/a075/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Hbo Xtreme" tvg-logo="https://firegoapp.lat/logos/logos/hboxtreme.webp" group-title="🎬 PELÍCULAS & SERIES",Hbo Xtreme
 http://181.115.239.66:8000/play/a04z/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Prueba" tvg-logo="" group-title="Prueba",Prueba
+https://edge-mix01-bua.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk3MTEwNDI3Iiwic2lwIjoiMTkwLjIyOS4xNjQuMTA3IiwicGF0aCI6Ii9saXZlL2M2ZWRzL1RlbGVmZUhEL1NBX0xJVkVfaGxzX2VuYy8iLCJzZXNzaW9uX2Nkbl9pZCI6IjQxN2Y0MTRiN2Q2YWNmODYiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMTczIiwic291cmNlcyI6Wzc1LDg1LDE0NCwyMTAsODYsODhdfQ==.BL3pg2-CBddhbHisBxJbJlfIW1TkldX77dkZisupyEEmwGrGmD6wNFE3FJT-W3AhbIr_RcvnIrQW090oPbOtcg==/live/c6eds/TelefeHD/SA_Live_dash_enc/TelefeHD-avc1_2499968=6-scale=30000-p=376290018787933-init.mp4
