@@ -1,8 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="" tvg-name="Espn" tvg-logo="" group-title="Prueba",Espn
-http://152.231.29.139:8000/play/a0g3/index.m3u8
-
 #EXTINF:-1 tvg-id="" tvg-name="VEO SANTA FE" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345346/amrez8xvti7qszmwoorl.png" group-title="📺 ARGENTINA",VEO SANTA FE
 https://joy.nx-pc.edge-apps.net/hls/96blm-4g2p9-jim16-3b26n.m3u8
 
