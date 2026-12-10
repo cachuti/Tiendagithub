@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796940382545,
+  "updatedAt": 1796940466541,
   "wallpaper": "https://img.magnific.com/vector-gratis/mapa-trabajo-fondo-lineas-tecnologia-red_1017-31180.jpg?semt=ais_hybrid&w=740&q=80",
   "channels": [
     {
@@ -762,7 +762,7 @@
       "name": "América",
       "category": "📺 ARGENTINA",
       "type": "m3u8",
-      "url": "http://181.115.239.66:8000/play/a00i/index.m3u8",
+      "url": "http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/americatv_720.m3u8",
       "key": "",
       "logo": "https://firegoapp.lat/logos/logos/america.webp"
     },
