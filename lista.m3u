@@ -268,7 +268,7 @@ http://45.235.37.226/espn3hd/playlist.m3u8
 http://45.235.37.227/foxsports3hd/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="ESPN Premium" tvg-logo="https://raw.githubusercontent.com/cachuti/Tiendagithub/main/https=" group-title="⚽ DEPORTES",ESPN Premium
-https://cdn-zapster-ros.trapemn.tv:1936/CD-atam71385/ESPN_Premium_HD/chunks.m3u8
+http://181.209.38.115:8000/play/a00f/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="DSPORTS" tvg-logo="https://firegoapp.lat/logos/logos/dsports.webp" group-title="⚽ DEPORTES",DSPORTS
 https://cdn-zapster-ros.trapemn.tv:1936/Zapster-hls/dsports1/playlist.m3u8
