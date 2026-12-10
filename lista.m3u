@@ -362,3 +362,6 @@ https://g2.mc-slo.transport.edge-access.net/a05/ngrp:elochotv-100168_all/elochot
 
 #EXTINF:-1 tvg-id="" tvg-name="Hbo family" tvg-logo="https://firegoapp.lat/logos/logos/hbofamily.webp" group-title="🎬 PELÍCULAS & SERIES",Hbo family
 http://181.115.239.66:8000/play/a04v/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Hbo" tvg-logo="https://firegoapp.lat/logos/logos/hbo.webp" group-title="🎬 PELÍCULAS & SERIES",Hbo
+http://181.115.239.66:8000/play/a06i/index.m3u8
