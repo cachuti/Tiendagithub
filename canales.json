@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797007505317,
+  "updatedAt": 1797008191138,
   "wallpaper": "https://img.magnific.com/vector-gratis/mapa-trabajo-fondo-lineas-tecnologia-red_1017-31180.jpg?semt=ais_hybrid&w=740&q=80",
   "channels": [
     {
@@ -57,10 +57,10 @@
       "tvgId": "",
       "name": "CANAL 26",
       "category": "📺 ARGENTINA",
-      "logo": "https://firegoapp.lat/logos/logos/elocho.webp",
       "type": "m3u8",
       "url": "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8",
-      "key": ""
+      "key": "",
+      "logo": "https://firegoapp.lat/logos/logos/26tv.webp"
     },
     {
       "id": "ch_1797007503545_bcpja",
