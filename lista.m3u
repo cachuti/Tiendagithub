@@ -15,7 +15,7 @@ http://181.209.38.115:8000/play/a00m/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="El Trece" tvg-logo="https://firegoapp.lat/logos/logos/eltrece.webp" group-title="📺 ARGENTINA",El Trece
 https://full-online.xyz/proxy/el_trece/?url=https%3A%2F%2Flive-01-02-eltrece.vodgc.net%2Feltrecetv%2Ftracks-v3a1%2Fmono.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="CANAL 26" tvg-logo="https://firegoapp.lat/logos/logos/elocho.webp" group-title="📺 ARGENTINA",CANAL 26
+#EXTINF:-1 tvg-id="" tvg-name="CANAL 26" tvg-logo="https://firegoapp.lat/logos/logos/26tv.webp" group-title="📺 ARGENTINA",CANAL 26
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="TN" tvg-logo="https://firegoapp.lat/logos/logos/tn.webp" group-title="📰 NOTICIAS",TN
