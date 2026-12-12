@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797110731580,
+  "updatedAt": 1797110790067,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -177,10 +177,10 @@
       "tvgId": "",
       "name": "TNT Sports",
       "category": "⚽ DEPORTES",
-      "logo": "https://firegoapp.lat/logos/logos/tntsportspremium.webp",
       "type": "m3u8",
       "url": "https://anden26.ddns.net/live/stream.m3u8",
-      "key": ""
+      "key": "",
+      "logo": "https://firegoapp.lat/logos/logos/tntsportspremium.webp"
     },
     {
       "id": "ch_1797007503545_uf93m",
