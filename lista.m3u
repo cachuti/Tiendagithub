@@ -141,7 +141,7 @@ http://45.235.37.228/tlcsd/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TURBO" tvg-logo="https://raw.githubusercontent.com/cachuti/Tiendagithub/main/https=" group-title="🌍 DOCUMENTALES",TURBO
 http://45.235.37.228/discoveryturbosd/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="A24" tvg-logo="https://raw.githubusercontent.com/cachuti/Tiendagithub/main/https=" group-title="📰 NOTICIAS",A24
+#EXTINF:-1 tvg-id="" tvg-name="A24" tvg-logo="https://firegoapp.lat/logos/logos/a24.webp" group-title="📰 NOTICIAS",A24
 https://g3.vxral-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/a24-100056_360p.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="CANAL 26" tvg-logo="https://firegoapp.lat/logos/logos/26tv.webp" group-title="🇦🇷 ARGENTINA",CANAL 26
