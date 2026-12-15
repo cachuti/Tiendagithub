@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797298398197,
+  "updatedAt": 1797298416557,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -496,11 +496,11 @@
       "id": "ch_1797295772217_zrh9o",
       "tvgId": "",
       "name": "C5N SD",
-      "category": "Noticias 🇦🇷",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/C5N_2017_Alternate.svg/960px-C5N_2017_Alternate.svg.png",
+      "category": "📰 NOTICIAS",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/84aje-kf2n1-d1fjp-jd44i_720p/index.m3u8",
-      "key": ""
+      "key": "",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/C5N_2017_Alternate.svg/960px-C5N_2017_Alternate.svg.png"
     },
     {
       "id": "ch_1797295772217_smfdf",
