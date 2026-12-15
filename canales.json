@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797297444786,
+  "updatedAt": 1797297477071,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -110,16 +110,6 @@
       "logo": "https://firegoapp.lat/logos/logos/ciudadmaganize.webp",
       "type": "m3u8",
       "url": "http://181.209.38.115:8000/play/a00y/index.m3u8",
-      "key": ""
-    },
-    {
-      "id": "ch_1797295746891_my58e",
-      "tvgId": "",
-      "name": "Fox Sports",
-      "category": "⚽ DEPORTES",
-      "logo": "https://firegoapp.lat/logos/logos/foxsports.webp",
-      "type": "m3u8",
-      "url": "https://deportes.ksdjugfssddeports.com/latam/8/tracks-v1a1/mono.m3u8?token=13ee6065437c1528a874b2c416997b2e8da8cdd5-8554166046bb08f7456a3ae8f2ce15d0-1797013629-1797002829",
       "key": ""
     },
     {
