@@ -153,7 +153,7 @@ https://joy.nx-pc.edge-apps.net/hls/84aje-kf2n1-d1fjp-jd44i_720p/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="AR | 12" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Argentina_12_%28Ar12%29_logo.png/960px-Argentina_12_%28Ar12%29_logo.png" group-title="📰 NOTICIAS",AR | 12
 https://joy.nx-pc.edge-apps.net/hls/hlo1k-hpi35-b12io-9ik48.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="LN+ HD" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-LN.png?raw=true" group-title="Noticias 🇦🇷",LN+ HD
+#EXTINF:-1 tvg-id="" tvg-name="LN+ HD" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-LN.png?raw=true" group-title="📰 NOTICIAS",LN+ HD
 http://cdn-zapster-ros.trapemn.tv:1935/zapster-hls/LaNacion.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="LN+ SD" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-LN.png?raw=true" group-title="Noticias 🇦🇷",LN+ SD
