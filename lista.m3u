@@ -111,7 +111,7 @@ http://45.235.37.226/hhhd/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DISCOVERY" tvg-logo="https://firegoapp.lat/logos/logos/discovery.webp" group-title="🌍 DOCUMENTALES",DISCOVERY
 http://45.235.37.226/discoveryhd/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="THEATER" tvg-logo="https://raw.githubusercontent.com/cachuti/Tiendagithub/main/https=" group-title="🌍 DOCUMENTALES",THEATER
+#EXTINF:-1 tvg-id="" tvg-name="THEATER" tvg-logo="https://firegoapp.lat/logos/logos/discoverytheater.webp" group-title="🌍 DOCUMENTALES",THEATER
 http://45.235.37.227/discoverytheaterhd/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="ANIMAL PLANET" tvg-logo="https://raw.githubusercontent.com/cachuti/Tiendagithub/main/https=" group-title="🌍 DOCUMENTALES",ANIMAL PLANET
