@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797298310323,
+  "updatedAt": 1797298344788,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -427,10 +427,10 @@
       "tvgId": "",
       "name": "TURBO",
       "category": "🌍 DOCUMENTALES",
-      "logo": "https=",
       "type": "m3u8",
       "url": "http://45.235.37.228/discoveryturbosd/index.m3u8",
-      "key": ""
+      "key": "",
+      "logo": "https://firegoapp.lat/logos/logos/discoveryturbo.webp"
     },
     {
       "id": "ch_1797295746891_vo7at",
