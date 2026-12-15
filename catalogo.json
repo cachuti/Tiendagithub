@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T15:46:29.797Z",
+  "updatedAt": "2026-12-15T15:52:12.046Z",
   "products": {
     "prod_1795135097264": {
       "category": "Juguetería",
@@ -4858,9 +4858,9 @@
       "subcategory": "Librería",
       "mediaType": "image",
       "mediaList": [
-        "https://via.placeholder.com/300"
+        "media/prod_1797349929424_IMG-20261215-WA0114.jpg"
       ],
-      "mediaUrl": "https://via.placeholder.com/300",
+      "mediaUrl": "media/prod_1797349929424_IMG-20261215-WA0114.jpg",
       "description": "24 cuentos clasicos\n24 libritos ilustrados "
     }
   },
