@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797301632383,
+  "updatedAt": 1797348021445,
   "wallpaper": "fondos/img_1797301628555_IMG_20261214_232643_988.jpg",
   "channels": [
     {
@@ -458,7 +458,7 @@
       "name": "Telefe",
       "category": "🇦🇷 ARGENTINA",
       "type": "m3u8",
-      "url": "http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/telefe_480.m3u8",
+      "url": "https://proxygenerico.senorzapallo123.workers.dev/?url=https://tvfuego.cdn.rcs.net.ar/HGxWMSZtXcn2A3b9zrDfUL/yb00000004pgcoaan51zn2w74bzgpszr/output.mpd",
       "key": "",
       "logo": "https://firegoapp.lat/logos/logos/telefe.webp"
     },
