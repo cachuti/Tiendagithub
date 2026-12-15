@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797298216115,
+  "updatedAt": 1797298251438,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -387,10 +387,10 @@
       "tvgId": "",
       "name": "ANIMAL PLANET",
       "category": "🌍 DOCUMENTALES",
-      "logo": "https=",
       "type": "m3u8",
       "url": "http://45.235.37.227/animalplanethd/index.m3u8",
-      "key": ""
+      "key": "",
+      "logo": "https://firegoapp.lat/logos/logos/animalplanet.webp"
     },
     {
       "id": "ch_1797295746891_ram1p",
