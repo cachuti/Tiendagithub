@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797299318625,
+  "updatedAt": 1797299370784,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -781,6 +781,16 @@
       "url": "https://joy.nx-pc.edge-apps.net/hls/89ak-8f1hh-275b9-3ejih.m3u8",
       "key": "",
       "logo": "https://firegoapp.lat/logos/logos/hbo.webp"
+    },
+    {
+      "id": "ch_1797299370783",
+      "tvgId": "",
+      "name": "HBO 2",
+      "category": "PREMIUM 👑",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/gl2pf-fm42m-ik7ec-acg1b.m3u8",
+      "key": "",
+      "logo": "https://firegoapp.lat/logos/logos/hbo2.webp"
     }
   ]
 }
