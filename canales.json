@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797298488830,
+  "updatedAt": 1797298505727,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -536,11 +536,11 @@
       "id": "ch_1797295772217_t5dpv",
       "tvgId": "",
       "name": "Canal 26 HD",
-      "category": "Noticias 🇦🇷",
-      "logo": "https://github.com/dvds1151/AR-TV/blob/1fa1197012d99e88de377288070c9a17c3ad6048/icons/02-Canal26.png?raw=true",
+      "category": "📰 NOTICIAS",
       "type": "m3u8",
       "url": "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8",
-      "key": ""
+      "key": "",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/1fa1197012d99e88de377288070c9a17c3ad6048/icons/02-Canal26.png?raw=true"
     },
     {
       "id": "ch_1797295772217_jav0r",
