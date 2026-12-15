@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797294961423,
+  "updatedAt": 1797294963427,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -160,16 +160,6 @@
       "logo": "https://github.com/dvds1151/AR-TV/blob/e5e262a0a5e42c025e296159e95fe0c45afad7c2/icons/05-Volver.png?raw=true",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/9c3on-i089p-mnmkk-jpi5f.m3u8",
-      "key": ""
-    },
-    {
-      "id": "ch_1797293258917_53kgm",
-      "tvgId": "",
-      "name": "Telefe Op. 1",
-      "category": "General",
-      "logo": "https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-Telefe.png?raw=true",
-      "type": "m3u8",
-      "url": "http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090562&extension=ts",
       "key": ""
     },
     {
