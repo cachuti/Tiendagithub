@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797294751462,
+  "updatedAt": 1797294867536,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -80,16 +80,6 @@
       "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/america-ar.png?raw=true",
       "type": "m3u8",
       "url": "https://dai.google.com/linear/hls/event/OY2i_lL4SMyXE5Zaj4ULEg/master.m3u8",
-      "key": ""
-    },
-    {
-      "id": "ch_1797293258917_ltdxr",
-      "tvgId": "",
-      "name": "Canal 7",
-      "category": "Argentina 🇦🇷",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Canal_7_Argentina.svg/1920px-Canal_7_Argentina.svg.png",
-      "type": "m3u8",
-      "url": "https://extractor-m3u8.onrender.com/proxy_stream/st_1785956575.m3u8",
       "key": ""
     },
     {
