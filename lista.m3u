@@ -239,3 +239,6 @@ https://joy.nx-pc.edge-apps.net/hls/gl2pf-fm42m-ik7ec-acg1b.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="HBO PLUW" tvg-logo="https://firegoapp.lat/logos/logos/hbo-1.webp" group-title="PREMIUM 👑",HBO PLUW
 https://joy.nx-pc.edge-apps.net/hls/o4k9f-ola22-20be9-69jo9.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="HBO POP" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345430/sj8snppqk04loiqjaaqm.png" group-title="PREMIUM 👑",HBO POP
+https://joy.nx-pc.edge-apps.net/hls/le3g2-kjc00-e7d3p-m3aoc.m3u8
