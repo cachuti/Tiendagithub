@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797296842124,
+  "updatedAt": 1797296866411,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -636,11 +636,11 @@
       "id": "ch_1797295772217_zy9cy",
       "tvgId": "",
       "name": "El Trece Interior",
-      "category": "Argentina 🇦🇷",
-      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/eltrece-ar.png?raw=true",
+      "category": "🇦🇷 ARGENTINA",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/e5df7-k5p3m-2m2nf-jnd7m_720p/index.m3u8",
-      "key": ""
+      "key": "",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/eltrece-ar.png?raw=true"
     },
     {
       "id": "ch_1797295772217_y93n9",
