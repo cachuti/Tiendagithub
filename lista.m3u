@@ -144,7 +144,7 @@ https://live-04-11-tyc24.vodgc.net/tyc24/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN PREMIUM OPC 2" tvg-logo="" group-title="⚽ DEPORTES",ESPN PREMIUM OPC 2
 https://joy.nx-pc.edge-apps.net/hls/56cl9-6dffj-hb9op-hik52.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="TN Op. 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/tn-todo-noticias-ar.png?raw=true" group-title="Noticias 🇦🇷",TN Op. 1
+#EXTINF:-1 tvg-id="" tvg-name="TN Op. 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/tn-todo-noticias-ar.png?raw=true" group-title="📰 NOTICIAS",TN Op. 1
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="C5N Op. 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/C5N_2017_Alternate.svg/960px-C5N_2017_Alternate.svg.png" group-title="Noticias 🇦🇷",C5N Op. 1
