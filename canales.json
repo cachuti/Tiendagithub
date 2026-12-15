@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797298416557,
+  "updatedAt": 1797298436350,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -506,11 +506,11 @@
       "id": "ch_1797295772217_smfdf",
       "tvgId": "",
       "name": "AR | 12",
-      "category": "Noticias 🇦🇷",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Argentina_12_%28Ar12%29_logo.png/960px-Argentina_12_%28Ar12%29_logo.png",
+      "category": "📰 NOTICIAS",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/hlo1k-hpi35-b12io-9ik48.m3u8",
-      "key": ""
+      "key": "",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Argentina_12_%28Ar12%29_logo.png/960px-Argentina_12_%28Ar12%29_logo.png"
     },
     {
       "id": "ch_1797295772217_i1z9f",
