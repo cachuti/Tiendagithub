@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797298737695,
+  "updatedAt": 1797298754627,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -676,11 +676,11 @@
       "id": "ch_1797295772218_52sou",
       "tvgId": "",
       "name": "ESPN 1 Chile",
-      "category": "Deportes 🇦🇷",
-      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-ar.png?raw=true",
+      "category": "⚽ DEPORTES",
       "type": "m3u8",
       "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/89.m3u8",
-      "key": ""
+      "key": "",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-ar.png?raw=true"
     },
     {
       "id": "ch_1797295772218_p7e4e",
