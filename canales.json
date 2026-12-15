@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797296568281,
+  "updatedAt": 1797296703538,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -487,10 +487,10 @@
       "tvgId": "",
       "name": "CANAL 26",
       "category": "🇦🇷 ARGENTINA",
-      "logo": "https=",
       "type": "m3u8",
       "url": "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8",
-      "key": ""
+      "key": "",
+      "logo": "https://firegoapp.lat/logos/logos/26tv.webp"
     },
     {
       "id": "ch_1797295746891_vsdat",
