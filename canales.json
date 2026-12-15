@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797294867536,
+  "updatedAt": 1797294882693,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -90,16 +90,6 @@
       "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/eltrece-ar.png?raw=true",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/e5df7-k5p3m-2m2nf-jnd7m_720p/index.m3u8",
-      "key": ""
-    },
-    {
-      "id": "ch_1797293258917_o5f8n",
-      "tvgId": "",
-      "name": "El Trece FHD",
-      "category": "Argentina 🇦🇷",
-      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/eltrece-ar.png?raw=true",
-      "type": "m3u8",
-      "url": "http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/ElTreceHD.stream/playlist.m3u8",
       "key": ""
     },
     {
