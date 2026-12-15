@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797299138427,
+  "updatedAt": 1797299318625,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -771,6 +771,16 @@
       "url": "https://joy.nx-pc.edge-apps.net/hls/e6m9n-cgl9e-o10kk-2o1bd.m3u8",
       "key": "",
       "logo": "https://firegoapp.lat/logos/logos/foxsports.webp"
+    },
+    {
+      "id": "ch_1797299318621",
+      "tvgId": "",
+      "name": "Hbo",
+      "category": "PREMIUM 👑",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/89ak-8f1hh-275b9-3ejih.m3u8",
+      "key": "",
+      "logo": "https://firegoapp.lat/logos/logos/hbo.webp"
     }
   ]
 }
