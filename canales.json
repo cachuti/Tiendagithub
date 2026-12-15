@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797298669456,
+  "updatedAt": 1797298711574,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -656,11 +656,11 @@
       "id": "ch_1797295772218_ktyfq",
       "tvgId": "",
       "name": "El Gourmet HD",
-      "category": "Cocina 🇦🇷",
-      "logo": "https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/09-ElGourmet.png?raw=true",
+      "category": "🌍 DOCUMENTALES",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/hhdd2-k3ik5-m2ha3-1b8pb.m3u8",
-      "key": ""
+      "key": "",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/09-ElGourmet.png?raw=true"
     },
     {
       "id": "ch_1797295772218_ddx7h",
