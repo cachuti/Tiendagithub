@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797298344788,
+  "updatedAt": 1797298367901,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -480,16 +480,6 @@
       "logo": "",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/56cl9-6dffj-hb9op-hik52.m3u8",
-      "key": ""
-    },
-    {
-      "id": "ch_1797295772217_58wxt",
-      "tvgId": "",
-      "name": "A24 Op. 1",
-      "category": "Noticias 🇦🇷",
-      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/a24-ar.png?raw=true",
-      "type": "m3u8",
-      "url": "http://45.134.141.161:2200/ARG/A24/index.m3u8",
       "key": ""
     },
     {
