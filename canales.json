@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797298947814,
+  "updatedAt": 1797298966103,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -716,11 +716,11 @@
       "id": "ch_1797295772218_l28b1",
       "tvgId": "",
       "name": "ESPN Premium HD Op. 1",
-      "category": "Deportes 🇦🇷",
-      "logo": "https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true",
+      "category": "⚽ DEPORTES",
       "type": "m3u8",
       "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8",
-      "key": ""
+      "key": "",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true"
     },
     {
       "id": "ch_1797295772218_tp977",
