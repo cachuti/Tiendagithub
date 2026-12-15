@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797298367901,
+  "updatedAt": 1797298384098,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -486,11 +486,11 @@
       "id": "ch_1797295772217_qaxh5",
       "tvgId": "",
       "name": "TN Op. 1",
-      "category": "Noticias 🇦🇷",
-      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/tn-todo-noticias-ar.png?raw=true",
+      "category": "📰 NOTICIAS",
       "type": "m3u8",
       "url": "https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8",
-      "key": ""
+      "key": "",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/tn-todo-noticias-ar.png?raw=true"
     },
     {
       "id": "ch_1797295772217_vsdwu",
