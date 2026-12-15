@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797296896096,
+  "updatedAt": 1797296912611,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -666,11 +666,11 @@
       "id": "ch_1797295772217_jx8rr",
       "tvgId": "",
       "name": "El Nueve HD",
-      "category": "Argentina 🇦🇷",
-      "logo": "https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-Nueve.png?raw=true",
+      "category": "🇦🇷 ARGENTINA",
       "type": "m3u8",
       "url": "http://cdn-zapster-ros.trapemn.tv:1935/Zapster/Canal9.stream/playlist.m3u8",
-      "key": ""
+      "key": "",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-Nueve.png?raw=true"
     },
     {
       "id": "ch_1797295772218_1t4cn",
