@@ -141,7 +141,7 @@ http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/telefe_480.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TYC SPORTS" tvg-logo="" group-title="⚽ DEPORTES",TYC SPORTS
 https://live-04-11-tyc24.vodgc.net/tyc24/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="ESPN PREMIUM OPC 2" tvg-logo="" group-title="⚽ DEPORTES",ESPN PREMIUM OPC 2
+#EXTINF:-1 tvg-id="" tvg-name="ESPN PREMIUM OPC 2" tvg-logo="https://firegoapp.lat/logos/logos/espnpremium.webp" group-title="⚽ DEPORTES",ESPN PREMIUM OPC 2
 https://joy.nx-pc.edge-apps.net/hls/56cl9-6dffj-hb9op-hik52.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="TN Op. 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/tn-todo-noticias-ar.png?raw=true" group-title="📰 NOTICIAS",TN Op. 1
