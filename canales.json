@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797298013063,
+  "updatedAt": 1797298054444,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -337,10 +337,10 @@
       "tvgId": "",
       "name": "National Geographic",
       "category": "🌍 DOCUMENTALES",
-      "logo": "https=",
       "type": "m3u8",
       "url": "http://45.235.37.228/natgeohd/index.m3u8",
-      "key": ""
+      "key": "",
+      "logo": "https://firegoapp.lat/logos/logos/natgeo.webp"
     },
     {
       "id": "ch_1797295746891_1dkfh",
