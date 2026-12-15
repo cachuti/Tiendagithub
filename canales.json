@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797297317683,
+  "updatedAt": 1797297406790,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -477,10 +477,10 @@
       "tvgId": "",
       "name": "A24",
       "category": "📰 NOTICIAS",
-      "logo": "https=",
       "type": "m3u8",
       "url": "https://g3.vxral-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/a24-100056_360p.m3u8",
-      "key": ""
+      "key": "",
+      "logo": "https://firegoapp.lat/logos/logos/a24.webp"
     },
     {
       "id": "ch_1797295746891_ixj13",
