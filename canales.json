@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797298470768,
+  "updatedAt": 1797298488830,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -526,11 +526,11 @@
       "id": "ch_1797295772217_j6t6t",
       "tvgId": "",
       "name": "LN+ SD",
-      "category": "Noticias 🇦🇷",
-      "logo": "https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-LN.png?raw=true",
+      "category": "📰 NOTICIAS",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/aembp-3e3j8-epcp7-9n39b_720p/index.m3u8",
-      "key": ""
+      "key": "",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-LN.png?raw=true"
     },
     {
       "id": "ch_1797295772217_t5dpv",
