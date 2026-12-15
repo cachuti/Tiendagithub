@@ -78,9 +78,6 @@ http://45.235.37.227:80/tbs/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Universal Channel" tvg-logo="https://firegoapp.lat/logos/logos/universaltv.webp" group-title="🎬 CINE & SERIES",Universal Channel
 http://45.235.37.228/universalhd/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Telemundo" tvg-logo="https://firegoapp.lat/logos/logos/telemundo.webp" group-title="🎬 CINE & SERIES",Telemundo
-http://45.235.37.228/telemundosd/playlist.m3u8
-
 #EXTINF:-1 tvg-id="" tvg-name="DreamWorks" tvg-logo="https://firegoapp.lat/logos/logos/dreamworks.webp" group-title="🧸 INFANTILES",DreamWorks
 http://45.235.37.227/dreamworks/playlist.m3u8
 
