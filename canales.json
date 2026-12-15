@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797294963427,
+  "updatedAt": 1797294992707,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -180,16 +180,6 @@
       "logo": "https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/09-ElGourmet.png?raw=true",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/hhdd2-k3ik5-m2ha3-1b8pb.m3u8",
-      "key": ""
-    },
-    {
-      "id": "ch_1797293258917_7dqcb",
-      "tvgId": "",
-      "name": "ESPN 1",
-      "category": "Deportes 🇦🇷",
-      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-ar.png?raw=true",
-      "type": "m3u8",
-      "url": "http://45.134.141.161:2200/ARG/ESPN_ARG_1_HD/index.m3u8",
       "key": ""
     },
     {
