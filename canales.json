@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797295181071,
+  "updatedAt": 1797295408276,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -270,6 +270,536 @@
       "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/deportv-ar.png?raw=true",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/e1okh-afcc2-ejm6-h8gdj.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408275_qqm0s",
+      "tvgId": "",
+      "name": "El ocho",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/elocho.webp",
+      "type": "m3u8",
+      "url": "https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408275_fxs7k",
+      "tvgId": "",
+      "name": "América",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/america.webp",
+      "type": "m3u8",
+      "url": "https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408275_21rx6",
+      "tvgId": "",
+      "name": "TV Pública",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/canal7ar.webp",
+      "type": "m3u8",
+      "url": "http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/tvpublica_720.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408275_dj0tk",
+      "tvgId": "",
+      "name": "Canal 9",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/elnueve.webp",
+      "type": "m3u8",
+      "url": "http://181.209.38.115:8000/play/a00m/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408275_2g1s7",
+      "tvgId": "",
+      "name": "El Trece",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/eltrece.webp",
+      "type": "m3u8",
+      "url": "https://full-online.xyz/proxy/el_trece/?url=https%3A%2F%2Flive-01-02-eltrece.vodgc.net%2Feltrecetv%2Ftracks-v3a1%2Fmono.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408275_8vf9m",
+      "tvgId": "",
+      "name": "TN",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/tn.webp",
+      "type": "m3u8",
+      "url": "https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index_TN_DAI_Beta_480.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408275_ppzoa",
+      "tvgId": "",
+      "name": "C5N",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/c5n.webp",
+      "type": "m3u8",
+      "url": "http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/c5n_720.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408275_1k50p",
+      "tvgId": "",
+      "name": "Crónica",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/cronica.webp",
+      "type": "m3u8",
+      "url": "http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/CronicaTv.playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408275_l66uk",
+      "tvgId": "",
+      "name": "La Nación",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/lanacion.webp",
+      "type": "m3u8",
+      "url": "http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/lntv_720.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408275_bugk8",
+      "tvgId": "",
+      "name": "Encuentro",
+      "category": "Sección 1",
+      "logo": "",
+      "type": "m3u8",
+      "url": "http://181.209.38.115:8000/play/a051/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408275_zwhiv",
+      "tvgId": "",
+      "name": "Argentinísima",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/argentinisima.webp",
+      "type": "m3u8",
+      "url": "https://stream1.sersat.com/hls/argentinisima.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408275_aagox",
+      "tvgId": "",
+      "name": "Ciudad Magazine",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/ciudadmaganize.webp",
+      "type": "m3u8",
+      "url": "http://181.209.38.115:8000/play/a00y/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408275_d6c58",
+      "tvgId": "",
+      "name": "Fox Sports",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/foxsports.webp",
+      "type": "m3u8",
+      "url": "https://deportes.ksdjugfssddeports.com/latam/8/tracks-v1a1/mono.m3u8?token=13ee6065437c1528a874b2c416997b2e8da8cdd5-8554166046bb08f7456a3ae8f2ce15d0-1797013629-1797002829",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408275_0ffk8",
+      "tvgId": "",
+      "name": "Fox Sports 2",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/foxsports2.webp",
+      "type": "m3u8",
+      "url": "http://181.209.38.115:8000/play/a00h/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408275_9elng",
+      "tvgId": "",
+      "name": "Fox Sports 3",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/foxsports3.webp",
+      "type": "m3u8",
+      "url": "http://181.209.38.115:8000/play/a00i/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408275_tablm",
+      "tvgId": "",
+      "name": "TNT Sports",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/tntsportspremium.webp",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/hg35c-k15n6-nn351-lje0m.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408275_dq31b",
+      "tvgId": "",
+      "name": "ESPN",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/espn.webp",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/k6e4b-2jhe5-76pae-1fham_720p/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_44fmg",
+      "tvgId": "",
+      "name": "ESPN 2",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/espn2.webp",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/io3a7-ob45b-2dnm5-ac8ak.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_ew1cl",
+      "tvgId": "",
+      "name": "ESPN 3",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/espn3.webp",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/io0j9-gb1bf-d0738-kkn17.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_rsigv",
+      "tvgId": "",
+      "name": "ESPN Premium",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/espnpremium.webp",
+      "type": "m3u8",
+      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_mp9b4",
+      "tvgId": "",
+      "name": "DSPORTS",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/dsports.webp",
+      "type": "m3u8",
+      "url": "https://embed.ksdjugfsddeports.com/embed/directvsports.php",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_sqmut",
+      "tvgId": "",
+      "name": "DSPORTS 2",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/dsports2.webp",
+      "type": "m3u8",
+      "url": "https://cdn-zapster-ros.trapemn.tv:1936/zapster/dsports2/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_objdi",
+      "tvgId": "",
+      "name": "Studio Universal",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/studiouniversal.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.227/studiouniversalhd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_o1ui0",
+      "tvgId": "",
+      "name": "Warner",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/warnertv.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/warnerhd/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_h9fwd",
+      "tvgId": "",
+      "name": "TNT",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/tnt.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/tnthd/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_v5js1",
+      "tvgId": "",
+      "name": "Space",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/space.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/spacehd/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_fjw5f",
+      "tvgId": "",
+      "name": "Cinecanal",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/cinecanal.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/cinecanalhd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_7959i",
+      "tvgId": "",
+      "name": "TNT Series",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/tntseries.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/tntserieshd/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_o90qy",
+      "tvgId": "",
+      "name": "TNT Novelas",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/tntnovelas.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.227:80/tbs/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_1uasw",
+      "tvgId": "",
+      "name": "Universal Channel",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/universaltv.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/universalhd/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_mqm9p",
+      "tvgId": "",
+      "name": "DreamWorks",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/dreamworks.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.227/dreamworks/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_e6haa",
+      "tvgId": "",
+      "name": "Telemundo",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/telemundo.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/telemundosd/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_7pisp",
+      "tvgId": "",
+      "name": "Cartoon Network",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/cartoonnetwork.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.226/cartoonnetworkhd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_bb4iv",
+      "tvgId": "",
+      "name": "Nick Jr.",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/nickjr.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/nickjrsd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_crwq1",
+      "tvgId": "",
+      "name": "Nickelodeon",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/nickelodeon.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.226/nickhd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_stfsm",
+      "tvgId": "",
+      "name": "Cartoonito",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/cartoonito.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.227:80/cartoonito/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_2ye2y",
+      "tvgId": "",
+      "name": "Disney Channel",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/disneychannel.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.226/disneyhd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_5eth7",
+      "tvgId": "",
+      "name": "Disney Junior",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/disneyjr.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/disneyjrsd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_z96bk",
+      "tvgId": "",
+      "name": "National Geographic",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/natgeo.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/natgeohd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_lh35k",
+      "tvgId": "",
+      "name": "ID",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/discoveryid.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.226/idhd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_hma0g",
+      "tvgId": "",
+      "name": "H&H",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/discoveryh-amp-h.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.226/hhhd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_8iaki",
+      "tvgId": "",
+      "name": "DISCOVERY",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/discovery.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.226/discoveryhd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_7usv1",
+      "tvgId": "",
+      "name": "THEATER",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/discoverytheater.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.227/discoverytheaterhd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_zmjm3",
+      "tvgId": "",
+      "name": "ANIMAL PLANET",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/animalplanet.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.227/animalplanethd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_gaq4e",
+      "tvgId": "",
+      "name": "HISTORY",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/history.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.227/historyhd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_peg03",
+      "tvgId": "",
+      "name": "HISTORY 2",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/history2.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/history2hd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_w5hde",
+      "tvgId": "",
+      "name": "TLC",
+      "category": "Sección 1",
+      "logo": "",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/tlcsd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_9x3qt",
+      "tvgId": "",
+      "name": "TURBO",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/discoveryturbo.webp",
+      "type": "m3u8",
+      "url": "http://45.235.37.228/discoveryturbosd/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_f9d4v",
+      "tvgId": "",
+      "name": "A24",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/a24.webp",
+      "type": "m3u8",
+      "url": "https://g3.vxral-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/a24-100056_360p.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_3s0nj",
+      "tvgId": "",
+      "name": "CANAL 26",
+      "category": "Sección 1",
+      "logo": "https://firegoapp.lat/logos/logos/26tv.webp",
+      "type": "m3u8",
+      "url": "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_x102w",
+      "tvgId": "",
+      "name": "Telefe",
+      "category": "Sección 1",
+      "logo": "https://dclkcq4v0w4d8.cloudfront.net/POSTER/GNLZZGG00284GB3.png",
+      "type": "m3u8",
+      "url": "http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/telefe_480.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_yhh7s",
+      "tvgId": "",
+      "name": "TYC SPORTS",
+      "category": "Sección 1",
+      "logo": "",
+      "type": "m3u8",
+      "url": "https://live-04-11-tyc24.vodgc.net/tyc24/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295408276_h8crs",
+      "tvgId": "",
+      "name": "ESPN PREMIUM OPC 2",
+      "category": "Sección 1",
+      "logo": "",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/56cl9-6dffj-hb9op-hik52.m3u8",
       "key": ""
     }
   ]
