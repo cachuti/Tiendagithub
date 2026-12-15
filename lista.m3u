@@ -207,7 +207,7 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/89.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 2 Op. 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-2-ar.png?raw=true" group-title="⚽ DEPORTES",ESPN 2 Op. 1
 https://joy.nx-pc.edge-apps.net/hls/io3a7-ob45b-2dnm5-ac8ak.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="ESPN 3 Op. 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-3-ar.png?raw=true" group-title="Deportes 🇦🇷",ESPN 3 Op. 1
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 3 Op. 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-3-ar.png?raw=true" group-title="⚽ DEPORTES",ESPN 3 Op. 1
 https://joy.nx-pc.edge-apps.net/hls/io0j9-gb1bf-d0738-kkn17.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 4 Op. 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/espn-4-br.png?raw=true" group-title="Deportes 🇦🇷",ESPN 4 Op. 1
