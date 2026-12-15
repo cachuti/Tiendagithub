@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797298774494,
+  "updatedAt": 1797298797078,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -696,11 +696,11 @@
       "id": "ch_1797295772218_cuv8g",
       "tvgId": "",
       "name": "ESPN 3 Op. 1",
-      "category": "Deportes 🇦🇷",
-      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-3-ar.png?raw=true",
+      "category": "⚽ DEPORTES",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/io0j9-gb1bf-d0738-kkn17.m3u8",
-      "key": ""
+      "key": "",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-3-ar.png?raw=true"
     },
     {
       "id": "ch_1797295772218_wu1gf",
