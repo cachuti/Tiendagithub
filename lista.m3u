@@ -1,8 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="" tvg-name="A24 Op. 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/a24-ar.png?raw=true" group-title="Noticias 🇦🇷",A24 Op. 1
-http://45.134.141.161:2200/ARG/A24/index.m3u8
-
 #EXTINF:-1 tvg-id="" tvg-name="TN Op. 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/tn-todo-noticias-ar.png?raw=true" group-title="Noticias 🇦🇷",TN Op. 1
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 
