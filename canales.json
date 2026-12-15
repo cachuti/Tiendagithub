@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797294992707,
+  "updatedAt": 1797295055771,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -230,16 +230,6 @@
       "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/espn-4-br.png?raw=true",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/ohcfd-666pp-pkifp-28l43.m3u8",
-      "key": ""
-    },
-    {
-      "id": "ch_1797293258917_8mn1u",
-      "tvgId": "",
-      "name": "ESPN Premium FHD",
-      "category": "Deportes 🇦🇷",
-      "logo": "https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true",
-      "type": "m3u8",
-      "url": "http://200.85.51.158:64333/play/a02i/index.m3u8",
       "key": ""
     },
     {
