@@ -230,3 +230,6 @@ https://joy.nx-pc.edge-apps.net/hls/e1okh-afcc2-ejm6-h8gdj.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Fox sports" tvg-logo="https://firegoapp.lat/logos/logos/foxsports.webp" group-title="⚽ DEPORTES",Fox sports
 https://joy.nx-pc.edge-apps.net/hls/e6m9n-cgl9e-o10kk-2o1bd.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Hbo" tvg-logo="https://firegoapp.lat/logos/logos/hbo.webp" group-title="PREMIUM 👑",Hbo
+https://joy.nx-pc.edge-apps.net/hls/89ak-8f1hh-275b9-3ejih.m3u8
