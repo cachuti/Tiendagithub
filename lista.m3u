@@ -87,7 +87,7 @@ http://45.235.37.226/cartoonnetworkhd/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Nick Jr." tvg-logo="https://firegoapp.lat/logos/logos/nickjr.webp" group-title="🧸 INFANTILES",Nick Jr.
 http://45.235.37.228/nickjrsd/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Nickelodeon" tvg-logo="https://raw.githubusercontent.com/cachuti/Tiendagithub/main/https=" group-title="🧸 INFANTILES",Nickelodeon
+#EXTINF:-1 tvg-id="" tvg-name="Nickelodeon" tvg-logo="https://firegoapp.lat/logos/logos/nickelodeon.webp" group-title="🧸 INFANTILES",Nickelodeon
 http://45.235.37.226/nickhd/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Cartoonito" tvg-logo="https://firegoapp.lat/logos/logos/cartoonito.webp" group-title="🧸 INFANTILES",Cartoonito
