@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797297751321,
+  "updatedAt": 1797297796060,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -180,16 +180,6 @@
       "logo": "https://firegoapp.lat/logos/logos/espnpremium.webp",
       "type": "m3u8",
       "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8",
-      "key": ""
-    },
-    {
-      "id": "ch_1797295746891_sx6ki",
-      "tvgId": "",
-      "name": "DSPORTS",
-      "category": "⚽ DEPORTES",
-      "logo": "https://firegoapp.lat/logos/logos/dsports.webp",
-      "type": "m3u8",
-      "url": "https://embed.ksdjugfsddeports.com/embed/directvsports.php",
       "key": ""
     },
     {
