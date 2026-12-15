@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797295747835,
+  "updatedAt": 1797295772218,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -530,6 +530,466 @@
       "logo": "",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/56cl9-6dffj-hb9op-hik52.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772217_hwgq2",
+      "tvgId": "",
+      "name": "Mod By Titan2022_XD V1 5/11/26",
+      "category": "ARG | IPTV",
+      "logo": "https://styles.redditmedia.com/t5_h92sqw/styles/communityIcon_24etyhcx3svg1.png?width=128&frame=1&auto=webp&s=c2dea54c635956c15fe41fd0ef80bb4992b3f3d6",
+      "type": "m3u8",
+      "url": "http://reddit.com/r/ArgentinaIPTV",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772217_58wxt",
+      "tvgId": "",
+      "name": "A24 Op. 1",
+      "category": "Noticias 🇦🇷",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/a24-ar.png?raw=true",
+      "type": "m3u8",
+      "url": "http://45.134.141.161:2200/ARG/A24/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772217_qaxh5",
+      "tvgId": "",
+      "name": "TN Op. 1",
+      "category": "Noticias 🇦🇷",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/tn-todo-noticias-ar.png?raw=true",
+      "type": "m3u8",
+      "url": "https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772217_vsdwu",
+      "tvgId": "",
+      "name": "C5N Op. 1",
+      "category": "Noticias 🇦🇷",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/C5N_2017_Alternate.svg/960px-C5N_2017_Alternate.svg.png",
+      "type": "m3u8",
+      "url": "http://45.134.141.161:2200/ARG/C5N/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772217_zrh9o",
+      "tvgId": "",
+      "name": "C5N SD",
+      "category": "Noticias 🇦🇷",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/C5N_2017_Alternate.svg/960px-C5N_2017_Alternate.svg.png",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/84aje-kf2n1-d1fjp-jd44i_720p/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772217_smfdf",
+      "tvgId": "",
+      "name": "AR | 12",
+      "category": "Noticias 🇦🇷",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Argentina_12_%28Ar12%29_logo.png/960px-Argentina_12_%28Ar12%29_logo.png",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/hlo1k-hpi35-b12io-9ik48.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772217_i1z9f",
+      "tvgId": "",
+      "name": "LN+ HD",
+      "category": "Noticias 🇦🇷",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-LN.png?raw=true",
+      "type": "m3u8",
+      "url": "http://cdn-zapster-ros.trapemn.tv:1935/zapster-hls/LaNacion.stream/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772217_j6t6t",
+      "tvgId": "",
+      "name": "LN+ SD",
+      "category": "Noticias 🇦🇷",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-LN.png?raw=true",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/aembp-3e3j8-epcp7-9n39b_720p/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772217_t5dpv",
+      "tvgId": "",
+      "name": "Canal 26 HD",
+      "category": "Noticias 🇦🇷",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/1fa1197012d99e88de377288070c9a17c3ad6048/icons/02-Canal26.png?raw=true",
+      "type": "m3u8",
+      "url": "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772217_jav0r",
+      "tvgId": "",
+      "name": "Crónica TV SD",
+      "category": "Noticias 🇦🇷",
+      "logo": "https://github.com/CINECITY2023/cinecity/blob/a2909ca32b47b29df8a65d0675e330b66313c7c9/logos/noticias/CHcronicatv.png?raw=true",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/50l1p-9en4e-g05p7-n6588_720p/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772217_kzkkk",
+      "tvgId": "",
+      "name": "América TV",
+      "category": "Argentina 🇦🇷",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/america-ar.png?raw=true",
+      "type": "m3u8",
+      "url": "https://dai.google.com/linear/hls/event/OY2i_lL4SMyXE5Zaj4ULEg/master.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772217_8bad1",
+      "tvgId": "",
+      "name": "Canal 7",
+      "category": "Argentina 🇦🇷",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Canal_7_Argentina.svg/1920px-Canal_7_Argentina.svg.png",
+      "type": "m3u8",
+      "url": "https://extractor-m3u8.onrender.com/proxy_stream/st_1785956575.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772217_zy9cy",
+      "tvgId": "",
+      "name": "El Trece Interior",
+      "category": "Argentina 🇦🇷",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/eltrece-ar.png?raw=true",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/e5df7-k5p3m-2m2nf-jnd7m_720p/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772217_y93n9",
+      "tvgId": "",
+      "name": "El Trece FHD",
+      "category": "Argentina 🇦🇷",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/eltrece-ar.png?raw=true",
+      "type": "m3u8",
+      "url": "http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/ElTreceHD.stream/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772217_fdkh7",
+      "tvgId": "",
+      "name": "El Trece Internacional",
+      "category": "Argentina 🇦🇷",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/eltrece-ar.png?raw=true",
+      "type": "m3u8",
+      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772217_jx8rr",
+      "tvgId": "",
+      "name": "El Nueve HD",
+      "category": "Argentina 🇦🇷",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-Nueve.png?raw=true",
+      "type": "m3u8",
+      "url": "http://cdn-zapster-ros.trapemn.tv:1935/Zapster/Canal9.stream/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_1t4cn",
+      "tvgId": "",
+      "name": "El Nueve Interior",
+      "category": "Argentina 🇦🇷",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-Nueve.png?raw=true",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/nlpbp-d0k2m-gn1k-35cj1.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_p2o3s",
+      "tvgId": "",
+      "name": "Net TV",
+      "category": "Argentina 🇦🇷",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-Net.png?raw=true",
+      "type": "m3u8",
+      "url": "https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_crfb2",
+      "tvgId": "",
+      "name": "Encuentro",
+      "category": "Argentina 🇦🇷",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/encuentro-ar.png?raw=true",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/9bh05-pfjmo-a54l8-a4hgk.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_9kkxr",
+      "tvgId": "",
+      "name": "Ciudad Magazine",
+      "category": "Argentina 🇦🇷",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/ciudad-magazine-ar.png?raw=true",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/6i9pl-i9pbb-nlbod-db19m.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_r6c3v",
+      "tvgId": "",
+      "name": "Urbuna Play",
+      "category": "Argentina 🇦🇷",
+      "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1744903581/xawt97jb550pdq5sxu0y.png",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/3dn0g-j9clp-hngk7-ki23g.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_2w90f",
+      "tvgId": "",
+      "name": "Volver SD",
+      "category": "Argentina 🇦🇷",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/e5e262a0a5e42c025e296159e95fe0c45afad7c2/icons/05-Volver.png?raw=true",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/9c3on-i089p-mnmkk-jpi5f.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_c3c6b",
+      "tvgId": "",
+      "name": "Telefe HD",
+      "category": "General",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-Telefe.png?raw=true",
+      "type": "m3u8",
+      "url": "http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/TelefeHD.stream/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_oflai",
+      "tvgId": "",
+      "name": "Telefe Op. 1",
+      "category": "General",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-Telefe.png?raw=true",
+      "type": "m3u8",
+      "url": "http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090562&extension=ts",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_9079w",
+      "tvgId": "",
+      "name": "Garage TV",
+      "category": "Automovilismo 🇦🇷",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/el-garage-tv-ar.png?raw=true",
+      "type": "m3u8",
+      "url": "https://stream1.sersat.com/hls/garagetv.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_ktyfq",
+      "tvgId": "",
+      "name": "El Gourmet HD",
+      "category": "Cocina 🇦🇷",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/09-ElGourmet.png?raw=true",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/hhdd2-k3ik5-m2ha3-1b8pb.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_ddx7h",
+      "tvgId": "",
+      "name": "ESPN 1",
+      "category": "Deportes 🇦🇷",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-ar.png?raw=true",
+      "type": "m3u8",
+      "url": "http://45.134.141.161:2200/ARG/ESPN_ARG_1_HD/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_9025q",
+      "tvgId": "",
+      "name": "ESPN 1 SUR",
+      "category": "Deportes 🇦🇷",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-ar.png?raw=true",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/k6e4b-2jhe5-76pae-1fham_720p/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_52sou",
+      "tvgId": "",
+      "name": "ESPN 1 Chile",
+      "category": "Deportes 🇦🇷",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-ar.png?raw=true",
+      "type": "m3u8",
+      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/89.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_p7e4e",
+      "tvgId": "",
+      "name": "ESPN 2 Op. 1",
+      "category": "Deportes 🇦🇷",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-2-ar.png?raw=true",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/io3a7-ob45b-2dnm5-ac8ak.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_cuv8g",
+      "tvgId": "",
+      "name": "ESPN 3 Op. 1",
+      "category": "Deportes 🇦🇷",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-3-ar.png?raw=true",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/io0j9-gb1bf-d0738-kkn17.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_wu1gf",
+      "tvgId": "",
+      "name": "ESPN 4 Op. 1",
+      "category": "Deportes 🇦🇷",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/espn-4-br.png?raw=true",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/ohcfd-666pp-pkifp-28l43.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_5r6fy",
+      "tvgId": "",
+      "name": "ESPN Premium FHD",
+      "category": "Deportes 🇦🇷",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true",
+      "type": "m3u8",
+      "url": "http://200.85.51.158:64333/play/a02i/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_l28b1",
+      "tvgId": "",
+      "name": "ESPN Premium HD Op. 1",
+      "category": "Deportes 🇦🇷",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true",
+      "type": "m3u8",
+      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_w4snw",
+      "tvgId": "",
+      "name": "ESPN Premium SD",
+      "category": "Deportes 🇦🇷",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true",
+      "type": "m3u8",
+      "url": "http://cdn-zapster-ros.trapemn.tv:1935/CD-atam71385/ESPN_Premium_HD/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_t038u",
+      "tvgId": "",
+      "name": "TNT Sports Premium HD",
+      "category": "Deportes 🇦🇷",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TNTSports.png?raw=true",
+      "type": "m3u8",
+      "url": "http://190.128.214.97:64333/play/a03c/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_zrm47",
+      "tvgId": "",
+      "name": "TNT Sports Premium SD",
+      "category": "Deportes 🇦🇷",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TNTSports.png?raw=true",
+      "type": "m3u8",
+      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_28kpd",
+      "tvgId": "",
+      "name": "TNT Sports Premium FHD",
+      "category": "Deportes 🇦🇷",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TNTSports.png?raw=true",
+      "type": "m3u8",
+      "url": "http://cdn-zapster-ros.trapemn.tv:1935/CD-latam2135/TNT_SPORTS_HD/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_vjl4a",
+      "tvgId": "",
+      "name": "DSports 1",
+      "category": "Deportes 🇦🇷",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/dsports-lam.png?raw=true",
+      "type": "m3u8",
+      "url": "http://cdn-zapster-ros.trapemn.tv:1935/Zapster-hls/dsports1/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_ux63j",
+      "tvgId": "",
+      "name": "DSports 2 Op. 1",
+      "category": "Deportes 🇦🇷",
+      "logo": "https://envivo.rojadirectatv.casa//wp-content/uploads/futbol-agenda/canales/directv-sports-2.webp",
+      "type": "m3u8",
+      "url": "http://45.134.141.161:2200/ARG/DTV_SP2/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_tp977",
+      "tvgId": "",
+      "name": "Fox Sports HD Op. 1",
+      "category": "Deportes 🇦🇷",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/fox-sports-ar.png?raw=true",
+      "type": "m3u8",
+      "url": "http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/FoxSports1/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_tmmrq",
+      "tvgId": "",
+      "name": "Fox Sports 2 Op. 1",
+      "category": "Deportes 🇦🇷",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/fox-sports-2-ar.png?raw=true",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/km6lk-2io4c-7f9jm-peep.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_8c67u",
+      "tvgId": "",
+      "name": "Fox Sports 3 Op. 1",
+      "category": "Deportes 🇦🇷",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/fox-sports-3-ar.png?raw=true",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/nhpm-b5ank-dc0f8-23dl8_720p/index.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_bsrlw",
+      "tvgId": "",
+      "name": "TyC Sports Op. 1",
+      "category": "Deportes 🇦🇷",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TyC.png?raw=true",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/o5b6i-gacle-23i3p-oef1.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_z1rui",
+      "tvgId": "",
+      "name": "TyC Sports HD Op. 1",
+      "category": "Deportes 🇦🇷",
+      "logo": "https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TyC.png?raw=true",
+      "type": "m3u8",
+      "url": "http://cdn-zapster-ros.trapemn.tv:1935/Zapster-hls/TyC_Sports/playlist.m3u8",
+      "key": ""
+    },
+    {
+      "id": "ch_1797295772218_l4tsq",
+      "tvgId": "",
+      "name": "DeporTV",
+      "category": "Deportes 🇦🇷",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/deportv-ar.png?raw=true",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/e1okh-afcc2-ejm6-h8gdj.m3u8",
       "key": ""
     }
   ]
