@@ -1,8 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="" tvg-name="Mod By Titan2022_XD V1 5/11/26" tvg-logo="https://styles.redditmedia.com/t5_h92sqw/styles/communityIcon_24etyhcx3svg1.png?width=128&frame=1&auto=webp&s=c2dea54c635956c15fe41fd0ef80bb4992b3f3d6" group-title="ARG | IPTV",Mod By Titan2022_XD V1 5/11/26
-http://reddit.com/r/ArgentinaIPTV
-
 #EXTINF:-1 tvg-id="" tvg-name="A24 Op. 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/a24-ar.png?raw=true" group-title="Noticias 🇦🇷",A24 Op. 1
 http://45.134.141.161:2200/ARG/A24/index.m3u8
 
