@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797299490290,
+  "updatedAt": 1797299540010,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -811,6 +811,16 @@
       "url": "https://joy.nx-pc.edge-apps.net/hls/le3g2-kjc00-e7d3p-m3aoc.m3u8",
       "key": "",
       "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345430/sj8snppqk04loiqjaaqm.png"
+    },
+    {
+      "id": "ch_1797299540009",
+      "tvgId": "",
+      "name": "HBO XTREME",
+      "category": "PREMIUM 👑",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/5o27b-5alop-lcagn-834c8.m3u8",
+      "key": "",
+      "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684344622/fmxc4uqlul9uqc3pcmxh.png"
     }
   ]
 }
