@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797299433227,
+  "updatedAt": 1797299490290,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -801,6 +801,16 @@
       "url": "https://joy.nx-pc.edge-apps.net/hls/o4k9f-ola22-20be9-69jo9.m3u8",
       "key": "",
       "logo": "https://firegoapp.lat/logos/logos/hbo-1.webp"
+    },
+    {
+      "id": "ch_1797299490290",
+      "tvgId": "",
+      "name": "HBO POP",
+      "category": "PREMIUM 👑",
+      "type": "m3u8",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/le3g2-kjc00-e7d3p-m3aoc.m3u8",
+      "key": "",
+      "logo": "http://res.cloudinary.com/doj39auqi/image/upload/v1684345430/sj8snppqk04loiqjaaqm.png"
     }
   ]
 }
