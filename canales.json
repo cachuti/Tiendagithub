@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797295109012,
+  "updatedAt": 1797295150562,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -240,16 +240,6 @@
       "logo": "https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true",
       "type": "m3u8",
       "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8",
-      "key": ""
-    },
-    {
-      "id": "ch_1797293258917_wgmdo",
-      "tvgId": "",
-      "name": "DSports 1",
-      "category": "Deportes 🇦🇷",
-      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/dsports-lam.png?raw=true",
-      "type": "m3u8",
-      "url": "http://cdn-zapster-ros.trapemn.tv:1935/Zapster-hls/dsports1/playlist.m3u8",
       "key": ""
     },
     {
