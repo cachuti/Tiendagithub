@@ -102,7 +102,7 @@ http://45.235.37.228/disneyjrsd/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="National Geographic" tvg-logo="https://firegoapp.lat/logos/logos/natgeo.webp" group-title="🌍 DOCUMENTALES",National Geographic
 http://45.235.37.228/natgeohd/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="ID" tvg-logo="https://raw.githubusercontent.com/cachuti/Tiendagithub/main/https=" group-title="🌍 DOCUMENTALES",ID
+#EXTINF:-1 tvg-id="" tvg-name="ID" tvg-logo="https://firegoapp.lat/logos/logos/discoveryid.webp" group-title="🌍 DOCUMENTALES",ID
 http://45.235.37.226/idhd/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="H&H" tvg-logo="https://raw.githubusercontent.com/cachuti/Tiendagithub/main/https=" group-title="🌍 DOCUMENTALES",H&H
