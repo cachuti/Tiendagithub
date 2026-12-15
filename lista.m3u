@@ -1,157 +1,139 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="" tvg-name="El ocho" tvg-logo="https://firegoapp.lat/logos/logos/elocho.webp" group-title="📺 ARGENTINA",El ocho
-https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true
+#EXTINF:-1 tvg-id="" tvg-name="Mod By Titan2022_XD V1 5/11/26" tvg-logo="https://styles.redditmedia.com/t5_h92sqw/styles/communityIcon_24etyhcx3svg1.png?width=128&frame=1&auto=webp&s=c2dea54c635956c15fe41fd0ef80bb4992b3f3d6" group-title="ARG | IPTV",Mod By Titan2022_XD V1 5/11/26
+http://reddit.com/r/ArgentinaIPTV
 
-#EXTINF:-1 tvg-id="" tvg-name="América" tvg-logo="https://firegoapp.lat/logos/logos/america.webp" group-title="📺 ARGENTINA",América
-https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="A24 Op. 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/a24-ar.png?raw=true" group-title="Noticias 🇦🇷",A24 Op. 1
+http://45.134.141.161:2200/ARG/A24/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="TV Pública" tvg-logo="https://firegoapp.lat/logos/logos/canal7ar.webp" group-title="📺 ARGENTINA",TV Pública
-http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/tvpublica_720.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TN Op. 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/tn-todo-noticias-ar.png?raw=true" group-title="Noticias 🇦🇷",TN Op. 1
+https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Canal 9" tvg-logo="https://firegoapp.lat/logos/logos/elnueve.webp" group-title="📺 ARGENTINA",Canal 9
-http://181.209.38.115:8000/play/a00m/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="C5N Op. 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/C5N_2017_Alternate.svg/960px-C5N_2017_Alternate.svg.png" group-title="Noticias 🇦🇷",C5N Op. 1
+http://45.134.141.161:2200/ARG/C5N/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="El Trece" tvg-logo="https://firegoapp.lat/logos/logos/eltrece.webp" group-title="📺 ARGENTINA",El Trece
-https://full-online.xyz/proxy/el_trece/?url=https%3A%2F%2Flive-01-02-eltrece.vodgc.net%2Feltrecetv%2Ftracks-v3a1%2Fmono.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="C5N SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/C5N_2017_Alternate.svg/960px-C5N_2017_Alternate.svg.png" group-title="Noticias 🇦🇷",C5N SD
+https://joy.nx-pc.edge-apps.net/hls/84aje-kf2n1-d1fjp-jd44i_720p/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="CANAL 26" tvg-logo="https://firegoapp.lat/logos/logos/26tv.webp" group-title="📺 ARGENTINA",CANAL 26
+#EXTINF:-1 tvg-id="" tvg-name="AR | 12" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Argentina_12_%28Ar12%29_logo.png/960px-Argentina_12_%28Ar12%29_logo.png" group-title="Noticias 🇦🇷",AR | 12
+https://joy.nx-pc.edge-apps.net/hls/hlo1k-hpi35-b12io-9ik48.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="LN+ HD" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-LN.png?raw=true" group-title="Noticias 🇦🇷",LN+ HD
+http://cdn-zapster-ros.trapemn.tv:1935/zapster-hls/LaNacion.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="LN+ SD" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-LN.png?raw=true" group-title="Noticias 🇦🇷",LN+ SD
+https://joy.nx-pc.edge-apps.net/hls/aembp-3e3j8-epcp7-9n39b_720p/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Canal 26 HD" tvg-logo="https://github.com/dvds1151/AR-TV/blob/1fa1197012d99e88de377288070c9a17c3ad6048/icons/02-Canal26.png?raw=true" group-title="Noticias 🇦🇷",Canal 26 HD
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="TN" tvg-logo="https://firegoapp.lat/logos/logos/tn.webp" group-title="📰 NOTICIAS",TN
-https://cdn-zapster-ros.trapemn.tv:1936/zapster/tn-new.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Crónica TV SD" tvg-logo="https://github.com/CINECITY2023/cinecity/blob/a2909ca32b47b29df8a65d0675e330b66313c7c9/logos/noticias/CHcronicatv.png?raw=true" group-title="Noticias 🇦🇷",Crónica TV SD
+https://joy.nx-pc.edge-apps.net/hls/50l1p-9en4e-g05p7-n6588_720p/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="C5N" tvg-logo="https://firegoapp.lat/logos/logos/c5n.webp" group-title="📰 NOTICIAS",C5N
-http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/c5n_720.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="América TV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/america-ar.png?raw=true" group-title="Argentina 🇦🇷",América TV
+https://dai.google.com/linear/hls/event/OY2i_lL4SMyXE5Zaj4ULEg/master.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Crónica" tvg-logo="https://firegoapp.lat/logos/logos/cronica.webp" group-title="📰 NOTICIAS",Crónica
-http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/CronicaTv_720.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Canal 7" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Canal_7_Argentina.svg/1920px-Canal_7_Argentina.svg.png" group-title="Argentina 🇦🇷",Canal 7
+https://extractor-m3u8.onrender.com/proxy_stream/st_1785956575.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="La Nación" tvg-logo="https://firegoapp.lat/logos/logos/lanacion.webp" group-title="📰 NOTICIAS",La Nación
-http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/lntv_720.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="El Trece Interior" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/eltrece-ar.png?raw=true" group-title="Argentina 🇦🇷",El Trece Interior
+https://joy.nx-pc.edge-apps.net/hls/e5df7-k5p3m-2m2nf-jnd7m_720p/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Encuentro" tvg-logo="" group-title="📺 ARGENTINA",Encuentro
-http://181.209.38.115:8000/play/a051/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="El Trece FHD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/eltrece-ar.png?raw=true" group-title="Argentina 🇦🇷",El Trece FHD
+http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/ElTreceHD.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Argentinísima" tvg-logo="https://firegoapp.lat/logos/logos/argentinisima.webp" group-title="📺 ARGENTINA",Argentinísima
-https://stream1.sersat.com/hls/argentinisima.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="El Trece Internacional" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/eltrece-ar.png?raw=true" group-title="Argentina 🇦🇷",El Trece Internacional
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Ciudad Magazine" tvg-logo="https://firegoapp.lat/logos/logos/ciudadmaganize.webp" group-title="📺 ARGENTINA",Ciudad Magazine
-http://181.209.38.115:8000/play/a00y/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="El Nueve HD" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-Nueve.png?raw=true" group-title="Argentina 🇦🇷",El Nueve HD
+http://cdn-zapster-ros.trapemn.tv:1935/Zapster/Canal9.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Canal Luz" tvg-logo="" group-title="📺 ARGENTINA",Canal Luz
-http://181.209.91.106:2222/Live/dd9b7a6b1a93d79eca9c3587dd7e09a1/canalluz_720.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="El Nueve Interior" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-Nueve.png?raw=true" group-title="Argentina 🇦🇷",El Nueve Interior
+https://joy.nx-pc.edge-apps.net/hls/nlpbp-d0k2m-gn1k-35cj1.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Fox Sports" tvg-logo="https://firegoapp.lat/logos/logos/foxsports.webp" group-title="⚽ DEPORTES",Fox Sports
-https://deportes.ksdjugfssddeports.com/latam/8/tracks-v1a1/mono.m3u8?token=13ee6065437c1528a874b2c416997b2e8da8cdd5-8554166046bb08f7456a3ae8f2ce15d0-1797013629-1797002829
+#EXTINF:-1 tvg-id="" tvg-name="Net TV" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-Net.png?raw=true" group-title="Argentina 🇦🇷",Net TV
+https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Fox Sports 2" tvg-logo="https://firegoapp.lat/logos/logos/foxsports2.webp" group-title="⚽ DEPORTES",Fox Sports 2
-http://181.209.38.115:8000/play/a00h/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Encuentro" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/encuentro-ar.png?raw=true" group-title="Argentina 🇦🇷",Encuentro
+https://joy.nx-pc.edge-apps.net/hls/9bh05-pfjmo-a54l8-a4hgk.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Fox Sports 3" tvg-logo="https://firegoapp.lat/logos/logos/foxsports3.webp" group-title="⚽ DEPORTES",Fox Sports 3
-http://181.209.38.115:8000/play/a00i/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Ciudad Magazine" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/ciudad-magazine-ar.png?raw=true" group-title="Argentina 🇦🇷",Ciudad Magazine
+https://joy.nx-pc.edge-apps.net/hls/6i9pl-i9pbb-nlbod-db19m.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="TNT Sports" tvg-logo="https://firegoapp.lat/logos/logos/tntsportspremium.webp" group-title="⚽ DEPORTES",TNT Sports
-https://anden26.ddns.net/live/stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Urbuna Play" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1744903581/xawt97jb550pdq5sxu0y.png" group-title="Argentina 🇦🇷",Urbuna Play
+https://joy.nx-pc.edge-apps.net/hls/3dn0g-j9clp-hngk7-ki23g.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="ESPN" tvg-logo="https://firegoapp.lat/logos/logos/espn.webp" group-title="⚽ DEPORTES",ESPN
-https://edge3.candyshop.st/live3/H87/index.m3u8?st=NsYv58ojtdGmR9teQfN36Q&e=1797012522
+#EXTINF:-1 tvg-id="" tvg-name="Volver SD" tvg-logo="https://github.com/dvds1151/AR-TV/blob/e5e262a0a5e42c025e296159e95fe0c45afad7c2/icons/05-Volver.png?raw=true" group-title="Argentina 🇦🇷",Volver SD
+https://joy.nx-pc.edge-apps.net/hls/9c3on-i089p-mnmkk-jpi5f.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="ESPN 2" tvg-logo="https://firegoapp.lat/logos/logos/espn2.webp" group-title="⚽ DEPORTES",ESPN 2
-https://ow200.freetv2026.lat/hls/espn2/index.m3u8?token=EPOWdZGx0vI8yCS8Aswb1g&expires=1797017145
+#EXTINF:-1 tvg-id="" tvg-name="Telefe HD" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-Telefe.png?raw=true" group-title="General",Telefe HD
+http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/TelefeHD.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="ESPN 3" tvg-logo="https://firegoapp.lat/logos/logos/espn3.webp" group-title="⚽ DEPORTES",ESPN 3
-https://edge1.candyshop.st/live3/H89/index.m3u8?st=XwIzrzbg6mlWB1mgjKwcSg&e=1797013679
+#EXTINF:-1 tvg-id="" tvg-name="Telefe Op. 1" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-Telefe.png?raw=true" group-title="General",Telefe Op. 1
+http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090562&extension=ts
 
-#EXTINF:-1 tvg-id="" tvg-name="ESPN 4" tvg-logo="https://firegoapp.lat/logos/logos/espn4.webp" group-title="⚽ DEPORTES",ESPN 4
-https://candyshop.st/live3/H90/index.m3u8?st=96JV7hvzUe3AhPbpme3d5w&e=1797013736
+#EXTINF:-1 tvg-id="" tvg-name="Garage TV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/el-garage-tv-ar.png?raw=true" group-title="Automovilismo 🇦🇷",Garage TV
+https://stream1.sersat.com/hls/garagetv.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="ESPN Premium" tvg-logo="https://firegoapp.lat/logos/logos/espnpremium.webp" group-title="⚽ DEPORTES",ESPN Premium
-https://anden92.ddns.net/live/stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="El Gourmet HD" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/09-ElGourmet.png?raw=true" group-title="Cocina 🇦🇷",El Gourmet HD
+https://joy.nx-pc.edge-apps.net/hls/hhdd2-k3ik5-m2ha3-1b8pb.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="DSPORTS" tvg-logo="https://firegoapp.lat/logos/logos/dsports.webp" group-title="⚽ DEPORTES",DSPORTS
-https://embed.ksdjugfsddeports.com/embed/directvsports.php
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-ar.png?raw=true" group-title="Deportes 🇦🇷",ESPN 1
+http://45.134.141.161:2200/ARG/ESPN_ARG_1_HD/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="DSPORTS 2" tvg-logo="https://firegoapp.lat/logos/logos/dsports2.webp" group-title="⚽ DEPORTES",DSPORTS 2
-https://cdn-zapster-ros.trapemn.tv:1936/zapster/dsports2/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 1 SUR" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-ar.png?raw=true" group-title="Deportes 🇦🇷",ESPN 1 SUR
+https://joy.nx-pc.edge-apps.net/hls/k6e4b-2jhe5-76pae-1fham_720p/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Studio Universal" tvg-logo="https://firegoapp.lat/logos/logos/studiouniversal.webp" group-title="🎬 PELÍCULAS & SERIES",Studio Universal
-http://45.235.37.227/studiouniversalhd/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 1 Chile" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-ar.png?raw=true" group-title="Deportes 🇦🇷",ESPN 1 Chile
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/89.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Warner" tvg-logo="https://firegoapp.lat/logos/logos/warnertv.webp" group-title="🎬 PELÍCULAS & SERIES",Warner
-http://45.235.37.228/warnerhd/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 2 Op. 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-2-ar.png?raw=true" group-title="Deportes 🇦🇷",ESPN 2 Op. 1
+https://joy.nx-pc.edge-apps.net/hls/io3a7-ob45b-2dnm5-ac8ak.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="TNT" tvg-logo="https://firegoapp.lat/logos/logos/tnt.webp" group-title="🎬 PELÍCULAS & SERIES",TNT
-http://45.235.37.228/tnthd/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 3 Op. 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-3-ar.png?raw=true" group-title="Deportes 🇦🇷",ESPN 3 Op. 1
+https://joy.nx-pc.edge-apps.net/hls/io0j9-gb1bf-d0738-kkn17.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Space" tvg-logo="https://firegoapp.lat/logos/logos/space.webp" group-title="🎬 PELÍCULAS & SERIES",Space
-http://45.235.37.228/spacehd/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 4 Op. 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/espn-4-br.png?raw=true" group-title="Deportes 🇦🇷",ESPN 4 Op. 1
+https://joy.nx-pc.edge-apps.net/hls/ohcfd-666pp-pkifp-28l43.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Cinecanal" tvg-logo="https://firegoapp.lat/logos/logos/cinecanal.webp" group-title="🎬 PELÍCULAS & SERIES",Cinecanal
-http://45.235.37.228/cinecanalhd/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN Premium FHD" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true" group-title="Deportes 🇦🇷",ESPN Premium FHD
+http://200.85.51.158:64333/play/a02i/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="TNT Series" tvg-logo="https://firegoapp.lat/logos/logos/tntseries.webp" group-title="🎬 PELÍCULAS & SERIES",TNT Series
-http://45.235.37.228/tntserieshd/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN Premium HD Op. 1" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true" group-title="Deportes 🇦🇷",ESPN Premium HD Op. 1
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="TNT Novelas" tvg-logo="https://firegoapp.lat/logos/logos/tntnovelas.webp" group-title="🎬 PELÍCULAS & SERIES",TNT Novelas
-http://45.235.37.227:80/tbs/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN Premium SD" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true" group-title="Deportes 🇦🇷",ESPN Premium SD
+http://cdn-zapster-ros.trapemn.tv:1935/CD-atam71385/ESPN_Premium_HD/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Universal Channel" tvg-logo="https://firegoapp.lat/logos/logos/universaltv.webp" group-title="🎬 PELÍCULAS & SERIES",Universal Channel
-http://45.235.37.228/universalhd/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TNT Sports Premium HD" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TNTSports.png?raw=true" group-title="Deportes 🇦🇷",TNT Sports Premium HD
+http://190.128.214.97:64333/play/a03c/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="DreamWorks" tvg-logo="https://firegoapp.lat/logos/logos/dreamworks.webp" group-title="🧸 INFANTIL",DreamWorks
-http://45.235.37.227/dreamworks/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TNT Sports Premium SD" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TNTSports.png?raw=true" group-title="Deportes 🇦🇷",TNT Sports Premium SD
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Cartoon Network" tvg-logo="https://firegoapp.lat/logos/logos/cartoonnetwork.webp" group-title="🧸 INFANTIL",Cartoon Network
-http://45.235.37.226/cartoonnetworkhd/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TNT Sports Premium FHD" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TNTSports.png?raw=true" group-title="Deportes 🇦🇷",TNT Sports Premium FHD
+http://cdn-zapster-ros.trapemn.tv:1935/CD-latam2135/TNT_SPORTS_HD/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Nick Jr." tvg-logo="https://firegoapp.lat/logos/logos/nickjr.webp" group-title="🧸 INFANTIL",Nick Jr.
-http://45.235.37.228/nickjrsd/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DSports 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/dsports-lam.png?raw=true" group-title="Deportes 🇦🇷",DSports 1
+http://cdn-zapster-ros.trapemn.tv:1935/Zapster-hls/dsports1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Nickelodeon" tvg-logo="https://firegoapp.lat/logos/logos/nickelodeon.webp" group-title="🧸 INFANTIL",Nickelodeon
-http://45.235.37.226/nickhd/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DSports 2 Op. 1" tvg-logo="https://envivo.rojadirectatv.casa//wp-content/uploads/futbol-agenda/canales/directv-sports-2.webp" group-title="Deportes 🇦🇷",DSports 2 Op. 1
+http://45.134.141.161:2200/ARG/DTV_SP2/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Cartoonito" tvg-logo="https://firegoapp.lat/logos/logos/cartoonito.webp" group-title="🧸 INFANTIL",Cartoonito
-http://45.235.37.227:80/cartoonito/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Fox Sports HD Op. 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/fox-sports-ar.png?raw=true" group-title="Deportes 🇦🇷",Fox Sports HD Op. 1
+http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/FoxSports1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Disney Channel" tvg-logo="https://firegoapp.lat/logos/logos/disneychannel.webp" group-title="🧸 INFANTIL",Disney Channel
-http://45.235.37.226/disneyhd/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Fox Sports 2 Op. 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/fox-sports-2-ar.png?raw=true" group-title="Deportes 🇦🇷",Fox Sports 2 Op. 1
+https://joy.nx-pc.edge-apps.net/hls/km6lk-2io4c-7f9jm-peep.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Disney Junior" tvg-logo="https://firegoapp.lat/logos/logos/disneyjr.webp" group-title="🧸 INFANTIL",Disney Junior
-http://45.235.37.228/disneyjrsd/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Fox Sports 3 Op. 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/fox-sports-3-ar.png?raw=true" group-title="Deportes 🇦🇷",Fox Sports 3 Op. 1
+https://joy.nx-pc.edge-apps.net/hls/nhpm-b5ank-dc0f8-23dl8_720p/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="National Geographic" tvg-logo="https://firegoapp.lat/logos/logos/natgeo.webp" group-title="🌍 DOCUMENTALES",National Geographic
-http://45.235.37.228/natgeohd/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TyC Sports Op. 1" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TyC.png?raw=true" group-title="Deportes 🇦🇷",TyC Sports Op. 1
+https://joy.nx-pc.edge-apps.net/hls/o5b6i-gacle-23i3p-oef1.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="ID" tvg-logo="https://firegoapp.lat/logos/logos/discoveryid.webp" group-title="🌍 DOCUMENTALES",ID
-http://45.235.37.226/idhd/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TyC Sports HD Op. 1" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TyC.png?raw=true" group-title="Deportes 🇦🇷",TyC Sports HD Op. 1
+http://cdn-zapster-ros.trapemn.tv:1935/Zapster-hls/TyC_Sports/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="H&H" tvg-logo="https://firegoapp.lat/logos/logos/discoveryh-amp-h.webp" group-title="🌍 DOCUMENTALES",H&H
-http://45.235.37.226/hhhd/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY" tvg-logo="https://firegoapp.lat/logos/logos/discovery.webp" group-title="🌍 DOCUMENTALES",DISCOVERY
-http://45.235.37.226/discoveryhd/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="THEATER" tvg-logo="https://firegoapp.lat/logos/logos/discoverytheater.webp" group-title="🌍 DOCUMENTALES",THEATER
-http://45.235.37.227/discoverytheaterhd/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="ANIMAL PLANET" tvg-logo="https://firegoapp.lat/logos/logos/animalplanet.webp" group-title="🌍 DOCUMENTALES",ANIMAL PLANET
-http://45.235.37.227/animalplanethd/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="HISTORY" tvg-logo="https://firegoapp.lat/logos/logos/history.webp" group-title="🌍 DOCUMENTALES",HISTORY
-http://45.235.37.227/historyhd/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="HISTORY 2" tvg-logo="https://firegoapp.lat/logos/logos/history2.webp" group-title="🌍 DOCUMENTALES",HISTORY 2
-http://45.235.37.228/history2hd/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="TLC" tvg-logo="" group-title="🌍 DOCUMENTALES",TLC
-http://45.235.37.228/tlcsd/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="TURBO" tvg-logo="https://firegoapp.lat/logos/logos/discoveryturbo.webp" group-title="🌍 DOCUMENTALES",TURBO
-http://45.235.37.228/discoveryturbosd/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="A24" tvg-logo="https://firegoapp.lat/logos/logos/a24.webp" group-title="🎬 PELÍCULAS & SERIES",A24
-https://g3.vxral-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/a24-100056_360p.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="Espn premium" tvg-logo="" group-title="Opción 2",Espn premium
-https://servidores.exefiguee.workers.dev/https://files.tribuna.lol/vamos/media_main.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DeporTV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/deportv-ar.png?raw=true" group-title="Deportes 🇦🇷",DeporTV
+https://joy.nx-pc.edge-apps.net/hls/e1okh-afcc2-ejm6-h8gdj.m3u8
