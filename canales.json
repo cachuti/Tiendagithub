@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797296983377,
+  "updatedAt": 1797296998293,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -706,11 +706,11 @@
       "id": "ch_1797295772218_9kkxr",
       "tvgId": "",
       "name": "Ciudad Magazine",
-      "category": "Argentina 🇦🇷",
-      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/ciudad-magazine-ar.png?raw=true",
+      "category": "🇦🇷 ARGENTINA",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/6i9pl-i9pbb-nlbod-db19m.m3u8",
-      "key": ""
+      "key": "",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/ciudad-magazine-ar.png?raw=true"
     },
     {
       "id": "ch_1797295772218_r6c3v",
