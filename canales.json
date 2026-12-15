@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797298797078,
+  "updatedAt": 1797298813402,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -706,11 +706,11 @@
       "id": "ch_1797295772218_wu1gf",
       "tvgId": "",
       "name": "ESPN 4 Op. 1",
-      "category": "Deportes 🇦🇷",
-      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/espn-4-br.png?raw=true",
+      "category": "⚽ DEPORTES",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/ohcfd-666pp-pkifp-28l43.m3u8",
-      "key": ""
+      "key": "",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/espn-4-br.png?raw=true"
     },
     {
       "id": "ch_1797295772218_5r6fy",
