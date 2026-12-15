@@ -120,7 +120,7 @@ http://45.235.37.227/animalplanethd/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="HISTORY" tvg-logo="https://firegoapp.lat/logos/logos/history.webp" group-title="🌍 DOCUMENTALES",HISTORY
 http://45.235.37.227/historyhd/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="HISTORY 2" tvg-logo="https://raw.githubusercontent.com/cachuti/Tiendagithub/main/https=" group-title="🌍 DOCUMENTALES",HISTORY 2
+#EXTINF:-1 tvg-id="" tvg-name="HISTORY 2" tvg-logo="https://firegoapp.lat/logos/logos/history2.webp" group-title="🌍 DOCUMENTALES",HISTORY 2
 http://45.235.37.228/history2hd/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="TLC" tvg-logo="" group-title="🌍 DOCUMENTALES",TLC
