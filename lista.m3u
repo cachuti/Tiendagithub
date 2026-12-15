@@ -201,7 +201,7 @@ https://joy.nx-pc.edge-apps.net/hls/hhdd2-k3ik5-m2ha3-1b8pb.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 1 SUR" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-ar.png?raw=true" group-title="⚽ DEPORTES",ESPN 1 SUR
 https://joy.nx-pc.edge-apps.net/hls/k6e4b-2jhe5-76pae-1fham_720p/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="ESPN 1 Chile" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-ar.png?raw=true" group-title="Deportes 🇦🇷",ESPN 1 Chile
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 1 Chile" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-ar.png?raw=true" group-title="⚽ DEPORTES",ESPN 1 Chile
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/89.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="ESPN 2 Op. 1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-2-ar.png?raw=true" group-title="Deportes 🇦🇷",ESPN 2 Op. 1
