@@ -272,3 +272,6 @@ http://cdn-zapster-ros.trapemn.tv:1935/Zapster-hls/TyC_Sports/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="DeporTV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/deportv-ar.png?raw=true" group-title="Deportes 🇦🇷",DeporTV
 https://joy.nx-pc.edge-apps.net/hls/e1okh-afcc2-ejm6-h8gdj.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Fox sports" tvg-logo="https://firegoapp.lat/logos/logos/foxsports.webp" group-title="⚽ DEPORTES",Fox sports
+https://joy.nx-pc.edge-apps.net/hls/e6m9n-cgl9e-o10kk-2o1bd.m3u8
