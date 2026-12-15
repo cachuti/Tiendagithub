@@ -12,9 +12,6 @@ http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/tvpublica_720.m
 #EXTINF:-1 tvg-id="" tvg-name="Canal 9" tvg-logo="https://firegoapp.lat/logos/logos/elnueve.webp" group-title="🇦🇷 ARGENTINA",Canal 9
 http://181.209.38.115:8000/play/a00m/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="El Trece" tvg-logo="https://firegoapp.lat/logos/logos/eltrece.webp" group-title="🇦🇷 ARGENTINA",El Trece
-https://full-online.xyz/proxy/el_trece/?url=https%3A%2F%2Flive-01-02-eltrece.vodgc.net%2Feltrecetv%2Ftracks-v3a1%2Fmono.m3u8
-
 #EXTINF:-1 tvg-id="" tvg-name="TN" tvg-logo="https://firegoapp.lat/logos/logos/tn.webp" group-title="📰 NOTICIAS",TN
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index_TN_DAI_Beta_480.m3u8
 
