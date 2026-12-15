@@ -54,12 +54,6 @@ https://joy.nx-pc.edge-apps.net/hls/io0j9-gb1bf-d0738-kkn17.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ESPN Premium" tvg-logo="https://firegoapp.lat/logos/logos/espnpremium.webp" group-title="⚽ DEPORTES",ESPN Premium
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="DSPORTS" tvg-logo="https://firegoapp.lat/logos/logos/dsports.webp" group-title="⚽ DEPORTES",DSPORTS
-https://embed.ksdjugfsddeports.com/embed/directvsports.php
-
-#EXTINF:-1 tvg-id="" tvg-name="DSPORTS 2" tvg-logo="https://firegoapp.lat/logos/logos/dsports2.webp" group-title="⚽ DEPORTES",DSPORTS 2
-https://cdn-zapster-ros.trapemn.tv:1936/zapster/dsports2/playlist.m3u8
-
 #EXTINF:-1 tvg-id="" tvg-name="Studio Universal" tvg-logo="https://firegoapp.lat/logos/logos/studiouniversal.webp" group-title="🎬 CINE & SERIES",Studio Universal
 http://45.235.37.227/studiouniversalhd/index.m3u8
 
