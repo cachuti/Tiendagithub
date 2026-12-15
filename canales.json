@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797297798529,
+  "updatedAt": 1797297877179,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -260,16 +260,6 @@
       "logo": "https://firegoapp.lat/logos/logos/universaltv.webp",
       "type": "m3u8",
       "url": "http://45.235.37.228/universalhd/playlist.m3u8",
-      "key": ""
-    },
-    {
-      "id": "ch_1797295746891_x3qyc",
-      "tvgId": "",
-      "name": "Telemundo",
-      "category": "🎬 CINE & SERIES",
-      "logo": "https://firegoapp.lat/logos/logos/telemundo.webp",
-      "type": "m3u8",
-      "url": "http://45.235.37.228/telemundosd/playlist.m3u8",
       "key": ""
     },
     {
