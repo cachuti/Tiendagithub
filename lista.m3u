@@ -96,7 +96,7 @@ http://45.235.37.227:80/cartoonito/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Disney Channel" tvg-logo="https://firegoapp.lat/logos/logos/disneychannel.webp" group-title="🧸 INFANTILES",Disney Channel
 http://45.235.37.226/disneyhd/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Disney Junior" tvg-logo="https://raw.githubusercontent.com/cachuti/Tiendagithub/main/https=" group-title="🧸 INFANTILES",Disney Junior
+#EXTINF:-1 tvg-id="" tvg-name="Disney Junior" tvg-logo="https://firegoapp.lat/logos/logos/disneyjr.webp" group-title="🧸 INFANTILES",Disney Junior
 http://45.235.37.228/disneyjrsd/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="National Geographic" tvg-logo="https://raw.githubusercontent.com/cachuti/Tiendagithub/main/https=" group-title="🌍 DOCUMENTALES",National Geographic
