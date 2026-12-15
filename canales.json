@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797295153335,
+  "updatedAt": 1797295179454,
   "wallpaper": "fondos/img_1797109648813_IMG_20261212_173051_412.jpg",
   "channels": [
     {
@@ -260,16 +260,6 @@
       "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/fox-sports-3-ar.png?raw=true",
       "type": "m3u8",
       "url": "https://joy.nx-pc.edge-apps.net/hls/nhpm-b5ank-dc0f8-23dl8_720p/index.m3u8",
-      "key": ""
-    },
-    {
-      "id": "ch_1797293258917_oz82p",
-      "tvgId": "",
-      "name": "TyC Sports Op. 1",
-      "category": "Deportes 🇦🇷",
-      "logo": "https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TyC.png?raw=true",
-      "type": "m3u8",
-      "url": "https://joy.nx-pc.edge-apps.net/hls/o5b6i-gacle-23i3p-oef1.m3u8",
       "key": ""
     },
     {
